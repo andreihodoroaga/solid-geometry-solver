@@ -1,0 +1,6 @@
+# Deterministic engine
+sympy>=1.13
+
+# Auxiliary-construction model (Apple Silicon only; install separately).
+# See solver/aux_model/README.md for the recommended setup.
+# mlx-lm

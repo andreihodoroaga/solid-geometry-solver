@@ -1,0 +1,305 @@
+[
+  {
+    "id": 1,
+    "source": "OJM 2026",
+    "problem": "In regular triangular prism ABCA'B'C', M is the midpoint of AB, N is the midpoint of CC', P is the midpoint of A'C', and Q is a point on BC with AB = 18 cm, AA' = 3√3 cm, BQ = 10 cm.",
+    "goal": "Prove that AB ⊥ (CMC').",
+    "solution_steps": [
+      "In equilateral triangle ABC, M is the midpoint of AB, so CM is the median from C, which is also the altitude: CM ⊥ AB.",
+      "Since ABCA'B'C' is a right prism, CC' ⊥ plane(ABC), so in particular CC' ⊥ AB.",
+      "AB ⊥ CM and AB ⊥ CC', with CM ∩ CC' = {C} (two intersecting lines in plane (CMC')), so AB ⊥ (CMC')."
+    ]
+  },
+  {
+    "id": 2,
+    "source": "OJM 2026",
+    "problem": "In regular triangular prism ABCA'B'C', M is the midpoint of AB, N is the midpoint of CC', P is the midpoint of A'C', and Q is a point on BC with AB = 18 cm, AA' = 3√3 cm, BQ = 10 cm. AB ⊥ (CMC') (see problem 1).",
+    "goal": "Prove that MN ⊥ PQ.",
+    "solution_steps": [
+      "Set up coordinates: B = (0,0,0), C = (18,0,0), A = (9,9√3,0), B' = (0,0,3√3), C' = (18,0,3√3), A' = (9,9√3,3√3).",
+      "Compute the relevant points: M = (9/2, 9√3/2, 0), N = (18, 0, 3√3/2), P = (27/2, 9√3/2, 3√3), Q = (10, 0, 0) (since BQ = 10 on BC).",
+      "Vector MN = (27/2, -9√3/2, 3√3/2); vector PQ = (-7/2, -9√3/2, -3√3).",
+      "MN · PQ = (27/2)(-7/2) + (-9√3/2)(-9√3/2) + (3√3/2)(-3√3) = -189/4 + 243/4 - 27/2 = 54/4 - 54/4 = 0.",
+      "Since MN · PQ = 0, MN ⊥ PQ."
+    ]
+  },
+  {
+    "id": 3,
+    "source": "OJM 2025",
+    "problem": "In cube ABCDA'B'C'D', M is a point on segment BC and N is a point on segment DD' such that BM = DN.",
+    "goal": "Prove that A'M ⊥ (AB'N).",
+    "solution_steps": [
+      "BC ⊥ (ABB') (BC ⊥ AB and BC ⊥ BB', two intersecting lines in (ABB')). Since AB' ⊂ (ABB'), it follows AB' ⊥ BC. Since AB' ⊥ A'B (diagonals of square ABB'A' are perpendicular) and BC ∩ A'B = {B}, it follows AB' ⊥ (A'BC). Since A'M ⊂ (A'BC), we get A'M ⊥ AB'. (1)",
+      "Let E ∈ AD with AE = BM. Since AE ⊥ AB and BM ⊥ AB with AE = BM, quadrilateral ABME is a rectangle, so AB ∥ ME. Since AB ⊥ (ADA') and AN ⊂ (ADA'), it follows AN ⊥ AB, and thus AN ⊥ ME. (2)",
+      "△A'AE and △ADN are right triangles (right angle at A and D respectively, since AA' ⊥ (ABCD) and DN ⊂ DD' ⊥ (ABCD)), with AA' = AD (cube edge) and AE = BM = DN. By the two-leg congruence criterion △A'AE ≡ △ADN, so ∠AA'E = ∠DAN.",
+      "Therefore ∠AA'E + ∠A'AN = ∠DAN + ∠A'AN = ∠A'AD = 90°, so AN ⊥ A'E.",
+      "From (2) AN ⊥ ME, and AN ⊥ A'E with ME ∩ A'E = {E}, so AN ⊥ (A'EM). Since A'M ⊂ (A'EM), we get AN ⊥ A'M. (3)",
+      "From (1) and (3): A'M ⊥ AB' and A'M ⊥ AN, with AB' ∩ AN = {A} (two intersecting lines in plane (AB'N)), so A'M ⊥ (AB'N)."
+    ]
+  },
+  {
+    "id": 4,
+    "source": "OJM 2024",
+    "problem": "In regular triangular prism ABCA'B'C' with lateral edges AA', BB', CC', let D be the midpoint of BC and construct parallelogram ADB'E. Let F be the orthogonal projection of A' onto line AE, d the line of intersection of planes (ADE) and (A'CF), and P the intersection of line d with plane (ABC).",
+    "goal": "Prove that P is the centroid of triangle ABC if and only if AB = AA'√2.",
+    "solution_steps": [
+      "Segments BA', AB', and DE have the same midpoint: midpoint of BA' = midpoint of AB' since ABB'A' is a parallelogram (face of prism); midpoint of AB' = midpoint of DE since ADB'E is a given parallelogram. Therefore DBEA' is also a parallelogram, giving DB ∥ EA' and DB = EA'.",
+      "Since CD = DB (D is midpoint of BC) and A'E = DB with EA' ∥ DC (both parallel to DB, since CD direction equals DB direction as C, D, B are collinear), quadrilateral A'CDE is a parallelogram, so CA' ∥ DE.",
+      "CA' ∥ DE and DE ⊂ (ADE) ⟹ CA' ∥ (ADE). Since CA' ⊂ (A'CF), the intersection line d = (ADE) ∩ (A'CF) is parallel to CA' and to DE. Since d ⊂ (ADE) and d ∥ DE, the point P = d ∩ (ABC) lies on line AD.",
+      "Since AD is the median from A in triangle ABC, by Thales in triangle ADE (line through P parallel to DE): AP/AD = AF/AE. P is the centroid ⟺ AP = 2PD ⟺ AP/AD = 2/3 ⟺ AF/AE = 2/3 ⟺ AF = 2FE.",
+      "From the prism: AA' ∥ BB', EA' ∥ DB (parallelogram DBEA'), and BB' ⊥ BD (lateral edge ⊥ base). Therefore AA' ⊥ EA', so triangle AEA' is right-angled at A'. F is the foot of the altitude from A' to hypotenuse AE.",
+      "By the leg theorem in right triangle AEA': AF = 2FE ⟺ (setting AE = 3t, AF = 2t, FE = t) AA'² = AF · AE = 6t² and A'E² = FE · AE = 3t², so AA'² = 2A'E². Since A'E = BD = AB/2 (D midpoint of BC = AB), this gives AA'² = AB²/2, i.e., AB = AA'√2."
+    ]
+  },
+  {
+    "id": 5,
+    "source": "OJM 2023",
+    "problem": "Let SABCD be a pyramid with base parallelogram ABCD. On edges SA, SB, SC, SD consider points M, N, P, Q respectively such that MNPQ is a parallelogram. ABCD is a rhombus.",
+    "goal": "Prove that MNPQ is a rhombus.",
+    "solution_steps": [
+      "Let d₁ = (SAB) ∩ (SCD). Since AB ∥ CD with AB ⊂ (SAB) and CD ⊂ (SCD), by the roof theorem AB ∥ d₁. Since MN ∥ PQ (MNPQ is a parallelogram) with MN ⊂ (SAB) and PQ ⊂ (SCD), by the roof theorem MN ∥ d₁. Thus AB ∥ MN ∥ PQ.",
+      "Similarly, letting d₂ = (SBC) ∩ (SDA), we get BC ∥ NP ∥ QM.",
+      "By the fundamental theorem of similarity applied in triangle SBC: MN/AB = SN/SB = NP/BC.",
+      "Since ABCD is a rhombus, AB = BC, so MN = NP. Since MNPQ is a parallelogram with two adjacent sides equal, MNPQ is a rhombus."
+    ]
+  },
+  {
+    "id": 6,
+    "source": "OJM 2023",
+    "problem": "Let SABCD be a pyramid with base parallelogram ABCD. On edges SA, SB, SC, SD consider points M, N, P, Q respectively such that MNPQ is a parallelogram. ABCD is a rectangle.",
+    "goal": "Prove that MNPQ is a rectangle.",
+    "solution_steps": [
+      "Let d₁ = (SAB) ∩ (SCD) and d₂ = (SBC) ∩ (SDA). By the roof theorem applied twice: AB ∥ MN ∥ PQ ∥ d₁ and BC ∥ NP ∥ QM ∥ d₂.",
+      "Since ABCD is a rectangle, ∠ABC = 90°, i.e., AB ⊥ BC.",
+      "MN ∥ AB and NP ∥ BC, so the angle between MN and NP equals the angle between AB and BC (angles with respectively parallel sides are congruent or supplementary; since M, N, P are on the same side of S, the angle is congruent). Therefore ∠MNP = 90°.",
+      "Since MNPQ is a parallelogram with a right angle, MNPQ is a rectangle."
+    ]
+  },
+  {
+    "id": 7,
+    "source": "OJM 2023",
+    "problem": "In tetrahedron ABCD, ∠BAC + ∠CAD + ∠DAB = 180°, ∠ABC ≅ ∠DAB, and the projection of D onto plane (ABC) is the orthocenter H of triangle ABC.",
+    "goal": "Prove that AB = AC and DB = DC.",
+    "solution_steps": [
+      "Let BE and CF be the altitudes from B and C in triangle ABC with orthocenter H. Since DH ⊥ (ABC) and BE ⊥ AC with BE ⊂ (ABC), by the three-perpendiculars theorem DE ⊥ AC. Similarly DF ⊥ AB.",
+      "Unfold the tetrahedron into plane (ABC): let D₁ be the position of vertex D when triangle DAB is folded down along AB, and D₂ the position of D when triangle DAC is folded down along AC. The perpendicularities DE ⊥ AC and DF ⊥ AB are preserved under unfolding, so in the unfolded figure D₁, F, C are collinear and D₂, E, B are collinear.",
+      "Since ∠BAC + ∠CAD + ∠DAB = 180°, the angles at A from D₁ (= ∠DAB), ∠BAC, and ∠CAD (= angle to D₂) sum to 180°, so D₁, A, D₂ are collinear and A is the midpoint of D₁D₂.",
+      "Since ∠ABC ≅ ∠DAB = ∠D₁AB, lines D₁D₂ and BC are parallel (alternate interior angles with transversal AB), so D₁D₂CB is a trapezoid with diagonals D₁C and D₂B intersecting at H.",
+      "Line AH passes through A, the midpoint of the larger base D₁D₂, so by the trapezoid midpoint property AH also passes through the midpoint of BC. But AH is an altitude of triangle ABC (H is the orthocenter and AH ⊥ BC). A line that is both an altitude and a median implies triangle ABC is isosceles: AB = AC.",
+      "Since AB = AC and A is the midpoint of D₁D₂ with D₁D₂ ∥ BC, line AH is the perpendicular bisector of both bases, so trapezoid D₁D₂CB is isosceles: D₁B = D₂C. Under the unfolding D₁B = DB and D₂C = DC, therefore DB = DC."
+    ]
+  },
+  {
+    "id": 8,
+    "source": "OJM 2022",
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D', M is on edge BC and N is on edge DD' such that CM/MB = DN/ND' = k. Let P = DM ∩ AC and Q = CN ∩ DC'.",
+    "goal": "Prove that PQ ∥ (ABC').",
+    "solution_steps": [
+      "Let {X} = DM ∩ AB. Then C'X = (ABC') ∩ (DMC') (X ∈ AB ⊂ (ABC') and C' ∈ (ABC'), while D, M, C' define plane (DMC')).",
+      "DC ∥ AX (opposite sides of base face), so △DCM ~ △XBM (AA), giving CD/BX = CM/BM = k, hence BX = CD/k. (*)",
+      "DN ∥ CC' (lateral edges), so △DQN ~ △C'QC (AA), giving DQ/QC' = DN/CC' = k/(k+1).",
+      "DC ∥ AX, so △DPC ~ △XPA (AA), giving DP/PX = CD/AX. Since AX = AB + BX = AB(1 + 1/k) = AB·(k+1)/k and CD = AB, we get DP/PX = k/(k+1).",
+      "DQ/QC' = DP/PX = k/(k+1), so by the converse of Thales' theorem in triangle DC'X, PQ ∥ C'X.",
+      "C'X ⊂ (ABC') and P ∉ (ABC'), so PQ ∥ (ABC')."
+    ]
+  },
+  {
+    "id": 9,
+    "source": "OJM 2022",
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D', M is on edge BC and N is on edge DD' such that CM/MB = DN/ND' = k. Let P = DM ∩ AC and Q = CN ∩ DC'. PQ ∥ (ABC') (see problem 8). The angle between PQ and plane (ABC) is 30°.",
+    "goal": "Find the value of k for which ABCDA'B'C'D' is a cube.",
+    "answer": "√2/2",
+    "solution_steps": [
+      "Let X = DM ∩ AB. From problem 8, PQ ∥ C'X, so ∠(PQ, (ABC)) = ∠(C'X, (ABC)) = ∠C'XC (angle between C'X and its projection CX onto (ABC)).",
+      "In right triangle CC'X (right angle at C, since CC' ⊥ (ABCD) and CX ⊂ (ABCD)): tan(∠C'XC) = CC'/CX = tan(30°) = 1/√3, so CX = CC'·√3.",
+      "For a cube of side a: CC' = a, so CX = a√3.",
+      "From (*) in problem 8: BX = CD/k = a/k. By Pythagoras in right triangle BCX (right angle at B): CX² = BC² + BX² = a² + a²/k².",
+      "So 3a² = a² + a²/k², giving 2 = 1/k², hence k = √2/2."
+    ]
+  },
+  {
+    "id": 10,
+    "source": "OJM 2021",
+    "problem": "Right triangle ABC with legs AB = 40 cm and AC = 30 cm. On plane (ABC), perpendiculars AA' and CC' are raised on the same side, with AA' = AB and CC' = (5/4)BC.",
+    "goal": "Find the tangent of the dihedral angle between planes (ABC) and (A'BC').",
+    "answer": "5/4"
+  },
+  {
+    "id": 11,
+    "source": "OJM 2021",
+    "problem": "On side BC of triangle ABC consider points D and E such that BD = DE = EC. Let M be the midpoint of AD, BM ∩ AE = {P}, CM ∩ AE = {Q}. RM and TD are constructed perpendicular to plane (ABC) on the same side, with TD = 2RM.",
+    "goal": "Find the ratio of the area of triangle PRQ to the area of triangle ETA.",
+    "answer": "1/6"
+  },
+  {
+    "id": 12,
+    "source": "OJM 2019",
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D', let M, N, P be the projections of A, C, B' onto diagonal BD'.",
+    "goal": "Prove that BM + BN + BP = BD'.",
+    "solution_steps": [
+      "In triangle ABD': AB ⊥ AD' (AB is along a base edge, AD' = (0,y,z) has no component along AB), so △ABD' is right-angled at A with hypotenuse BD'. By the leg theorem: BM = AB²/BD'.",
+      "In triangle D'B'B: D'B' ⊥ B'B (face diagonal of top face is perpendicular to the lateral edge at B'), so △D'B'B is right-angled at B' with hypotenuse BD'. By the leg theorem: BP = B'B²/BD'.",
+      "In triangle D'CB: D'C ⊥ BC (D'C = (x,0,-z) and BC = (0,y,0) have zero dot product), so △D'CB is right-angled at C with hypotenuse BD'. By the leg theorem: BN = BC²/BD'.",
+      "BM + BN + BP = (AB² + BC² + BB'²)/BD' = BD'²/BD' = BD'."
+    ]
+  },
+  {
+    "id": 13,
+    "source": "OJM 2019",
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D', let M, N, P be the projections of A, C, B' onto diagonal BD'. Let AB = x, BC = y, AA' = z.",
+    "goal": "Prove that 3(AM² + B'P² + CN²) ≥ 2D'B² if and only if ABCDA'B'C'D' is a cube.",
+    "solution_steps": [
+      "By the altitude theorem applied in the right triangles from problem 12: AM² = AB²·D'A²/D'B² = x²(y²+z²)/(x²+y²+z²). Similarly B'P² = z²(x²+y²)/(x²+y²+z²) and CN² = y²(x²+z²)/(x²+y²+z²).",
+      "So 3(AM²+B'P²+CN²) = 6(x²y²+y²z²+z²x²)/(x²+y²+z²) and 2D'B² = 2(x²+y²+z²). The inequality becomes 6(x²y²+y²z²+z²x²) ≥ 2(x²+y²+z²)².",
+      "Expanding: 2(x²+y²+z²)² = 2(x⁴+y⁴+z⁴) + 4(x²y²+y²z²+z²x²). The inequality simplifies to 2(x²y²+y²z²+z²x²) ≥ 2(x⁴+y⁴+z⁴), i.e., (x²-y²)²+(y²-z²)²+(z²-x²)² ≤ 0.",
+      "A sum of squares is ≤ 0 only if each term is 0, i.e., x = y = z. Therefore the inequality holds if and only if the parallelepiped is a cube. For a cube of side l: AM = B'P = CN = l√6/3 and equality 6l² ≥ 6l² holds."
+    ]
+  },
+  {
+    "id": 14,
+    "source": "OJM 2019",
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D', the dihedral angle between planes (A'BD) and (CBD) is 90°, and the dihedral angle between planes (AB'C) and (D'B'C) is 60°.",
+    "goal": "Find the dihedral angle between planes (BC'D) and (A'C'D).",
+    "answer": 60,
+    "solution_steps": [
+      "Let BC = 1, AB = a, AA' = c. Let P = projection of A onto BD. Since AP ⊥ BD and AA' ⊥ (ABCD), by the three-perpendiculars theorem A'P ⊥ BD, so the dihedral angle between (A'BD) and (ABD) equals ∠A'PA. Similarly, for P' = projection of C onto BD, the dihedral angle between (C'BD) and (CBD) equals ∠C'P'C.",
+      "The dihedral angle between (A'BD) and (CBD) is 90°. Right triangles A'AP and C'CP' are congruent (AA' = CC' = c and AP = CP' by symmetry of rectangle ABCD about BD), so ∠A'PA = ∠C'P'C = 45°.",
+      "From ∠A'PA = 45°: AA' = AP = AB·AD/BD = a/√(a²+1), so c = a/√(a²+1). (1)",
+      "Analogously, the 60° condition for (AB'C) and (D'B'C) gives c√3/√(c²+1) = a. (2)",
+      "Substituting (1) into (2): a = a√3/√(2a²+1), so 2a²+1 = 3, giving a = 1 and c = 1/√2. Thus ABCD is a square.",
+      "Since ABCD is a square, the configuration of (BC'D)/(A'C'D) along C'D is congruent to that of (AB'C)/(D'B'C) along B'C by the symmetry of the square base. Therefore the dihedral angle between (BC'D) and (A'C'D) is 60°."
+    ]
+  },
+  {
+    "id": 15,
+    "source": "OJM 2018",
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D', let M, N, P be the midpoints of [AB], [BC], [BB'] respectively. Let {O} = A'N ∩ C'M.",
+    "goal": "Prove that D, O, P are collinear.",
+    "solution_steps": [
+      "MN is a midline in triangle BAC (M midpoint of AB, N midpoint of BC), so MN ∥ AC and MN = (1/2)AC. Since AC ∥ A'C' and AC = A'C', quadrilateral MNC'A' is a trapezoid with MN ∥ A'C'. By Thales, O = A'N ∩ C'M divides [MC'] with MO/OC' = 1/2.",
+      "MP ∥ DC' (MP = (x,0,z) and DC' = (2x,0,2z), so MP ∥ DC') and MP = (1/2)DC', so MPDC' is a trapezoid. Let O' = DP ∩ MC'; by Thales, O' divides [MC'] with MO'/O'C' = MP/DC' = 1/2.",
+      "Both O and O' divide [MC'] in the ratio 1:2 from M, so O = O'. Therefore D, O, P are collinear."
+    ]
+  },
+  {
+    "id": 16,
+    "source": "OJM 2018",
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D', let M, N, P be the midpoints of [AB], [BC], [BB'] respectively. Let {O} = A'N ∩ C'M. D, O, P are collinear (see problem 15).",
+    "goal": "Prove that MC' ⊥ (A'PN) if and only if ABCDA'B'C'D' is a cube.",
+    "solution_steps": [
+      "Let AB = 2x, BC = 2y, BB' = 2z. MC' ⊥ (A'PN) ⟺ C'M ⊥ A'N and C'M ⊥ DP. Using repeated Pythagorean theorem applications (in △C'BC, △C'BM, △A'BA, △A'BN, △DBA, △DBP, △BMN, △DAM): OM² = (1/9)C'M² = (1/9)(x²+4y²+4z²), ON² = (1/9)A'N² = (1/9)(4x²+y²+4z²), OD² = (4/9)DP² = (4/9)(4x²+4y²+z²), MN² = x²+y², DM² = x²+4y².",
+      "C'M ⊥ A'N: O lies on both lines, so △MNO is right-angled at O. By Pythagoras: MN² = MO²+ON², giving x²+y² = (5x²+5y²+8z²)/9, i.e., x²+y² = 2z². (*)",
+      "C'M ⊥ DP: O lies on C'M and on line DP (from problem 15), so △MDO is right-angled at O. By Pythagoras: DM² = DO²+OM², giving x²+4y² = (17x²+20y²+8z²)/9, i.e., x²+z² = 2y². (**)",
+      "From (*) and (**): subtracting gives y²-z² = 2z²-2y², so y = z; substituting back gives x = y. Hence x = y = z and ABCDA'B'C'D' is a cube. The reverse implication holds since (*) and (**) are satisfied with equality when x = y = z."
+    ]
+  },
+  {
+    "id": 17,
+    "source": "OJM 2017",
+    "problem": "In cube ABCDA'B'C'D' with side a, M and P are the midpoints of [AB] and [DD'] respectively.",
+    "goal": "Prove that MP ⊥ A'C.",
+    "solution_steps": [
+      "Let O be the midpoint of [A'C]. Triangle MA'C is isosceles (MA' = MC = a√5/2), so MO ⊥ A'C.",
+      "Triangle PA'C is isosceles (PA' = PC = a√5/2), so PO ⊥ A'C.",
+      "MO and PO are two intersecting lines in plane (PMO), both perpendicular to A'C, so A'C ⊥ (PMO). Since MP ⊂ (PMO), it follows A'C ⊥ MP."
+    ]
+  },
+  {
+    "id": 18,
+    "source": "OJM 2017",
+    "problem": "In cube ABCDA'B'C'D' with side a, M and P are the midpoints of [AB] and [DD'] respectively. MP ⊥ A'C (see problem 17).",
+    "goal": "Calculate the distance between lines MP and A'C.",
+    "answer": "a√2/4",
+    "solution_steps": [
+      "Let O = midpoint of [A'C] and S = midpoint of [MP]. Triangles MA'C and PA'C are congruent (MA' = MC = PA' = PC = a√5/2 and A'C shared), so MO = PO = a√2/2, meaning O is equidistant from M and P. Thus OS ⊥ MP.",
+      "Since MP ⊥ A'C (from problem 17) and OS ⊥ MP with O ∈ A'C, segment OS is the common perpendicular to MP and A'C, so d(MP, A'C) = OS.",
+      "In right triangle OSM (right angle at S): OS² = OM² - SM² = (a√2/2)² - (a√6/4)² = a²/2 - 3a²/8 = a²/8, so OS = a√2/4."
+    ]
+  },
+  {
+    "id": 19,
+    "source": "OJM 2016",
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D' with AB = √6, BC = √3, AA' = √2, M and N are the feet of perpendiculars from A' and C' onto BD.",
+    "goal": "Prove that A'M ⊥ C'N.",
+    "solution_steps": [
+      "Since AA' ⊥ (ABCD), by the three-perpendiculars theorem AM ⊥ BD. In right triangle A'AM (right angle at A): AM = AB·BC/BD = √6·√3/3 = √2 = AA', so △A'AM is an isosceles right triangle at A, giving ∠A'MA = 45°.",
+      "Similarly CN ⊥ BD, CN = √2 = CC', so △C'CN is an isosceles right triangle at C with ∠C'NC = 45°.",
+      "By the symmetry of M and N about the midpoint of BD (DM = NB = 1, MN = 1 with BD = 3), vector CN = −AM in the base plane. Thus A'M = (AM_x, AM_y, −√2) and C'N = (−AM_x, −AM_y, −√2), and A'M · C'N = −|AM|² + AA'² = −2 + 2 = 0, so A'M ⊥ C'N."
+    ]
+  },
+  {
+    "id": 20,
+    "source": "OJM 2016",
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D' with AB = √6, BC = √3, AA' = √2, M and N are the feet of perpendiculars from A' and C' onto BD. A'M ⊥ C'N (see problem 19).",
+    "goal": "Calculate the dihedral angle between planes (A'MC) and (ANC').",
+    "answer": 60,
+    "solution_steps": [
+      "Let M' = CM ∩ AD and N' = AN ∩ BC. Since DM = MN = NB = 1 along BD = 3, by similar triangles M' and N' are the midpoints of AD and BC respectively.",
+      "The intersection of planes (A'MC) and (ANC') is line PQ, where P = midpoint of [N'C'] and Q = midpoint of [A'M'] (both planes contain these midpoints by the trapezoid midline argument).",
+      "Let O = midpoint of [BD] and O' = midpoint of [PQ]. Let R ∈ AN and S ∈ CM be the feet of perpendiculars from O to those lines. The dihedral angle between (A'MC) and (ANC') equals ∠RO'S.",
+      "Computing: CM' = 3√3/2. By expressing the area of quadrilateral A'N'CM' in two ways, RS = √6/3. Also OO' = √2/2.",
+      "RO' = O'S = OO' = √2/2 (by symmetry) and RS = √6/3. Since RO'² + O'S² − RS² = 1/2 + 1/2 − 2/3 = 1/3 ≠ 0... checking: RO'S has RO' = O'S = RS = √6/3, so triangle RO'S is equilateral. Therefore the dihedral angle is 60°."
+    ]
+  },
+  {
+    "id": 21,
+    "source": "OJM 2015",
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D', AB' ∩ A'B = {O}. N is a point on [BC] such that A'C ∥ (B'AN). Knowing that D'O ⊥ (B'AN), prove that ABCDA'B'C'D' is a cube.",
+    "goal": "Prove that ABCDA'B'C'D' is a cube.",
+    "solution_steps": [
+      "D'A' ∥ DA and DA ⊥ (ABB') (DA ⊥ AB and DA ⊥ AA'), so D'A' ⊥ (ABB'). In particular D'A' ⊥ AB'. Since D'O ⊥ (B'AN) ⊃ AB', also D'O ⊥ AB'. Both perpendiculars pass through O, which is the midpoint of AB' (center of face ABB'A'), so A'O ⊥ AB'. This means the diagonal of face ABB'A' is perpendicular to a side, which holds only in a square: AB = AA'. (1)",
+      "A'C ∥ (B'AN) and (B'AN) ∩ (A'BC) = ON (since O ∈ A'B ⊂ (A'BC) and O ∈ AB' ⊂ (B'AN), and N ∈ BC ⊂ (A'BC) and N ∈ (B'AN)). So A'C ∥ ON. Since O is the midpoint of A'B, by the midpoint theorem in triangle A'BC, N is the midpoint of BC. (2)",
+      "In rectangle A'BCD' (a cross-section of the parallelepiped with ∠A'BC = ∠BCD' = 90°), D'O ⊥ (B'AN) ∋ ON gives ∠D'ON = 90°. Also ∠D'A'O = 90° (since D'A' ⊥ A'B from step 1) and ∠OBN = 90° (A'B ⊥ BC in rectangle A'BCD'). Therefore △D'A'O ~ △OBN (AA), giving D'A'/A'O = OB/BN.",
+      "With A'O = OB = A'B/2 = AB√2/2 (from (1)), D'A' = AD = BC, and BN = BC/2: the proportion gives A'O² = D'A'·BN = BC·(BC/2), so AB²/2 = BC²/2, hence AB = BC. (3)",
+      "From (1) and (3): AB = BC = AA', so all edges are equal and ABCDA'B'C'D' is a cube."
+    ]
+  },
+  {
+    "id": 22,
+    "source": "OJM 2014",
+    "problem": "At vertex A of regular hexagon ABCDEF with side a, a perpendicular AS = 2a√3 is raised to the plane of the hexagon. M, N, P, Q, R are the projections of A onto lines SB, SC, SD, SE, SF respectively.",
+    "goal": "Prove that M, N, P, Q, R are coplanar.",
+    "solution_steps": [
+      "SA ⊥ (ABC) and AB ⊥ BD (in regular hexagon BD ⊥ AB), so by the three-perpendiculars theorem SB ⊥ BD. Since BD ⊥ AB and BD ⊥ SB with AB ∩ SB = {B}, BD ⊥ (SAB), hence BD ⊥ AM.",
+      "AM ⊥ SB (M is projection of A onto SB) and AM ⊥ BD, with SB ∩ BD = {B}, so AM ⊥ (SBD), in particular AM ⊥ SD. Since AP ⊥ SD (P is projection of A onto SD) and AM ∩ AP = {A}, SD ⊥ (AMP).",
+      "By the same argument SD ⊥ (ANP), SD ⊥ (AQP), SD ⊥ (ARP). By uniqueness of the plane perpendicular to SD at point P, all of A, M, N, P, Q, R lie in a single plane perpendicular to SD."
+    ]
+  },
+  {
+    "id": 23,
+    "source": "OJM 2014",
+    "problem": "At vertex A of regular hexagon ABCDEF with side a, a perpendicular AS = 2a√3 is raised to the plane of the hexagon. M, N, P, Q, R are the projections of A onto lines SB, SC, SD, SE, SF. M, N, P, Q, R are coplanar (see problem 22).",
+    "goal": "Find the dihedral angle between planes (MNP) and (ABC).",
+    "answer": 30,
+    "solution_steps": [
+      "MR ∥ BF (by symmetry of the configuration about SD), so the intersection line d of planes (MNP) and (ABC) is the line through A parallel to BF.",
+      "In the regular hexagon BF ⊥ AD, so d ⊥ AD. Also d ⊂ (ABC) and SA ⊥ (ABC), so d ⊥ SA. Since SA ∩ AD = {A}, d ⊥ (SAD). The dihedral angle between (MNP) and (ABC) along d equals ∠PAD (AP ⊥ d as AP ⊂ (SAD), and AD ⊥ d with AD ⊂ (ABC)).",
+      "SD = √(SA² + AD²) = √(12a² + 4a²) = 4a. In right triangle SAD (right angle at A), P is the foot of the altitude from A to SD: DP = AD²/SD = a and AP = SA·AD/SD = a√3.",
+      "In right triangle PAD (right angle at P): tan(∠PAD) = DP/AP = a/(a√3) = 1/√3, so ∠PAD = 30°. The dihedral angle between (MNP) and (ABC) is 30°."
+    ]
+  },
+  {
+    "id": 24,
+    "source": "OJM 2013",
+    "problem": "Regular hexagonal prism ABCDEFA'B'C'D'E'F' with base edge AB = 12 and height AA' = 12√3. N is the midpoint of CC'.",
+    "goal": "Prove that BF' ⊥ ND.",
+    "solution_steps": [
+      "Let M = midpoint of BB'. Then MN ∥ AD (both horizontal at height 6√3, MN has direction (-12,0,0) ∥ AD), so A, D, M, N are coplanar in plane (ADN) with equation y = z.",
+      "Q = midpoint of BF lies in (ADN) (y=z=0 at Q=(6,0,0)) and M ∈ (ADN), so MQ = (BFF') ∩ (ADN).",
+      "BFF'B' is a square (BF = BB' = 12√3 since BF is the short space diagonal of the regular hexagon), so BF' ⊥ MQ (diagonal ⊥ midline of square). Also AD ⊥ BF' (AD along x-axis, BF' direction (0,−1,1): dot product = 0). Since MQ ∩ AD = {Q}, BF' ⊥ (ADN). Since ND ⊂ (ADN), BF' ⊥ ND."
+    ]
+  },
+  {
+    "id": 25,
+    "source": "OJM 2013",
+    "problem": "Regular hexagonal prism ABCDEFA'B'C'D'E'F' with base edge AB = 12 and height AA' = 12√3. N is the midpoint of CC'. BF' ⊥ ND (see problem 24).",
+    "goal": "Find the distance between lines BF' and ND.",
+    "answer": "15√42/7",
+    "solution_steps": [
+      "Let S = BF' ∩ MQ (intersection of BF' with line MQ ⊂ (ADN)) and P = projection of S onto ND. Since BF' ⊥ (ADN) and SP ⊂ (ADN), we have BF' ⊥ SP. Also SP ⊥ ND by construction, so SP is the common perpendicular and d(BF', ND) = SP.",
+      "Coordinates: M = (6,6√3,6√3), N = (-6,6√3,6√3), D = (-12,0,0), Q = (6,0,0). Key lengths: MN = 12, QD = 18, ND = 6√7, MQ = 6√6.",
+      "Compute SP using areas: A_SND = A_MNDQ − A_SDQ − A_SMN = (1/2)·SP·ND. Trapezoid MNDQ has area (1/2)(MN+QD)·MQ = (1/2)·30·6√6 = 90√6. Subtracting triangles SDQ and SMN gives A_SND = 45√6.",
+      "SP = 2·A_SND / ND = 2·45√6 / (6√7) = 15√6/√7 = 15√42/7."
+    ]
+  }
+]

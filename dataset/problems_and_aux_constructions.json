@@ -1,0 +1,1586 @@
+[
+  {
+    "id": 1,
+    "problem": "Consider the trapezoid ABCD with AB || CD, AB = 8, BC = 12, CD = 4, and m(angle B) = 60 degrees. Let R be on segment (CB) with CR = 4, and let E be a point such that EA perpendicular to plane (ABC) and EA = x. (a) If d(E, BC) = 8, find x. (b) Find the distance from D to plane (EAR).",
+    "aux_constructions": [
+      "Let T be the foot of the perpendicular from A to line BC."
+    ]
+  },
+  {
+    "id": 2,
+    "problem": "Let ABCD be a tetrahedron with AB * CD = AD * BC and AB different from AD. (a) Show that the bisectors of angles BAD and BCD and the line BD are concurrent at a point S. (b) If R in (AB), T in (AD), V in (BC), P in (CD) are chosen so that BR = TD and BV = PD, and if E, O, F are the midpoints of segments (RT), (BD), (VP) respectively, show that planes (EOF) and (ASC) are parallel.",
+    "aux_constructions": [
+      "Let N be the symmetric (reflection) of T with respect to O."
+    ]
+  },
+  {
+    "id": 3,
+    "problem": "A quadrilateral pyramid has all edges of length 6 cm. Find the area of the quadrilateral whose vertices are the centroids of the lateral faces.",
+    "aux_constructions": [
+      "Let M and N be the midpoints of two opposite base edges (with F, G the centroids of the corresponding lateral faces lying on the apothems SM, SN), forming similar triangles SFG and SNM."
+    ]
+  },
+  {
+    "id": 4,
+    "problem": "Let ABCD be a regular tetrahedron and let P be a point in space situated at the same distance r from all four faces of the tetrahedron. Express the total surface area of the tetrahedron in terms of r.",
+    "aux_constructions": [
+      "Let P be the point situated at distance r from each of the four faces (the incenter of the tetrahedron)."
+    ]
+  },
+  {
+    "id": 5,
+    "problem": "Consider the tetrahedron ABCD and the points M on (BC), N on (DC), P on (BD), R on (AM), S on (AN), T on (AP) such that MB/MC = 1/3, ND/NC = 1/2, PD/PB = 3/2, RA/RM = 2, SA/SN = 3/2 and PT/AT = 2/5. a) Prove that the lines BN, CP and DM are concurrent. b) If BN ∩ CP ∩ DM = {O}, prove that the lines AO, BS, CT and DR are concurrent.",
+    "aux_constructions": [
+      "Let G1 be the intersection point of lines AO and BS (they are coplanar, both lying in plane (ABN)).",
+      "Let G2 be the intersection point of lines AO and CT (they are coplanar, both lying in plane (ACP)).",
+      "Let G3 be the intersection point of lines AO and DR (they are coplanar, both lying in plane (ADM))."
+    ]
+  },
+  {
+    "id": 6,
+    "problem": "Consider the rectangular parallelepiped ABCDA'B'C'D'. Let E and F be the midpoints of edges [BC] and [CD] respectively, and let P and Q be the projections of A onto A'B and A'D respectively. Given that AB = 3√2 cm, AA' = 8 cm, and A'F ⊥ DE, show that: a) DE ⊥ AF and ABCD is a square; b) A'C ⊥ AP; c) Compute the distance from point A' to the plane (APQ).",
+    "aux_constructions": [
+      "Let R be the intersection of line A'C with the plane (APQ); then A'R equals the distance from A' to plane (APQ)."
+    ]
+  },
+  {
+    "id": 7,
+    "problem": "Triangles ABC and ADE are situated in different planes and have a common median [AM]. Points P, Q, R, S are situated on segments AB, AC, AD, AE respectively, such that AP/AB = AQ/AC = AR/AD = AS/AE. Show that: a) the quadrilateral with vertices P, R, Q, S is a parallelogram; b) if (AM) is also perpendicular to the appropriate configuration, then PRQS is a rectangle.",
+    "aux_constructions": [
+      "Let O be the midpoint of segment PQ.",
+      "Let G be the midpoint of segment SR."
+    ]
+  },
+  {
+    "id": 8,
+    "problem": "Consider VABCD a regular quadrilateral pyramid. Let M be the midpoint of edge BC and O the center of the base ABCD. Given AB = 60 cm and VO = 40 cm, determine: a) the position of the point P in plane (VAD) for which the perimeter of triangle OPM is minimum; b) the minimum value of the perimeter of triangle OPM.",
+    "aux_constructions": [
+      "Let N be the midpoint of segment (AD).",
+      "Let E be the foot of the perpendicular from O to VN (E lies on VN, in plane (VAD)).",
+      "Let Q be the symmetric of point O with respect to E.",
+      "Let T be the foot of the perpendicular from M to plane (VAD) used to compare the lengths via similar triangles QEP and MTP."
+    ]
+  },
+  {
+    "id": 9,
+    "problem": "Consider the cube ABCDA'B'C'D' and the points M and N which are the projections of point A onto the bisector of angle ABD' and onto the bisector of angle AB'D' respectively. i) Show that: a) MN ⊥ AC; b) the lines AA' and MN are non-coplanar (skew). ii) How many planes are equidistant from the points M, N, A and A'? Justify.",
+    "aux_constructions": [
+      "Let M' be the intersection of line AM with line BD'.",
+      "Let E, F, G, H, I, K be the midpoints of edges AM, NM, NA, AA', A'N and A'M respectively of tetrahedron AMNA'."
+    ]
+  },
+  {
+    "id": 10,
+    "problem": "Consider a cube with edge length sqrt(47). a) Show that inside the cube there exist at least three points M, N, P such that MN = NP = PM = sqrt(53). b) Let ABC be an equilateral triangle of side AB = sqrt(53) situated inside the cube. Show that there exists a point K outside the cube such that the pyramid ABCK has all edges of equal length.",
+    "aux_constructions": [
+      "Inscribe an equilateral triangle of side sqrt(53) inside the diagonal section of the cube (a rectangle of dimensions sqrt(94) by sqrt(47)).",
+      "Construct the two regular tetrahedra ABCD and ABCE situated on opposite sides of the face [ABC]."
+    ]
+  },
+  {
+    "id": 11,
+    "problem": "Consider the regular quadrilateral prism ABCDA'B'C'D' in which the measure of the angle between line AC' and plane (BCB') is 30°. Show that the measure of the angle between planes (ABD') and (ADC) is equal to the measure of the angle between planes (ABD') and (AA'C).",
+    "aux_constructions": [
+      "Let O be the intersection of AC and BD.",
+      "Let E be the foot of the perpendicular from O to AC' (E lies on AC')."
+    ]
+  },
+  {
+    "id": 12,
+    "problem": "Let ABCD be a tetrahedron in which angle BAC ≡ angle ACD and angle ABD ≡ angle BDC. Show that AB = CD.",
+    "aux_constructions": [
+      "Let M, N, P be the midpoints of segments (BC), (AD), (AC) respectively."
+    ]
+  },
+  {
+    "id": 13,
+    "problem": "Consider the cube ABCDA'B'C'D'. Let AC ∩ BD = {O}, and let M be the centroid of triangle BCB'. Show that D'O ⊥ (AMC).",
+    "aux_constructions": [
+      "Let P be the intersection of line CM with edge BB' (P turns out to be the midpoint of segment BB')."
+    ]
+  },
+  {
+    "id": 14,
+    "problem": "Consider the rectangular parallelepiped ABCDA'B'C'D' with AB = a, BC = b, a < b. Suppose there exists a point M on segment (BB'), with MB < MB', such that triangles AMC and A'MC' are both isosceles. Determine: a) the length of segment [AA']; b) the measure of angle A'MC.",
+    "aux_constructions": [
+      "Let N be the intersection of line MC' with line BC."
+    ]
+  },
+  {
+    "id": 15,
+    "problem": "In triangle ABC let A' ∈ (BC), B' ∈ (AC), C' ∈ (AB) be such that (A'A is the bisector of angle B'A'C' and AA' ∩ BB' ∩ CC' = {O}. On the perpendicular to the plane (ABC) at O take a point V. Show that line BC is perpendicular to line VA.",
+    "aux_constructions": [
+      "Let M be the intersection of the line through A parallel to BC with line A'C', and let N be the intersection of the same parallel with line A'B'."
+    ]
+  },
+  {
+    "id": 16,
+    "problem": "Consider the tetrahedron ABCD and a point M in the interior of triangle BCD. The lines through M parallel to edges AB, AC, AD meet the faces (ACD), (ABD), and (ABC) in the points E, F, G respectively. If plane (BCD) is parallel to plane (EFG), show that M is the centroid of triangle BCD.",
+    "aux_constructions": [
+      "Let R be the intersection of line BM with segment CD.",
+      "Let S be the intersection of line CM with segment BD.",
+      "Let T be the intersection of line DM with segment BC."
+    ]
+  },
+  {
+    "id": 17,
+    "problem": "Let ABCDA'B'C'D' be a cube of side 9 cm, and let E and F be two points on segments (AD) and (B'C') respectively such that AE = FC' = 3 cm. a) Compute the area of quadrilateral A'FCE. b) If {M} = A'F ∩ C'D' and N is the intersection of line EM with plane (BCC'), determine the length of segment FN.",
+    "aux_constructions": [
+      "Let P be the foot of the perpendicular from C' to line A'M (so C'P ⊥ A'M, and consequently CP ⊥ A'M)."
+    ]
+  },
+  {
+    "id": 18,
+    "problem": "Consider a regular quadrilateral pyramid (square-based, with apex above the center of the base) having all edges equal to l. Inside this pyramid is inscribed a regular quadrilateral prism (square-based right prism) of maximum volume. Determine the volume of this prism.",
+    "aux_constructions": [
+      "Let V be the apex of the pyramid and ABCD its square base.",
+      "Section the pyramid by the plane through the apex V and two opposite vertices A and C of the base, obtaining triangle VAC.",
+      "Let E and F be the vertices of the prism's top base lying on edges VA-side and VC-side respectively (in the plane VAC), and let E' be the foot of the perpendicular from E to AC."
+    ]
+  },
+  {
+    "id": 19,
+    "problem": "A regular triangular pyramid (P) is cut by a plane parallel to its base. Show that the maximum volume that a pyramid (P') can have, with this cross-section as its base and apex at the center of the base of (P), is 4/27 of the volume of (P).",
+    "aux_constructions": [
+      "Let L, H, A, V denote the base edge, height, base area, and volume of pyramid (P) respectively, and l, h, A', V' the analogous quantities for the inscribed pyramid (P')."
+    ]
+  },
+  {
+    "id": 20,
+    "problem": "Let ABCDA'B'C'D' be a cube with edges of length 12, and let M and N lie on segments BB' and DD' respectively with BM/BB' = 1/4 and DN/DD' = 2/3. Determine the area of the section of the cube determined by plane (AMN).",
+    "aux_constructions": [
+      "Let B'' be the point on edge CC' such that BB'' is parallel to AN.",
+      "Let P be the point on edge CC' such that MP is parallel to BB''.",
+      "Let E be the intersection point of line MP with line BC.",
+      "Let Q be the foot of the perpendicular from M to line AE."
+    ]
+  },
+  {
+    "id": 21,
+    "problem": "Lines e and f are skew. Points A and B are distinct points on line e, and M is the midpoint of segment [AB]. Let a, b, m denote the distances from A, B, M respectively to line f. (a) Show that m < sqrt((a^2 + b^2)/2). (b) If e is perpendicular to f and a is different from b, show that there exists a point N on segment (AB) such that the distance n from N to line f satisfies n = sqrt((a^2 + b^2)/2).",
+    "aux_constructions": [
+      "Let alpha be the plane parallel to line e that contains line f.",
+      "Let A1, B1, M1 be the orthogonal projections of A, B, M respectively onto plane alpha.",
+      "In part (b), let C be the orthogonal projection of line e onto line f."
+    ]
+  },
+  {
+    "id": 22,
+    "problem": "Let ABCDA'B'C'D' be a rectangular parallelepiped. Let E and F be the midpoints of edges [BC] and [CD] respectively, and let P and Q be the projections of A onto A'B and A'D respectively. Given AB = 3*sqrt(2) cm, AA' = 8 cm, and A'F perpendicular to DE, show that: (a) DE perpendicular to AF and ABCD is a square; (b) A'C perpendicular to AP; (c) compute the distance from A' to plane (APQ).",
+    "aux_constructions": [
+      "Let R be the intersection point of line A'C with plane (APQ)."
+    ]
+  },
+  {
+    "id": 23,
+    "problem": "The base of pyramid VABC is the equilateral triangle ABC. Show that if the four faces of the pyramid have equal areas, then VABC is a regular tetrahedron.",
+    "aux_constructions": [
+      "Let O be the foot of the perpendicular from V to the plane of the base (ABC).",
+      "Let M, N, P be the feet of the perpendiculars from O to sides AB, BC, CA respectively."
+    ]
+  },
+  {
+    "id": 24,
+    "problem": "Let ABCD be a tetrahedron and let M, N be the midpoints of edges (BC) and (AD). (a) Verify Euler's identity AB^2 + CD^2 + AC^2 + BD^2 = BC^2 + AD^2 + 4*MN^2. (b) Suppose the tetrahedron ABCD has opposite edges congruent (AB = CD, AC = BD, AD = BC). Show that the faces of the tetrahedron are acute triangles.",
+    "aux_constructions": [
+      "Let P be the midpoint of segment (AC) (used together with the given midpoints M of BC and N of AD)."
+    ]
+  },
+  {
+    "id": 25,
+    "problem": "In a tetrahedron ABCD, angle BAC is congruent to angle ACD and angle ABD is congruent to angle BDC. Show that AB = CD.",
+    "aux_constructions": [
+      "Let M be the midpoint of segment (BC).",
+      "Let N be the midpoint of segment (AD).",
+      "Let P be the midpoint of segment (AC)."
+    ]
+  },
+  {
+    "id": 26,
+    "problem": "Consider a cube of edge length sqrt(47). (a) Show that inside the cube there exist three points M, N, P with MN = NP = PM = sqrt(53). (b) Given an equilateral triangle ABC with side AB = sqrt(53) inside the cube, show that there exists a point K outside the cube such that pyramid ABCK has all edges of equal lengths.",
+    "aux_constructions": [
+      "In part (a), inscribe an equilateral triangle of side sqrt(53) in the diagonal cross-section of the cube (a rectangle of dimensions sqrt(94) by sqrt(47)).",
+      "In part (b), construct the two regular tetrahedra ABCD and ABCE on opposite sides of triangle ABC."
+    ]
+  },
+  {
+    "id": 27,
+    "problem": "Let ABCDA'B'C'D' be a cube of edge length 9 cm, and let E and F be points on segments (AD) and (B'C') respectively with AE = FC' = 3 cm. (a) Compute the area of quadrilateral A'FCE. (b) If {M} = A'F intersect C'D' and N is the intersection of line EM with plane (BCC'), find the length of segment FN.",
+    "aux_constructions": [
+      "Let P be the foot of the perpendicular from C' to line A'M."
+    ]
+  },
+  {
+    "id": 28,
+    "problem": "Consider the regular quadrilateral prism ABCDA'B'C'D' with m(angle(AC', plane (BCB'))) = 30 degrees. Show that the measure of the angle between planes (ABD') and (ADC) equals the measure of the angle between planes (ABD') and (AA'C).",
+    "aux_constructions": [
+      "Let {O} = AC intersect BD.",
+      "Let E be the foot of the perpendicular from O to line AC' (with E on AC')."
+    ]
+  },
+  {
+    "id": 29,
+    "problem": "Let ABCD be a tetrahedron and let M on (BC), N on (DC), P on (BD), R on (AM), S on (AN), T on (AP) satisfy MB/MC = 1/3, ND/NC = 1/2, PD/PB = 3/2, RA/RM = 2, SA/SN = 3/2 and PT/AT = 2/5. (a) Show that lines BN, CP and DM are concurrent. (b) If {O} = BN intersect CP intersect DM, show that lines AO, BS, CT and DR are concurrent.",
+    "aux_constructions": [
+      "Let G1 be the intersection point of lines AO and BS (both inside plane (ABN)).",
+      "Let G2 be the intersection point of lines AO and CT (both inside plane (ACP)).",
+      "Let G3 be the intersection point of lines AO and DR (both inside plane (ADM))."
+    ]
+  },
+  {
+    "id": 30,
+    "problem": "Let VABCD be a regular quadrilateral pyramid. Let M be the midpoint of edge BC and O the center of base ABCD, with AB = 60 cm and VO = 40 cm. (a) Determine the position of the point P in plane (VAD) for which the perimeter of triangle OPM is minimum. (b) Compute the minimum value of the perimeter of triangle OPM.",
+    "aux_constructions": [
+      "Let N be the midpoint of edge AD.",
+      "Let E be the foot of the perpendicular from O to line VN (in plane (VAD)).",
+      "Let Q be the reflection of O across point E."
+    ]
+  },
+  {
+    "id": 31,
+    "problem": "Consider trapezoid ABCD with AB parallel to CD, AB = 8, BC = 12, CD = 4 and m(angle B) = 60 degrees. Let R lie on segment (CB) with CR = 4, and let E be a point such that EA is perpendicular to plane (ABC) and EA = x. (a) If d(E, BC) = 8, find x. (b) Compute the distance from point D to plane (EAR).",
+    "aux_constructions": [
+      "Let T be the foot of the perpendicular from A to line BC."
+    ]
+  },
+  {
+    "id": 32,
+    "problem": "Let ABCDA'B'C'D' be a cube with edge AB = a. Consider points E in (AB) and F in (BC) such that AE + CF = EF. Calculate the distance from D' to line EF.",
+    "aux_constructions": [
+      "Let P be the projection of D onto line EF."
+    ]
+  },
+  {
+    "id": 33,
+    "problem": "In cube ABCDA'B'C'D', let P be the projection of C' onto diagonal A'C. Prove that AP ⊥ D'P.",
+    "aux_constructions": [
+      "Let S be the foot of the perpendicular from P to AC.",
+      "Let T be the foot of the perpendicular from P to A'D'."
+    ]
+  },
+  {
+    "id": 34,
+    "problem": "Let ABCD be a right trapezoid with m(∠D) = 90°, AB ∥ CD, AB = 2 cm, DC = 6 cm, AD = 4√3 cm. On the perpendicular in D to plane (ABC) consider point E such that DE = 8 cm. Let M ∈ BC such that BM = 2 cm. Calculate the distance from point D to plane (AEM).",
+    "aux_constructions": [
+      "Let F be the foot of the perpendicular from D to EM."
+    ]
+  },
+  {
+    "id": 35,
+    "problem": "In triangle ABC, m(∠A) = 90°, tan(∠B) = √2/2, BC = 5√6 cm. Let D be the midpoint of AB. Point M satisfies MA ⊥ plane(ABC) and MA = 4√6 cm. Find the distance from M to line CD.",
+    "aux_constructions": [
+      "Let N be the foot of the perpendicular from A to CD in plane (ABC)."
+    ]
+  },
+  {
+    "id": 36,
+    "problem": "In cube ABCDA'B'C'D' with edge length a, consider M ∈ BC and N ∈ DD'. Let {P} = AC ∩ DM and {Q} = NC ∩ DC'. Prove that PQ ∥ (ABC') if and only if BM = ND'.",
+    "aux_constructions": [
+      "Let O₁ and O₂ be the centers of faces BCB'C' and ADD'A' respectively.",
+      "Drop perpendiculars PP₁ ⊥ plane(ABC'D') and QQ₁ ⊥ plane(ABC'D') from P and Q respectively."
+    ]
+  },
+  {
+    "id": 37,
+    "problem": "On the plane of equilateral triangle ABC with AB = 6 cm, perpendiculars A'A ⊥ (ABC), B'B ⊥ (ABC), C'C ⊥ (ABC) are raised on the same side of plane (ABC), with AA' = BB' = 6√3 cm. Find the distance from A to plane (A'BC).",
+    "aux_constructions": [
+      "Let M be the midpoint of BC.",
+      "Let T be the foot of the perpendicular from A to line A'M."
+    ]
+  },
+  {
+    "id": 38,
+    "problem": "On the plane of equilateral triangle ABC with AB = 6 cm, perpendiculars A'A ⊥ (ABC), B'B ⊥ (ABC), C'C ⊥ (ABC) are raised on the same side of plane (ABC), with AA' = BB' = 6√3 cm. Find the sine of the angle between lines A'B and B'C.",
+    "aux_constructions": [
+      "Extend segment [AB] to point E such that BE = AB.",
+      "Let F be the foot of the perpendicular from B to line EC."
+    ]
+  },
+  {
+    "id": 39,
+    "problem": "On the plane of rectangle ABCD, perpendicular MA is raised. The distances AM, AB, and AD are directly proportional to √2, √3, and √6 respectively, and the distance from M to line BD is 8 cm. Find the measure of the dihedral angle between planes (MBD) and (ABC).",
+    "aux_constructions": [
+      "Let E be the foot of the perpendicular from A to BD."
+    ]
+  },
+  {
+    "id": 40,
+    "problem": "Let ABCDA'B'C'D' be a rectangular parallelepiped. Let G be the midpoint of segment AB' and {E} = A'C ∩ (AB'D'). Given that EG ⊥ A'C and EG ⊥ AB', prove that ABCDA'B'C'D' is a cube.",
+    "aux_constructions": [
+      "Let F be the intersection point of the diagonals of rectangle A'B'C'D'."
+    ]
+  },
+  {
+    "id": 41,
+    "problem": "Let M be a point exterior to the plane of trapezoid ABCD (AD ∥ BC), and E, F the projections of M onto lines AD and BC respectively. Prove that (MEF) ⊥ (ABCD).",
+    "aux_constructions": [
+      "Let O be the foot of the perpendicular from M to plane (ABCD)."
+    ]
+  },
+  {
+    "id": 42,
+    "problem": "Right trapezoid ABCD with m(∠A) = m(∠D) = 90°, m(∠B) = 60°, AB = 2DC, DC = 5. At O (intersection of diagonals), perpendicular OM is raised to the plane of the trapezoid with OM = 5√33/3. Let P be the foot of the perpendicular from O to BC in plane (ABCD). Calculate the distance from point O to plane (MCB).",
+    "aux_constructions": [
+      "Let T be the foot of the perpendicular from A to line BC."
+    ]
+  },
+  {
+    "id": 43,
+    "problem": "ABCD is a tetrahedron and G₁, G₂, G₃ are the centroids of triangles DBC, DAC, and DAB respectively. Prove that plane (G₁G₂G₃) ∥ plane (ABC).",
+    "aux_constructions": [
+      "Let M, N, P be the midpoints of [BC], [AB], and [AC] respectively."
+    ]
+  },
+  {
+    "id": 44,
+    "problem": "ABCD is a tetrahedron and G₁, G₂, G₃ are the centroids of triangles DBC, DAC, and DAB respectively. Calculate the ratio of the areas of triangles G₁G₂G₃ and ABC.",
+    "aux_constructions": [
+      "Let M, N, P be the midpoints of BC, AB, and AC respectively."
+    ]
+  },
+  {
+    "id": 45,
+    "problem": "In cube ABCDA'B'C'D' with edge AB = 1 cm, M and N are the centers of faces ABB'A' and BCC'B' respectively. Plane (CMD) intersects line BC' at point P, and Q is the midpoint of [BC]. Prove that P, Q, B' are collinear.",
+    "aux_constructions": [
+      "Let S be the midpoint of [BB']."
+    ]
+  },
+  {
+    "id": 46,
+    "problem": "In cube ABCDA'B'C'D' with edge 10 cm, M is the midpoint of [B'C'] and N is the midpoint of [C'D']. Find the cosine of the angle between lines AM and BN.",
+    "aux_constructions": [
+      "Let Q be the point on line D'C' such that AQ ∥ BN."
+    ]
+  },
+  {
+    "id": 47,
+    "problem": "In regular triangular prism ABCA'B'C' the ratio of the base side to the height is √2. M is the midpoint of [BC]. Prove that B'C ⊥ C'A.",
+    "aux_constructions": [
+      "Let N be the point on BC such that C'N ∥ B'C."
+    ]
+  },
+  {
+    "id": 48,
+    "problem": "In cube ABCDA'B'C'D' with edge a, M, N, P are the midpoints of [CC'], [A'D'], [C'D'] respectively. Find a trigonometric value of the angle between lines BM and NP.",
+    "aux_constructions": [
+      "Let Q be the midpoint of AA'."
+    ]
+  },
+  {
+    "id": 49,
+    "problem": "In cube ABCDA'B'C'D' with edge 6 cm, M is the midpoint of [CC']. Find the area of triangle A'BM.",
+    "aux_constructions": [
+      "Let R be the foot of the perpendicular from B' to line BM."
+    ]
+  },
+  {
+    "id": 50,
+    "problem": "Regular triangular prism ABCA'B'C' with AB = AA' = 12 cm. Point M is on edge AA'. Determine the position of M on AA', given that the distance from A to plane (MBC) is 3√3 cm.",
+    "aux_constructions": [
+      "Let D be the midpoint of BC."
+    ]
+  },
+  {
+    "id": 51,
+    "problem": "Regular triangular prism ABCA'B'C' with AB = AA' = 12 cm. N and P are the midpoints of BB' and CC' respectively. Find the sine of the angle between lines AP and A'N.",
+    "aux_constructions": [
+      "Let M be the midpoint of AA'."
+    ]
+  },
+  {
+    "id": 52,
+    "problem": "Regular triangular prism ABCDEF with DA ⊥ (ABC), DA = AB = 6 cm. G is the centroid of △DEF, O is the center of face BCFE, P is the midpoint of [EF]. Prove that AF ∥ (DBP).",
+    "aux_constructions": [
+      "Let Q be the midpoint of BD."
+    ]
+  },
+  {
+    "id": 53,
+    "problem": "Regular triangular prism ABCDEF with DA ⊥ (ABC), DA = AB = 6 cm. P is the midpoint of [EF]. Calculate the distance from line BC to plane (AFE).",
+    "aux_constructions": [
+      "Let M be the midpoint of BC.",
+      "Let H be the foot of the perpendicular from M to line AP."
+    ]
+  },
+  {
+    "id": 54,
+    "problem": "Four non-coplanar points A, B, C, D with AC + BD = CD. E is the intersection of the bisector of ∠ACD with line AD. P is the projection of B onto the bisector of ∠BDC. CP ∩ BD = {F}. Prove that EF ∥ (ABC).",
+    "aux_constructions": [
+      "Let M = BP ∩ CD and N = DP ∩ BC."
+    ]
+  },
+  {
+    "id": 55,
+    "problem": "Cube ABCDA'B'C'D' with AB = 4 cm. BC' ∩ CB' = {O'}. AO' ∩ D'C' = {P}. Find the distance from point P to line AC.",
+    "aux_constructions": [
+      "Let Q be the point on DC such that PQ ∥ CC'.",
+      "Let E be the foot of the perpendicular from Q to AC.",
+      "Let R = AC ∩ BD."
+    ]
+  },
+  {
+    "id": 56,
+    "problem": "Let ABCD be a parallelogram with BD ⊥ AD and the angle between the diagonals equal to 45°. BN ⊥ AC with N ∈ AC, and DM ⊥ (ABC). P is the reflection of C with respect to B. DM = a√2, DA = 2a. Find the distance from point D to plane (AMP).",
+    "aux_constructions": [
+      "Let H be the foot of the perpendicular from D to MA."
+    ]
+  },
+  {
+    "id": 57,
+    "problem": "Let ABCD be a parallelogram with BD ⊥ AD and the angle between the diagonals equal to 45°. BN ⊥ AC with N ∈ AC, and DM ⊥ (ABC). P is the reflection of C with respect to B. DM = a√2, DA = 2a. Find the distance from point M to line PN.",
+    "aux_constructions": [
+      "Let Q be the midpoint of AB."
+    ]
+  },
+  {
+    "id": 58,
+    "problem": "Let ABCA'B'C' be a triangular frustum. Consider points D ∈ (AA'), E ∈ (BB'), and F ∈ (CC') such that planes (AEF) and (DB'C') are parallel. Prove that planes (A'EF) and (DBC) are parallel.",
+    "aux_constructions": [
+      "Let V be the apex of the pyramid from which the frustum is obtained."
+    ]
+  },
+  {
+    "id": 59,
+    "problem": "In cube ABCDA'B'C'D', consider points M ∈ (CD') and N ∈ (DA'). Show that MN is the common perpendicular of lines CD' and DA' if and only if D'M/D'C = DN/DA' = 1/3.",
+    "aux_constructions": [
+      "Let P be the midpoint of edge DD'."
+    ]
+  },
+  {
+    "id": 60,
+    "problem": "Let ABCDA'B'C'D' be a rectangular parallelepiped with AB = √6, BC = √3, AA' = √2. M and N are the feet of the perpendiculars from A' and C' onto BD respectively. Calculate the measure of the angle between planes (A'MC) and (ANC').",
+    "aux_constructions": [
+      "Let M' = CM ∩ AD and N' = AN ∩ BC.",
+      "Let P and Q be the midpoints of [N'C'] and [A'M'] respectively.",
+      "Let O and O' be the midpoints of [BD] and [PQ] respectively.",
+      "Let R ∈ AN and S ∈ CM be the intersections of the perpendicular from O onto AN and CM respectively."
+    ]
+  },
+  {
+    "id": 61,
+    "problem": "Let ABCDA'B'C'D' be a cube with side a. M and P are the midpoints of [AB] and [DD'] respectively. Prove that MP ⊥ A'C.",
+    "aux_constructions": [
+      "Let O be the midpoint of [A'C]."
+    ]
+  },
+  {
+    "id": 62,
+    "problem": "Let ABCDA'B'C'D' be a cube with side a. M and P are the midpoints of [AB] and [DD'] respectively. Calculate the distance between lines MP and A'C.",
+    "aux_constructions": [
+      "Let O be the midpoint of [A'C].",
+      "Let S be the midpoint of [MP]."
+    ]
+  },
+  {
+    "id": 63,
+    "problem": "Let ABCA'B'C' be a right prism. M ∈ (BC), N ∈ (CA), P ∈ (AB) are such that A'M, B'N, and C'P are pairwise perpendicular and concurrent. Prove that the prism ABCA'B'C' is regular.",
+    "aux_constructions": [
+      "Let {O} = A'M ∩ B'N ∩ C'P."
+    ]
+  },
+  {
+    "id": 64,
+    "problem": "Let ABCA'B'C' be a regular prism with AA'/AB = √6/4. Prove that there exist M ∈ (BC), N ∈ (CA), P ∈ (AB) such that lines A'M, B'N, and C'P are pairwise perpendicular and concurrent.",
+    "aux_constructions": [
+      "Let M, N, P be the midpoints of [BC], [CA], [AB] respectively.",
+      "Let O be the intersection of the diagonals of trapezoid A'B'MN (satisfying A'O/OM = B'O/ON = 2)."
+    ]
+  },
+  {
+    "id": 65,
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D', M is the center of face ABB'A'. M₁ and M₂ are the projections of M onto lines B'C and AD' respectively. If (MM₁M₂) ∩ (ABC) = d, prove that d ∥ AD.",
+    "aux_constructions": [
+      "Let J be the foot of the perpendicular from M₁ to B'C', J ∈ B'C'.",
+      "Let T be the foot of the perpendicular from M₂ to AD, T ∈ AD.",
+      "Let K be the intersection point of the diagonals of parallelogram M₁JM₂T."
+    ]
+  },
+  {
+    "id": 66,
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D', M is the center of face ABB'A'. M₁ and M₂ are the projections of M onto lines B'C and AD' respectively. Prove that m(∠((MM₁M₂), (ABC))) = 45° if and only if BC/AB = BB'/BC + BC/BB'.",
+    "aux_constructions": [
+      "Let L = MM₁ ∩ AC and S = MM₂ ∩ (ABC).",
+      "Let V be the foot of the perpendicular from A to LM₁.",
+      "Let U be the midpoint of [LS].",
+      "Let I be the foot of the perpendicular from B to B'C', I ∈ B'C'."
+    ]
+  },
+  {
+    "id": 67,
+    "problem": "Consider rectangular parallelepiped ABCDA'B'C'D' such that the dihedral angle between planes (A'BD) and (C'BD) is 90°, and the dihedral angle between planes (AB'C) and (D'B'C) is 60°. Determine the measure of the dihedral angle between planes (BC'D) and (A'C'D).",
+    "aux_constructions": [
+      "Let P be the projection of A onto BD.",
+      "Let P' be the projection of C onto BD."
+    ]
+  },
+  {
+    "id": 68,
+    "problem": "In regular hexagonal prism ABCDEFA₁B₁C₁D₁E₁F₁, P and Q are the projections of A onto lines A₁B and A₁C respectively, and R and S are the projections of D₁ onto lines A₁D and C₁D respectively. Determine the measure of the angle between planes (AQP) and (D₁RS).",
+    "aux_constructions": [
+      "Let T be the projection of A onto line A₁D."
+    ]
+  },
+  {
+    "id": 69,
+    "problem": "In regular hexagonal prism ABCDEFA₁B₁C₁D₁E₁F₁, P and Q are the projections of A onto lines A₁B and A₁C respectively, and R and S are the projections of D₁ onto lines A₁D and C₁D respectively. Show that arc AQP ≡ arc D₁RS.",
+    "aux_constructions": [
+      "Let T be the projection of A onto line A₁D.",
+      "Let O be the midpoint of edge AA₁."
+    ]
+  },
+  {
+    "id": 70,
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D' with AB = a, AD = b, AA' = c (a > b > c > 0), E and F are the projections of A onto A'D and A'B respectively, M and N are the projections of C onto C'D and C'B respectively. Let DF ∩ BE = {G} and DN ∩ BM = {P}. Prove that planes (A'AG) and (C'CP) are parallel and find the distance between them.",
+    "aux_constructions": [
+      "Let H = A'G ∩ BD.",
+      "Let R = C'P ∩ BD."
+    ]
+  },
+  {
+    "id": 71,
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D' with AB = a, AD = b, AA' = c (a > b > c > 0), E and F are the projections of A onto A'D and A'B respectively, M and N are the projections of C onto C'D and C'B respectively. Let DF ∩ BE = {G} and DN ∩ BM = {P}. Prove that line GP is parallel to plane (ABC) and find the distance from GP to plane (ABC).",
+    "aux_constructions": [
+      "Let H = A'G ∩ BD and R = C'P ∩ BD.",
+      "Let G' be the point on AH such that GG' ∥ AA'.",
+      "Let P' be the point on CR such that PP' ∥ CC'."
+    ]
+  },
+  {
+    "id": 72,
+    "problem": "Inside cube ABCDA'B'C'D', consider a regular quadrilateral pyramid SABCD with base ABCD such that the angle between planes (SA'B') and (SC'D') is 30°. Find the angle between the apothem of pyramid SABCD and plane (ABC).",
+    "aux_constructions": [
+      "Let U ∈ AB and V ∈ CD be the intersections of the plane through S parallel to (AA'D'D) with edges AB and CD, forming square UU'V'V.",
+      "Let S' be the point inside square UU'V'V such that triangle UVS' is equilateral."
+    ]
+  },
+  {
+    "id": 73,
+    "problem": "Inside cube ABCDA'B'C'D', consider a regular quadrilateral pyramid SABCD with base ABCD such that the angle between planes (SA'B') and (SC'D') is 30°. Let M be a point on edge A'D' for which angle A'B'M = 30°. Determine the tangent of the angle between planes (MAB') and (SAB).",
+    "aux_constructions": [
+      "Let T be the point on AM such that B'T ⊥ AM."
+    ]
+  },
+  {
+    "id": 74,
+    "problem": "Let ABCDA'B'C'D' be a rectangular parallelepiped with M on BC and N on DD' such that CM/MB = DN/ND' = k. Let P = DM ∩ AC and Q = CN ∩ DC'. (a) Show that line PQ is parallel to plane (ABC'). (b) If the angle between PQ and plane (ABC) is 30°, find the value of k for which the parallelepiped is a cube.",
+    "aux_constructions": [
+      "Let {X} = DM ∩ AB."
+    ]
+  },
+  {
+    "id": 75,
+    "problem": "Let SABCD be a pyramid with parallelogram base ABCD. Points M, N, P, Q are on edges SA, SB, SC, SD respectively such that MNPQ is a parallelogram. (a) If ABCD is a rhombus, show that MNPQ is a rhombus. (b) If ABCD is a rectangle, show that MNPQ is a rectangle.",
+    "aux_constructions": [
+      "Let d₁ = (SAB) ∩ (SCD).",
+      "Let d₂ = (SBC) ∩ (SDA)."
+    ]
+  },
+  {
+    "id": 76,
+    "problem": "Consider a tetrahedron ABCD where angle BAC + angle CAD + angle DAB = 180°, angle ABC ≡ angle DAB, and the projection of vertex D onto plane (ABC) is the orthocenter of triangle ABC. Prove that AB = AC and DB = DC.",
+    "aux_constructions": [
+      "Let BE and CF be the altitudes from B and C in triangle ABC, and let H be their intersection (the orthocenter).",
+      "Let D₁ be the position of vertex D when triangle DAB is unfolded into plane (ABC).",
+      "Let D₂ be the position of vertex D when triangle DAC is unfolded into plane (ABC)."
+    ]
+  },
+  {
+    "id": 77,
+    "problem": "Let ABCD be a tetrahedron and M, N the midpoints of edges AC and BD respectively. Show that for any point P on segment MN (P ≠ M, P ≠ N), there exist unique points X on AB and Y on CD such that X, P, Y are collinear.",
+    "aux_constructions": [
+      "Let X ∈ (AB) and Y ∈ (CD) be chosen such that XA/XB = YC/YD = PM/PN.",
+      "Let Q = XY ∩ MN.",
+      "Let {R} = XM ∩ BC."
+    ]
+  },
+  {
+    "id": 78,
+    "problem": "Consider regular quadrilateral pyramid VABCD with base ABCD and M, N, P the midpoints of AD, BC, VA respectively. Prove that the angle of line CP with plane (BAD) is 45° if and only if the angle of line CP with plane (VMN) is 30°.",
+    "aux_constructions": [
+      "Let O be the center of square ABCD.",
+      "Let Q = CP ∩ VO (intersection of medians CP and VO in triangle VAC)."
+    ]
+  },
+  {
+    "id": 79,
+    "problem": "Let ABCA'B'C' be a regular triangular prism with lateral edges AA', BB', CC'. Let D be the midpoint of BC. Construct parallelogram ADB'E. Let F be the orthogonal projection of A' onto line AE, d the intersection line of planes (ADE) and (A'CF), and P the intersection of line d with plane (ABC). Prove that P is the centroid of triangle ABC if and only if AB = AA'√2.",
+    "aux_constructions": [
+      "Let E be the fourth vertex of parallelogram ADB'E (so that AE ∥ DB' and AE = DB').",
+      "Let F be the orthogonal projection of A' onto line AE."
+    ]
+  },
+  {
+    "id": 80,
+    "problem": "Let ABCDA'B'C'D' be a cube. On segments BC and DD' take points M and N respectively such that BM = DN. Prove that line A'M is perpendicular to plane (AB'N).",
+    "aux_constructions": [
+      "Let E ∈ (AD) such that AE = BM."
+    ]
+  },
+  {
+    "id": 81,
+    "problem": "From a point O in the interior of square ABCD, perpendicular OS is raised. M, N, P, Q are the projections of O onto planes (SAB), (SBC), (SCD), (SDA) respectively. Prove that M, N, P, Q are coplanar if and only if O lies on one of the diagonals of the square.",
+    "aux_constructions": [
+      "Let E be the foot of the perpendicular from O to AB and F the foot of the perpendicular from O to AD.",
+      "Let G be the foot of the perpendicular from O to CD and H the foot of the perpendicular from O to BC.",
+      "Let R = MP ∩ OS (= NQ ∩ OS).",
+      "Let T and U be the feet of the perpendiculars from M and P to OS respectively."
+    ]
+  },
+  {
+    "id": 82,
+    "problem": "Let ABCA'B'C' be a regular triangular prism with M, N, P the midpoints of AB, CC', A'C' respectively, and Q a point on edge BC with AB = 18 cm, AA' = 3√3 cm, BQ = 10 cm. Prove that lines MN and PQ are perpendicular.",
+    "aux_constructions": [
+      "Let P' be the midpoint of B'C' and M' the midpoint of A'B'.",
+      "Let {S'} = C'M' ∩ PP'.",
+      "Let Q' be the point on edge AC such that QQ' ∥ AB.",
+      "Let {S} = CM ∩ QQ'."
+    ]
+  },
+  {
+    "id": 83,
+    "problem": "Consider regular triangular prism ABCA'B'C', P the midpoint of CC', D a point on edge BC, and F' a point on edge A'B'. Prove that planes (DPF') and (ABB') are perpendicular if and only if BD = 2·A'F'.",
+    "aux_constructions": [
+      "Let {D'} = DP ∩ B'C'.",
+      "Let {E'} = D'F' ∩ A'C'.",
+      "Let d = (DPF') ∩ (ABC).",
+      "For the converse direction: let F'' be the point on A'B' such that D'F'' ⊥ A'B', and let {E''} = D'F'' ∩ A'C'."
+    ]
+  },
+  {
+    "id": 84,
+    "problem": "In cube ABCDA'B'C'D' with edge 6 cm, let M be the midpoint of BC and N be the midpoint of C'D'. Find the distance from A' to line MN.",
+    "aux_constructions": [
+      "Let P be the foot of the perpendicular from A' to line MN.",
+      "Let Q be the midpoint of B'C' so that MQ lies in the face BCC'B'."
+    ]
+  },
+  {
+    "id": 85,
+    "problem": "In cube ABCDA'B'C'D' with edge 6 cm, let M be the midpoint of AB and P the midpoint of DD'. Prove that MP is perpendicular to A'C.",
+    "aux_constructions": [
+      "Let O be the midpoint of segment A'C.",
+      "Join O to M and O to P to work in the median section of the cube."
+    ]
+  },
+  {
+    "id": 86,
+    "problem": "In cube ABCDA'B'C'D' with edge 6 cm, point E lies on BB' with BE = 1/3 BB'. Determine the angle between lines AE and C'D.",
+    "aux_constructions": [
+      "Through D draw line d parallel to AE.",
+      "Let F be the intersection of d with the plane (DCC')."
+    ]
+  },
+  {
+    "id": 87,
+    "problem": "In cube ABCDA'B'C'D' with edge 6 cm, let O be the center of face ABCD and let M be the midpoint of A'B'. Prove that OM is perpendicular to plane (BCC').",
+    "aux_constructions": [
+      "Let N be the midpoint of AB.",
+      "Use the rectangle ONMB to compare OM with the two intersecting lines BC and BB' in plane (BCC')."
+    ]
+  },
+  {
+    "id": 88,
+    "problem": "In cube ABCDA'B'C'D' with edge 8 cm, let M be the midpoint of BC and N be the midpoint of C'D'. Find the distance from A' to line MN.",
+    "aux_constructions": [
+      "Let P be the foot of the perpendicular from A' to line MN.",
+      "Let Q be the midpoint of B'C' so that MQ lies in the face BCC'B'."
+    ]
+  },
+  {
+    "id": 89,
+    "problem": "In cube ABCDA'B'C'D' with edge 8 cm, let M be the midpoint of AB and P the midpoint of DD'. Prove that MP is perpendicular to A'C.",
+    "aux_constructions": [
+      "Let O be the midpoint of segment A'C.",
+      "Join O to M and O to P to work in the median section of the cube."
+    ]
+  },
+  {
+    "id": 90,
+    "problem": "In cube ABCDA'B'C'D' with edge 8 cm, point E lies on BB' with BE = 2/4 BB'. Determine the angle between lines AE and C'D.",
+    "aux_constructions": [
+      "Through D draw line d parallel to AE.",
+      "Let F be the intersection of d with the plane (DCC')."
+    ]
+  },
+  {
+    "id": 91,
+    "problem": "In cube ABCDA'B'C'D' with edge 8 cm, let O be the center of face ABCD and let M be the midpoint of A'B'. Prove that OM is perpendicular to plane (BCC').",
+    "aux_constructions": [
+      "Let N be the midpoint of AB.",
+      "Use the rectangle ONMB to compare OM with the two intersecting lines BC and BB' in plane (BCC')."
+    ]
+  },
+  {
+    "id": 92,
+    "problem": "In cube ABCDA'B'C'D' with edge 10 cm, let M be the midpoint of BC and N be the midpoint of C'D'. Find the distance from A' to line MN.",
+    "aux_constructions": [
+      "Let P be the foot of the perpendicular from A' to line MN.",
+      "Let Q be the midpoint of B'C' so that MQ lies in the face BCC'B'."
+    ]
+  },
+  {
+    "id": 93,
+    "problem": "In cube ABCDA'B'C'D' with edge 10 cm, let M be the midpoint of AB and P the midpoint of DD'. Prove that MP is perpendicular to A'C.",
+    "aux_constructions": [
+      "Let O be the midpoint of segment A'C.",
+      "Join O to M and O to P to work in the median section of the cube."
+    ]
+  },
+  {
+    "id": 94,
+    "problem": "In cube ABCDA'B'C'D' with edge 10 cm, point E lies on BB' with BE = 3/5 BB'. Determine the angle between lines AE and C'D.",
+    "aux_constructions": [
+      "Through D draw line d parallel to AE.",
+      "Let F be the intersection of d with the plane (DCC')."
+    ]
+  },
+  {
+    "id": 95,
+    "problem": "In cube ABCDA'B'C'D' with edge 10 cm, let O be the center of face ABCD and let M be the midpoint of A'B'. Prove that OM is perpendicular to plane (BCC').",
+    "aux_constructions": [
+      "Let N be the midpoint of AB.",
+      "Use the rectangle ONMB to compare OM with the two intersecting lines BC and BB' in plane (BCC')."
+    ]
+  },
+  {
+    "id": 96,
+    "problem": "In cube ABCDA'B'C'D' with edge 12 cm, let M be the midpoint of BC and N be the midpoint of C'D'. Find the distance from A' to line MN.",
+    "aux_constructions": [
+      "Let P be the foot of the perpendicular from A' to line MN.",
+      "Let Q be the midpoint of B'C' so that MQ lies in the face BCC'B'."
+    ]
+  },
+  {
+    "id": 97,
+    "problem": "In cube ABCDA'B'C'D' with edge 12 cm, let M be the midpoint of AB and P the midpoint of DD'. Prove that MP is perpendicular to A'C.",
+    "aux_constructions": [
+      "Let O be the midpoint of segment A'C.",
+      "Join O to M and O to P to work in the median section of the cube."
+    ]
+  },
+  {
+    "id": 98,
+    "problem": "In cube ABCDA'B'C'D' with edge 12 cm, point E lies on BB' with BE = 4/6 BB'. Determine the angle between lines AE and C'D.",
+    "aux_constructions": [
+      "Through D draw line d parallel to AE.",
+      "Let F be the intersection of d with the plane (DCC')."
+    ]
+  },
+  {
+    "id": 99,
+    "problem": "In cube ABCDA'B'C'D' with edge 12 cm, let O be the center of face ABCD and let M be the midpoint of A'B'. Prove that OM is perpendicular to plane (BCC').",
+    "aux_constructions": [
+      "Let N be the midpoint of AB.",
+      "Use the rectangle ONMB to compare OM with the two intersecting lines BC and BB' in plane (BCC')."
+    ]
+  },
+  {
+    "id": 100,
+    "problem": "In cube ABCDA'B'C'D' with edge a, let M be the midpoint of BC and N be the midpoint of C'D'. Find the distance from A' to line MN.",
+    "aux_constructions": [
+      "Let P be the foot of the perpendicular from A' to line MN.",
+      "Let Q be the midpoint of B'C' so that MQ lies in the face BCC'B'."
+    ]
+  },
+  {
+    "id": 101,
+    "problem": "In cube ABCDA'B'C'D' with edge a, let M be the midpoint of AB and P the midpoint of DD'. Prove that MP is perpendicular to A'C.",
+    "aux_constructions": [
+      "Let O be the midpoint of segment A'C.",
+      "Join O to M and O to P to work in the median section of the cube."
+    ]
+  },
+  {
+    "id": 102,
+    "problem": "In cube ABCDA'B'C'D' with edge a, point E lies on BB' with BE = 5/7 BB'. Determine the angle between lines AE and C'D.",
+    "aux_constructions": [
+      "Through D draw line d parallel to AE.",
+      "Let F be the intersection of d with the plane (DCC')."
+    ]
+  },
+  {
+    "id": 103,
+    "problem": "In cube ABCDA'B'C'D' with edge a, let O be the center of face ABCD and let M be the midpoint of A'B'. Prove that OM is perpendicular to plane (BCC').",
+    "aux_constructions": [
+      "Let N be the midpoint of AB.",
+      "Use the rectangle ONMB to compare OM with the two intersecting lines BC and BB' in plane (BCC')."
+    ]
+  },
+  {
+    "id": 104,
+    "problem": "Let ABCDA'B'C'D' be a rectangular parallelepiped with AB = 3, BC = 4, and AA' = 5. Let E and F be the projections of A onto A'B and A'D. Find the distance from C to plane (AEF).",
+    "aux_constructions": [
+      "Let R be the intersection of line AC' with plane (AEF).",
+      "Let H be the foot of the perpendicular from C to line AR inside plane (ACC'A')."
+    ]
+  },
+  {
+    "id": 105,
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D' with AB = 3, BC = 4, AA' = 5, let M be the midpoint of B'C and N the midpoint of AD'. Prove that plane (AMN) is parallel to a diagonal plane of the box.",
+    "aux_constructions": [
+      "Let O be the center of the parallelepiped.",
+      "Let M' and N' be the reflections of M and N with respect to O."
+    ]
+  },
+  {
+    "id": 106,
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D' with AB = 3, BC = 4, AA' = 5, the plane through A, C', and the midpoint M of BB' cuts DD' at N. Determine the ratio DN/ND'.",
+    "aux_constructions": [
+      "Let O be the intersection of AC and BD.",
+      "Let P be the midpoint of BB' and draw through P the line parallel to C'O."
+    ]
+  },
+  {
+    "id": 107,
+    "problem": "Let ABCDA'B'C'D' be a rectangular parallelepiped with AB = 3, BC = 4, AA' = 5. Points P and Q are the feet of the perpendiculars from B and D to diagonal AC. Show that B'P and D'Q are parallel.",
+    "aux_constructions": [
+      "Let O be the midpoint of diagonal AC.",
+      "Reflect P with respect to O and compare it with Q in rectangle ABCD."
+    ]
+  },
+  {
+    "id": 108,
+    "problem": "Let ABCDA'B'C'D' be a rectangular parallelepiped with AB = 4, BC = 6, and AA' = 8. Let E and F be the projections of A onto A'B and A'D. Find the distance from C to plane (AEF).",
+    "aux_constructions": [
+      "Let R be the intersection of line AC' with plane (AEF).",
+      "Let H be the foot of the perpendicular from C to line AR inside plane (ACC'A')."
+    ]
+  },
+  {
+    "id": 109,
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D' with AB = 4, BC = 6, AA' = 8, let M be the midpoint of B'C and N the midpoint of AD'. Prove that plane (AMN) is parallel to a diagonal plane of the box.",
+    "aux_constructions": [
+      "Let O be the center of the parallelepiped.",
+      "Let M' and N' be the reflections of M and N with respect to O."
+    ]
+  },
+  {
+    "id": 110,
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D' with AB = 4, BC = 6, AA' = 8, the plane through A, C', and the midpoint M of BB' cuts DD' at N. Determine the ratio DN/ND'.",
+    "aux_constructions": [
+      "Let O be the intersection of AC and BD.",
+      "Let P be the midpoint of BB' and draw through P the line parallel to C'O."
+    ]
+  },
+  {
+    "id": 111,
+    "problem": "Let ABCDA'B'C'D' be a rectangular parallelepiped with AB = 4, BC = 6, AA' = 8. Points P and Q are the feet of the perpendiculars from B and D to diagonal AC. Show that B'P and D'Q are parallel.",
+    "aux_constructions": [
+      "Let O be the midpoint of diagonal AC.",
+      "Reflect P with respect to O and compare it with Q in rectangle ABCD."
+    ]
+  },
+  {
+    "id": 112,
+    "problem": "Let ABCDA'B'C'D' be a rectangular parallelepiped with AB = a, BC = 2a, and AA' = 3a. Let E and F be the projections of A onto A'B and A'D. Find the distance from C to plane (AEF).",
+    "aux_constructions": [
+      "Let R be the intersection of line AC' with plane (AEF).",
+      "Let H be the foot of the perpendicular from C to line AR inside plane (ACC'A')."
+    ]
+  },
+  {
+    "id": 113,
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D' with AB = a, BC = 2a, AA' = 3a, let M be the midpoint of B'C and N the midpoint of AD'. Prove that plane (AMN) is parallel to a diagonal plane of the box.",
+    "aux_constructions": [
+      "Let O be the center of the parallelepiped.",
+      "Let M' and N' be the reflections of M and N with respect to O."
+    ]
+  },
+  {
+    "id": 114,
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D' with AB = a, BC = 2a, AA' = 3a, the plane through A, C', and the midpoint M of BB' cuts DD' at N. Determine the ratio DN/ND'.",
+    "aux_constructions": [
+      "Let O be the intersection of AC and BD.",
+      "Let P be the midpoint of BB' and draw through P the line parallel to C'O."
+    ]
+  },
+  {
+    "id": 115,
+    "problem": "Let ABCDA'B'C'D' be a rectangular parallelepiped with AB = a, BC = 2a, AA' = 3a. Points P and Q are the feet of the perpendiculars from B and D to diagonal AC. Show that B'P and D'Q are parallel.",
+    "aux_constructions": [
+      "Let O be the midpoint of diagonal AC.",
+      "Reflect P with respect to O and compare it with Q in rectangle ABCD."
+    ]
+  },
+  {
+    "id": 116,
+    "problem": "Let ABCDA'B'C'D' be a rectangular parallelepiped with AB = 5, BC = 7, and AA' = 9. Let E and F be the projections of A onto A'B and A'D. Find the distance from C to plane (AEF).",
+    "aux_constructions": [
+      "Let R be the intersection of line AC' with plane (AEF).",
+      "Let H be the foot of the perpendicular from C to line AR inside plane (ACC'A')."
+    ]
+  },
+  {
+    "id": 117,
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D' with AB = 5, BC = 7, AA' = 9, let M be the midpoint of B'C and N the midpoint of AD'. Prove that plane (AMN) is parallel to a diagonal plane of the box.",
+    "aux_constructions": [
+      "Let O be the center of the parallelepiped.",
+      "Let M' and N' be the reflections of M and N with respect to O."
+    ]
+  },
+  {
+    "id": 118,
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D' with AB = 5, BC = 7, AA' = 9, the plane through A, C', and the midpoint M of BB' cuts DD' at N. Determine the ratio DN/ND'.",
+    "aux_constructions": [
+      "Let O be the intersection of AC and BD.",
+      "Let P be the midpoint of BB' and draw through P the line parallel to C'O."
+    ]
+  },
+  {
+    "id": 119,
+    "problem": "Let ABCDA'B'C'D' be a rectangular parallelepiped with AB = 5, BC = 7, AA' = 9. Points P and Q are the feet of the perpendiculars from B and D to diagonal AC. Show that B'P and D'Q are parallel.",
+    "aux_constructions": [
+      "Let O be the midpoint of diagonal AC.",
+      "Reflect P with respect to O and compare it with Q in rectangle ABCD."
+    ]
+  },
+  {
+    "id": 120,
+    "problem": "Let ABCA'B'C' be a regular triangular prism with AB = 6 cm and AA' = 6√3 cm. Let M be the midpoint of BC and N the midpoint of A'C'. Find the angle between lines AM and B'N.",
+    "aux_constructions": [
+      "Let M' be the midpoint of B'C'.",
+      "Draw through M' the line parallel to AM so the angle can be measured in plane (A'B'C')."
+    ]
+  },
+  {
+    "id": 121,
+    "problem": "In regular triangular prism ABCA'B'C' with AB = 6 cm and AA' = 6√3 cm, let P be the projection of A onto line B'C. Prove that AP is perpendicular to a suitable lateral face.",
+    "aux_constructions": [
+      "Let D be the midpoint of B'C.",
+      "Let E be the foot of the perpendicular from A to line AD."
+    ]
+  },
+  {
+    "id": 122,
+    "problem": "In regular triangular prism ABCA'B'C' with AB = 6 cm and AA' = 6√3 cm, let M lie on AA' and suppose the distance from A to plane (MBC) is half the altitude of the base triangle. Determine AM.",
+    "aux_constructions": [
+      "Let D be the midpoint of BC.",
+      "Let H be the foot of the perpendicular from A to line MD."
+    ]
+  },
+  {
+    "id": 123,
+    "problem": "Let ABCA'B'C' be a regular triangular prism with AB = 6 cm and AA' = 6√3 cm. Points M and N are the midpoints of AB and CC'. Prove that plane (A'MN) meets plane (ABC) in a line parallel to AC.",
+    "aux_constructions": [
+      "Let P be the midpoint of BC.",
+      "Let Q be the intersection of line A'M with plane (ABC)."
+    ]
+  },
+  {
+    "id": 124,
+    "problem": "Let ABCA'B'C' be a regular triangular prism with AB = 8 cm and AA' = 4√3 cm. Let M be the midpoint of BC and N the midpoint of A'C'. Find the angle between lines AM and B'N.",
+    "aux_constructions": [
+      "Let M' be the midpoint of B'C'.",
+      "Draw through M' the line parallel to AM so the angle can be measured in plane (A'B'C')."
+    ]
+  },
+  {
+    "id": 125,
+    "problem": "In regular triangular prism ABCA'B'C' with AB = 8 cm and AA' = 4√3 cm, let P be the projection of A onto line B'C. Prove that AP is perpendicular to a suitable lateral face.",
+    "aux_constructions": [
+      "Let D be the midpoint of B'C.",
+      "Let E be the foot of the perpendicular from A to line AD."
+    ]
+  },
+  {
+    "id": 126,
+    "problem": "In regular triangular prism ABCA'B'C' with AB = 8 cm and AA' = 4√3 cm, let M lie on AA' and suppose the distance from A to plane (MBC) is half the altitude of the base triangle. Determine AM.",
+    "aux_constructions": [
+      "Let D be the midpoint of BC.",
+      "Let H be the foot of the perpendicular from A to line MD."
+    ]
+  },
+  {
+    "id": 127,
+    "problem": "Let ABCA'B'C' be a regular triangular prism with AB = 8 cm and AA' = 4√3 cm. Points M and N are the midpoints of AB and CC'. Prove that plane (A'MN) meets plane (ABC) in a line parallel to AC.",
+    "aux_constructions": [
+      "Let P be the midpoint of BC.",
+      "Let Q be the intersection of line A'M with plane (ABC)."
+    ]
+  },
+  {
+    "id": 128,
+    "problem": "Let ABCA'B'C' be a regular triangular prism with AB = 12 cm and AA' = 6 cm. Let M be the midpoint of BC and N the midpoint of A'C'. Find the angle between lines AM and B'N.",
+    "aux_constructions": [
+      "Let M' be the midpoint of B'C'.",
+      "Draw through M' the line parallel to AM so the angle can be measured in plane (A'B'C')."
+    ]
+  },
+  {
+    "id": 129,
+    "problem": "In regular triangular prism ABCA'B'C' with AB = 12 cm and AA' = 6 cm, let P be the projection of A onto line B'C. Prove that AP is perpendicular to a suitable lateral face.",
+    "aux_constructions": [
+      "Let D be the midpoint of B'C.",
+      "Let E be the foot of the perpendicular from A to line AD."
+    ]
+  },
+  {
+    "id": 130,
+    "problem": "In regular triangular prism ABCA'B'C' with AB = 12 cm and AA' = 6 cm, let M lie on AA' and suppose the distance from A to plane (MBC) is half the altitude of the base triangle. Determine AM.",
+    "aux_constructions": [
+      "Let D be the midpoint of BC.",
+      "Let H be the foot of the perpendicular from A to line MD."
+    ]
+  },
+  {
+    "id": 131,
+    "problem": "Let ABCA'B'C' be a regular triangular prism with AB = 12 cm and AA' = 6 cm. Points M and N are the midpoints of AB and CC'. Prove that plane (A'MN) meets plane (ABC) in a line parallel to AC.",
+    "aux_constructions": [
+      "Let P be the midpoint of BC.",
+      "Let Q be the intersection of line A'M with plane (ABC)."
+    ]
+  },
+  {
+    "id": 132,
+    "problem": "Let ABCA'B'C' be a regular triangular prism with AB = a and AA' = a√2. Let M be the midpoint of BC and N the midpoint of A'C'. Find the angle between lines AM and B'N.",
+    "aux_constructions": [
+      "Let M' be the midpoint of B'C'.",
+      "Draw through M' the line parallel to AM so the angle can be measured in plane (A'B'C')."
+    ]
+  },
+  {
+    "id": 133,
+    "problem": "In regular triangular prism ABCA'B'C' with AB = a and AA' = a√2, let P be the projection of A onto line B'C. Prove that AP is perpendicular to a suitable lateral face.",
+    "aux_constructions": [
+      "Let D be the midpoint of B'C.",
+      "Let E be the foot of the perpendicular from A to line AD."
+    ]
+  },
+  {
+    "id": 134,
+    "problem": "In regular triangular prism ABCA'B'C' with AB = a and AA' = a√2, let M lie on AA' and suppose the distance from A to plane (MBC) is half the altitude of the base triangle. Determine AM.",
+    "aux_constructions": [
+      "Let D be the midpoint of BC.",
+      "Let H be the foot of the perpendicular from A to line MD."
+    ]
+  },
+  {
+    "id": 135,
+    "problem": "Let ABCA'B'C' be a regular triangular prism with AB = a and AA' = a√2. Points M and N are the midpoints of AB and CC'. Prove that plane (A'MN) meets plane (ABC) in a line parallel to AC.",
+    "aux_constructions": [
+      "Let P be the midpoint of BC.",
+      "Let Q be the intersection of line A'M with plane (ABC)."
+    ]
+  },
+  {
+    "id": 136,
+    "problem": "Let VABCD be a regular quadrilateral pyramid with base side 6 cm. M and N are the midpoints of AB and CD. If the apothem VM is known, find the angle between face (VAB) and the base plane.",
+    "aux_constructions": [
+      "Let O be the center of square ABCD.",
+      "Let H be the foot of the perpendicular from M to line VO in the section plane (VMN)."
+    ]
+  },
+  {
+    "id": 137,
+    "problem": "In regular quadrilateral pyramid VABCD with base side 6 cm, point P lies on VA and point Q lies on VC such that PQ is parallel to AC. Prove that the section through P and Q parallel to the base is a square.",
+    "aux_constructions": [
+      "Let R = VB ∩ plane through P parallel to (ABC).",
+      "Let S = VD ∩ plane through P parallel to (ABC)."
+    ]
+  },
+  {
+    "id": 138,
+    "problem": "Let VABCD be a regular quadrilateral pyramid with base ABCD and base side 6 cm. A plane through the midpoint M of VA parallel to the base cuts VB, VC, VD at N, P, Q. Compare the perimeter of MNPQ with the perimeter of ABCD.",
+    "aux_constructions": [
+      "Let O be the center of the base and O' the intersection of VO with plane (MNPQ).",
+      "Use the homothety centered at V sending plane (ABC) to plane (MNPQ)."
+    ]
+  },
+  {
+    "id": 139,
+    "problem": "Let VABCD be a regular quadrilateral pyramid with base side 6 cm. Point X is inside the base and VX is perpendicular to plane (ABC). Prove that the sum of squared distances from X to the four base sides is minimized when X is the center of the square.",
+    "aux_constructions": [
+      "Let E, F, G, H be the feet of the perpendiculars from X to AB, BC, CD, DA respectively.",
+      "Let O be the intersection of the diagonals of the square."
+    ]
+  },
+  {
+    "id": 140,
+    "problem": "Let VABCD be a regular quadrilateral pyramid with base side 8 cm. M and N are the midpoints of AB and CD. If the apothem VM is known, find the angle between face (VAB) and the base plane.",
+    "aux_constructions": [
+      "Let O be the center of square ABCD.",
+      "Let H be the foot of the perpendicular from M to line VO in the section plane (VMN)."
+    ]
+  },
+  {
+    "id": 141,
+    "problem": "In regular quadrilateral pyramid VABCD with base side 8 cm, point P lies on VA and point Q lies on VC such that PQ is parallel to AC. Prove that the section through P and Q parallel to the base is a square.",
+    "aux_constructions": [
+      "Let R = VB ∩ plane through P parallel to (ABC).",
+      "Let S = VD ∩ plane through P parallel to (ABC)."
+    ]
+  },
+  {
+    "id": 142,
+    "problem": "Let VABCD be a regular quadrilateral pyramid with base ABCD and base side 8 cm. A plane through the midpoint M of VA parallel to the base cuts VB, VC, VD at N, P, Q. Compare the perimeter of MNPQ with the perimeter of ABCD.",
+    "aux_constructions": [
+      "Let O be the center of the base and O' the intersection of VO with plane (MNPQ).",
+      "Use the homothety centered at V sending plane (ABC) to plane (MNPQ)."
+    ]
+  },
+  {
+    "id": 143,
+    "problem": "Let VABCD be a regular quadrilateral pyramid with base side 8 cm. Point X is inside the base and VX is perpendicular to plane (ABC). Prove that the sum of squared distances from X to the four base sides is minimized when X is the center of the square.",
+    "aux_constructions": [
+      "Let E, F, G, H be the feet of the perpendiculars from X to AB, BC, CD, DA respectively.",
+      "Let O be the intersection of the diagonals of the square."
+    ]
+  },
+  {
+    "id": 144,
+    "problem": "Let VABCD be a regular quadrilateral pyramid with base side 10 cm. M and N are the midpoints of AB and CD. If the apothem VM is known, find the angle between face (VAB) and the base plane.",
+    "aux_constructions": [
+      "Let O be the center of square ABCD.",
+      "Let H be the foot of the perpendicular from M to line VO in the section plane (VMN)."
+    ]
+  },
+  {
+    "id": 145,
+    "problem": "In regular quadrilateral pyramid VABCD with base side 10 cm, point P lies on VA and point Q lies on VC such that PQ is parallel to AC. Prove that the section through P and Q parallel to the base is a square.",
+    "aux_constructions": [
+      "Let R = VB ∩ plane through P parallel to (ABC).",
+      "Let S = VD ∩ plane through P parallel to (ABC)."
+    ]
+  },
+  {
+    "id": 146,
+    "problem": "Let VABCD be a regular quadrilateral pyramid with base ABCD and base side 10 cm. A plane through the midpoint M of VA parallel to the base cuts VB, VC, VD at N, P, Q. Compare the perimeter of MNPQ with the perimeter of ABCD.",
+    "aux_constructions": [
+      "Let O be the center of the base and O' the intersection of VO with plane (MNPQ).",
+      "Use the homothety centered at V sending plane (ABC) to plane (MNPQ)."
+    ]
+  },
+  {
+    "id": 147,
+    "problem": "Let VABCD be a regular quadrilateral pyramid with base side 10 cm. Point X is inside the base and VX is perpendicular to plane (ABC). Prove that the sum of squared distances from X to the four base sides is minimized when X is the center of the square.",
+    "aux_constructions": [
+      "Let E, F, G, H be the feet of the perpendiculars from X to AB, BC, CD, DA respectively.",
+      "Let O be the intersection of the diagonals of the square."
+    ]
+  },
+  {
+    "id": 148,
+    "problem": "Let VABCD be a regular quadrilateral pyramid with base side a. M and N are the midpoints of AB and CD. If the apothem VM is known, find the angle between face (VAB) and the base plane.",
+    "aux_constructions": [
+      "Let O be the center of square ABCD.",
+      "Let H be the foot of the perpendicular from M to line VO in the section plane (VMN)."
+    ]
+  },
+  {
+    "id": 149,
+    "problem": "In regular quadrilateral pyramid VABCD with base side a, point P lies on VA and point Q lies on VC such that PQ is parallel to AC. Prove that the section through P and Q parallel to the base is a square.",
+    "aux_constructions": [
+      "Let R = VB ∩ plane through P parallel to (ABC).",
+      "Let S = VD ∩ plane through P parallel to (ABC)."
+    ]
+  },
+  {
+    "id": 150,
+    "problem": "Let VABCD be a regular quadrilateral pyramid with base ABCD and base side a. A plane through the midpoint M of VA parallel to the base cuts VB, VC, VD at N, P, Q. Compare the perimeter of MNPQ with the perimeter of ABCD.",
+    "aux_constructions": [
+      "Let O be the center of the base and O' the intersection of VO with plane (MNPQ).",
+      "Use the homothety centered at V sending plane (ABC) to plane (MNPQ)."
+    ]
+  },
+  {
+    "id": 151,
+    "problem": "Let VABCD be a regular quadrilateral pyramid with base side a. Point X is inside the base and VX is perpendicular to plane (ABC). Prove that the sum of squared distances from X to the four base sides is minimized when X is the center of the square.",
+    "aux_constructions": [
+      "Let E, F, G, H be the feet of the perpendiculars from X to AB, BC, CD, DA respectively.",
+      "Let O be the intersection of the diagonals of the square."
+    ]
+  },
+  {
+    "id": 152,
+    "problem": "Let ABCD be a tetrahedron with AB = CD and AC = BD. Show that a useful plane section reveals the opposite-edge symmetry of the tetrahedron.",
+    "aux_constructions": [
+      "Let M, N, P be the midpoints of BC, CD, and DB respectively.",
+      "Consider the plane through A parallel to plane (MNP)."
+    ]
+  },
+  {
+    "id": 153,
+    "problem": "In tetrahedron ABCD with AB = CD and AC = BD, let G1, G2, G3, G4 be the centroids of faces BCD, ACD, ABD, ABC. Prove that the segments G1G4 and G2G3 have the same midpoint.",
+    "aux_constructions": [
+      "Let M be the midpoint of AD and N the midpoint of BC.",
+      "Let O be the midpoint of MN."
+    ]
+  },
+  {
+    "id": 154,
+    "problem": "Let ABCD be a tetrahedron with AB = CD and AC = BD. A plane through the midpoint of AB cuts AC and AD at points E and F. Determine when the section is parallel to plane (BCD).",
+    "aux_constructions": [
+      "Let M be the midpoint of AB.",
+      "Let N and P be the midpoints of AC and AD and compare plane (MNP) with plane (BCD)."
+    ]
+  },
+  {
+    "id": 155,
+    "problem": "In tetrahedron ABCD with AB = CD and AC = BD, points E and F are chosen on AB and CD such that AE/EB = CF/FD. Prove that the midpoint of EF lies on the segment joining the midpoints of AC and BD.",
+    "aux_constructions": [
+      "Let M be the midpoint of AC and N the midpoint of BD.",
+      "Let O be the midpoint of EF."
+    ]
+  },
+  {
+    "id": 156,
+    "problem": "Let ABCD be a tetrahedron with AB·CD = AD·BC. Show that a useful plane section reveals the angle-bisector concurrence of the tetrahedron.",
+    "aux_constructions": [
+      "Let M, N, P be the midpoints of BC, CD, and DB respectively.",
+      "Consider the plane through A parallel to plane (MNP)."
+    ]
+  },
+  {
+    "id": 157,
+    "problem": "In tetrahedron ABCD with AB·CD = AD·BC, let G1, G2, G3, G4 be the centroids of faces BCD, ACD, ABD, ABC. Prove that the segments G1G4 and G2G3 have the same midpoint.",
+    "aux_constructions": [
+      "Let M be the midpoint of AD and N the midpoint of BC.",
+      "Let O be the midpoint of MN."
+    ]
+  },
+  {
+    "id": 158,
+    "problem": "Let ABCD be a tetrahedron with AB·CD = AD·BC. A plane through the midpoint of AB cuts AC and AD at points E and F. Determine when the section is parallel to plane (BCD).",
+    "aux_constructions": [
+      "Let M be the midpoint of AB.",
+      "Let N and P be the midpoints of AC and AD and compare plane (MNP) with plane (BCD)."
+    ]
+  },
+  {
+    "id": 159,
+    "problem": "In tetrahedron ABCD with AB·CD = AD·BC, points E and F are chosen on AB and CD such that AE/EB = CF/FD. Prove that the midpoint of EF lies on the segment joining the midpoints of AC and BD.",
+    "aux_constructions": [
+      "Let M be the midpoint of AC and N the midpoint of BD.",
+      "Let O be the midpoint of EF."
+    ]
+  },
+  {
+    "id": 160,
+    "problem": "Let ABCD be a tetrahedron with all faces congruent. Show that a useful plane section reveals the disphenoid structure of the tetrahedron.",
+    "aux_constructions": [
+      "Let M, N, P be the midpoints of BC, CD, and DB respectively.",
+      "Consider the plane through A parallel to plane (MNP)."
+    ]
+  },
+  {
+    "id": 161,
+    "problem": "In tetrahedron ABCD with all faces congruent, let G1, G2, G3, G4 be the centroids of faces BCD, ACD, ABD, ABC. Prove that the segments G1G4 and G2G3 have the same midpoint.",
+    "aux_constructions": [
+      "Let M be the midpoint of AD and N the midpoint of BC.",
+      "Let O be the midpoint of MN."
+    ]
+  },
+  {
+    "id": 162,
+    "problem": "Let ABCD be a tetrahedron with all faces congruent. A plane through the midpoint of AB cuts AC and AD at points E and F. Determine when the section is parallel to plane (BCD).",
+    "aux_constructions": [
+      "Let M be the midpoint of AB.",
+      "Let N and P be the midpoints of AC and AD and compare plane (MNP) with plane (BCD)."
+    ]
+  },
+  {
+    "id": 163,
+    "problem": "In tetrahedron ABCD with all faces congruent, points E and F are chosen on AB and CD such that AE/EB = CF/FD. Prove that the midpoint of EF lies on the segment joining the midpoints of AC and BD.",
+    "aux_constructions": [
+      "Let M be the midpoint of AC and N the midpoint of BD.",
+      "Let O be the midpoint of EF."
+    ]
+  },
+  {
+    "id": 164,
+    "problem": "Let ABCD be a tetrahedron with BC = CD = DB. Show that a useful plane section reveals the regular base of the tetrahedron.",
+    "aux_constructions": [
+      "Let M, N, P be the midpoints of BC, CD, and DB respectively.",
+      "Consider the plane through A parallel to plane (MNP)."
+    ]
+  },
+  {
+    "id": 165,
+    "problem": "In tetrahedron ABCD with BC = CD = DB, let G1, G2, G3, G4 be the centroids of faces BCD, ACD, ABD, ABC. Prove that the segments G1G4 and G2G3 have the same midpoint.",
+    "aux_constructions": [
+      "Let M be the midpoint of AD and N the midpoint of BC.",
+      "Let O be the midpoint of MN."
+    ]
+  },
+  {
+    "id": 166,
+    "problem": "Let ABCD be a tetrahedron with BC = CD = DB. A plane through the midpoint of AB cuts AC and AD at points E and F. Determine when the section is parallel to plane (BCD).",
+    "aux_constructions": [
+      "Let M be the midpoint of AB.",
+      "Let N and P be the midpoints of AC and AD and compare plane (MNP) with plane (BCD)."
+    ]
+  },
+  {
+    "id": 167,
+    "problem": "In tetrahedron ABCD with BC = CD = DB, points E and F are chosen on AB and CD such that AE/EB = CF/FD. Prove that the midpoint of EF lies on the segment joining the midpoints of AC and BD.",
+    "aux_constructions": [
+      "Let M be the midpoint of AC and N the midpoint of BD.",
+      "Let O be the midpoint of EF."
+    ]
+  },
+  {
+    "id": 168,
+    "problem": "In the plane of right triangle ABC with right angle at A, D is the midpoint of AB. From A raise perpendicular AA' to the plane. Find the distance from A' to line CD.",
+    "aux_constructions": [
+      "Let H be the foot of the perpendicular from A to line CD in the base plane.",
+      "Use the three-perpendiculars theorem to show A'H is perpendicular to CD."
+    ]
+  },
+  {
+    "id": 169,
+    "problem": "In the plane of right triangle ABC with right angle at A, D is the midpoint of AB. From point O in the base plane raise OS perpendicular to the plane. Prove that the projection of S onto line CD lies in the original base plane construction.",
+    "aux_constructions": [
+      "Let H be the foot of the perpendicular from O to line CD.",
+      "Let K be the foot of the perpendicular from S to the same line."
+    ]
+  },
+  {
+    "id": 170,
+    "problem": "In the plane of right triangle ABC with right angle at A, D is the midpoint of AB. From a point V outside the plane drop perpendicular VO to the base plane. Determine the angle between line VC and the base plane using the known planar distance to CD.",
+    "aux_constructions": [
+      "Let H be the foot of the perpendicular from O to line CD.",
+      "Let T be the foot of the perpendicular from V to line CD."
+    ]
+  },
+  {
+    "id": 171,
+    "problem": "In the plane of isosceles triangle ABC with AB = AC, D is the midpoint of BC. From A raise perpendicular AA' to the plane. Find the distance from A' to line AD.",
+    "aux_constructions": [
+      "Let H be the foot of the perpendicular from A to line AD in the base plane.",
+      "Use the three-perpendiculars theorem to show A'H is perpendicular to AD."
+    ]
+  },
+  {
+    "id": 172,
+    "problem": "In the plane of isosceles triangle ABC with AB = AC, D is the midpoint of BC. From point O in the base plane raise OS perpendicular to the plane. Prove that the projection of S onto line AD lies in the original base plane construction.",
+    "aux_constructions": [
+      "Let H be the foot of the perpendicular from O to line AD.",
+      "Let K be the foot of the perpendicular from S to the same line."
+    ]
+  },
+  {
+    "id": 173,
+    "problem": "In the plane of isosceles triangle ABC with AB = AC, D is the midpoint of BC. From a point V outside the plane drop perpendicular VO to the base plane. Determine the angle between line VA and the base plane using the known planar distance to AD.",
+    "aux_constructions": [
+      "Let H be the foot of the perpendicular from O to line AD.",
+      "Let T be the foot of the perpendicular from V to line AD."
+    ]
+  },
+  {
+    "id": 174,
+    "problem": "In the plane of rectangle ABCD with AB = 2BC, O is the intersection of its diagonals. From A raise perpendicular AA' to the plane. Find the distance from A' to line BD.",
+    "aux_constructions": [
+      "Let H be the foot of the perpendicular from A to line BD in the base plane.",
+      "Use the three-perpendiculars theorem to show A'H is perpendicular to BD."
+    ]
+  },
+  {
+    "id": 175,
+    "problem": "In the plane of rectangle ABCD with AB = 2BC, O is the intersection of its diagonals. From point O in the base plane raise OS perpendicular to the plane. Prove that the projection of S onto line BD lies in the original base plane construction.",
+    "aux_constructions": [
+      "Let H be the foot of the perpendicular from O to line BD.",
+      "Let K be the foot of the perpendicular from S to the same line."
+    ]
+  },
+  {
+    "id": 176,
+    "problem": "In the plane of rectangle ABCD with AB = 2BC, O is the intersection of its diagonals. From a point V outside the plane drop perpendicular VO to the base plane. Determine the angle between line VB and the base plane using the known planar distance to BD.",
+    "aux_constructions": [
+      "Let H be the foot of the perpendicular from O to line BD.",
+      "Let T be the foot of the perpendicular from V to line BD."
+    ]
+  },
+  {
+    "id": 177,
+    "problem": "In the plane of right trapezoid ABCD with AD perpendicular to AB and CD, M is the midpoint of BC. From A raise perpendicular AA' to the plane. Find the distance from A' to line AM.",
+    "aux_constructions": [
+      "Let H be the foot of the perpendicular from A to line AM in the base plane.",
+      "Use the three-perpendiculars theorem to show A'H is perpendicular to AM."
+    ]
+  },
+  {
+    "id": 178,
+    "problem": "In the plane of right trapezoid ABCD with AD perpendicular to AB and CD, M is the midpoint of BC. From point O in the base plane raise OS perpendicular to the plane. Prove that the projection of S onto line AM lies in the original base plane construction.",
+    "aux_constructions": [
+      "Let H be the foot of the perpendicular from O to line AM.",
+      "Let K be the foot of the perpendicular from S to the same line."
+    ]
+  },
+  {
+    "id": 179,
+    "problem": "In the plane of right trapezoid ABCD with AD perpendicular to AB and CD, M is the midpoint of BC. From a point V outside the plane drop perpendicular VO to the base plane. Determine the angle between line VA and the base plane using the known planar distance to AM.",
+    "aux_constructions": [
+      "Let H be the foot of the perpendicular from O to line AM.",
+      "Let T be the foot of the perpendicular from V to line AM."
+    ]
+  },
+  {
+    "id": 180,
+    "problem": "In the plane of equilateral triangle ABC, M is the midpoint of BC. From A raise perpendicular AA' to the plane. Find the distance from A' to line AM.",
+    "aux_constructions": [
+      "Let H be the foot of the perpendicular from A to line AM in the base plane.",
+      "Use the three-perpendiculars theorem to show A'H is perpendicular to AM."
+    ]
+  },
+  {
+    "id": 181,
+    "problem": "In the plane of equilateral triangle ABC, M is the midpoint of BC. From point O in the base plane raise OS perpendicular to the plane. Prove that the projection of S onto line AM lies in the original base plane construction.",
+    "aux_constructions": [
+      "Let H be the foot of the perpendicular from O to line AM.",
+      "Let K be the foot of the perpendicular from S to the same line."
+    ]
+  },
+  {
+    "id": 182,
+    "problem": "In the plane of equilateral triangle ABC, M is the midpoint of BC. From a point V outside the plane drop perpendicular VO to the base plane. Determine the angle between line VA and the base plane using the known planar distance to AM.",
+    "aux_constructions": [
+      "Let H be the foot of the perpendicular from O to line AM.",
+      "Let T be the foot of the perpendicular from V to line AM."
+    ]
+  },
+  {
+    "id": 183,
+    "problem": "In cube ABCDA'B'C'D', point M lies on diagonal AC and point N lies on diagonal B'D'. Prove that the shortest segment joining lines AM and B'N passes through the center of the cube.",
+    "aux_constructions": [
+      "Let O be the center of the cube.",
+      "Let P and Q be the feet of the perpendiculars from O to lines AM and B'N respectively."
+    ]
+  },
+  {
+    "id": 184,
+    "problem": "In a rectangular parallelepiped, a plane cuts three pairwise skew edges AA', BC, and C'D' at M, N, P. Determine the fourth intersection of the same plane with the edge parallel family.",
+    "aux_constructions": [
+      "Draw through P the line parallel to MN inside the appropriate face.",
+      "Let Q be its intersection with the remaining vertical edge."
+    ]
+  },
+  {
+    "id": 185,
+    "problem": "In regular tetrahedron ABCD, point P lies inside face ABC. From P draw perpendiculars to AB, BC, CA. Prove that the corresponding planes through D are concurrent in a line.",
+    "aux_constructions": [
+      "Let E, F, G be the feet from P to AB, BC, CA respectively.",
+      "Let r be the line through D perpendicular to plane (ABC)."
+    ]
+  },
+  {
+    "id": 186,
+    "problem": "In a cube, a point P on space diagonal AC' is projected onto the three faces meeting at A. Show that the three projected points lie on a plane perpendicular to AC'.",
+    "aux_constructions": [
+      "Let X, Y, Z be the projections of P onto faces ABCD, ABB'A', and ADD'A'.",
+      "Let H be the foot of the perpendicular from A to line AC'."
+    ]
+  },
+  {
+    "id": 187,
+    "problem": "In a regular quadrilateral pyramid, a point P on one lateral edge is chosen so that its distances to two adjacent base sides are equal. Determine the locus of P.",
+    "aux_constructions": [
+      "Let E and F be the feet of the perpendiculars from P to the two base sides.",
+      "Let b be the angle bisector line in the base face through the common vertex."
+    ]
+  },
+  {
+    "id": 188,
+    "problem": "In a triangular prism, a line through the centroid of the lower base meets the upper base plane at P. Prove that a parallel line through the upper centroid meets the lower base plane at the corresponding point.",
+    "aux_constructions": [
+      "Let G and G' be the centroids of the two triangular bases.",
+      "Let M, N, P be the midpoints of corresponding sides in the two bases."
+    ]
+  },
+  {
+    "id": 189,
+    "problem": "In a tetrahedron, a line through the midpoint of one edge is parallel to the opposite edge. Describe the plane containing all such lines for the three pairs of opposite edges.",
+    "aux_constructions": [
+      "Let M, N, P be the midpoints of three pairwise skew edges.",
+      "Let alpha be the plane through M parallel to the two opposite-edge directions."
+    ]
+  },
+  {
+    "id": 190,
+    "problem": "In a cube, a plane through a face diagonal and the midpoint of the opposite edge cuts a pentagonal section. Find which added point makes the section easier to decompose.",
+    "aux_constructions": [
+      "Let O be the center of the cube.",
+      "Let R be the intersection of the section plane with the remaining parallel edge."
+    ]
+  },
+  {
+    "id": 191,
+    "problem": "In a rectangular parallelepiped, two perpendicular projections onto skew face diagonals have equal length. Prove that a hidden face rectangle is a square.",
+    "aux_constructions": [
+      "Let E and F be the feet of the two perpendicular projections.",
+      "Let O be the intersection of the relevant face diagonals."
+    ]
+  },
+  {
+    "id": 192,
+    "problem": "In a regular hexagonal prism, a plane through three alternating upper vertices meets the lower base in a triangle. Compare the two triangles.",
+    "aux_constructions": [
+      "Let O and O' be the centers of the lower and upper hexagons.",
+      "Let M, N, P be the midpoints of three alternating lower sides."
+    ]
+  },
+  {
+    "id": 193,
+    "problem": "In a square pyramid, unfold two adjacent lateral faces into the base plane and prove that two constructed points are symmetric about a base diagonal.",
+    "aux_constructions": [
+      "Let V1 be the image of the apex after unfolding face VAB into the base plane.",
+      "Let V2 be the image of the apex after unfolding face VAD into the base plane."
+    ]
+  },
+  {
+    "id": 194,
+    "problem": "In a tetrahedron, points on the four medians from the vertices to opposite-face centroids divide the medians in the same ratio. Prove that the four points are coplanar.",
+    "aux_constructions": [
+      "Let G_A, G_B, G_C, G_D be the centroids of the opposite faces.",
+      "Let O be the common midpoint of the three segments joining opposite-edge midpoints."
+    ]
+  },
+  {
+    "id": 195,
+    "problem": "In a cube, points M and N move on two adjacent vertical edges with equal heights. Prove that the angle between AM and CN is constant if and only if a certain base point is fixed.",
+    "aux_constructions": [
+      "Let E and F be the projections of M and N onto the base plane.",
+      "Let O be the midpoint of EF."
+    ]
+  },
+  {
+    "id": 196,
+    "problem": "Consider trapezoid ABCD with AB parallel CD and a point E such that EA is perpendicular to plane (ABC). Let R lie on CB. Prove first that the distance from E to BC is controlled by the altitude from A to BC.",
+    "aux_constructions": [
+      "Let T be the foot of the perpendicular from A to line BC."
+    ]
+  },
+  {
+    "id": 197,
+    "problem": "In cube ABCDA'B'C'D', let M be the projection of A onto the bisector of angle ABD'. Prove the intermediate perpendicularity needed before studying the planes equidistant from M, N, A, A'.",
+    "aux_constructions": [
+      "Let M' be the intersection of AM with BD'.",
+      "Let O be the midpoint of segment AM."
+    ]
+  },
+  {
+    "id": 198,
+    "problem": "In regular quadrilateral pyramid VABCD, O is the center of the base and M is the midpoint of BC. Find the point P in plane (VAD) minimizing OP + PM.",
+    "aux_constructions": [
+      "Let N be the midpoint of AD.",
+      "Let E be the foot of the perpendicular from O to VN.",
+      "Let Q be the reflection of O across E."
+    ]
+  },
+  {
+    "id": 199,
+    "problem": "Let ABCD be a tetrahedron and M be an interior point of triangle BCD. Lines through M parallel to AB, AC, AD meet the opposite faces. Prove first that the cevians from B, C, D through M satisfy the needed ratio relation.",
+    "aux_constructions": [
+      "Let R be the intersection of BM with CD.",
+      "Let S be the intersection of CM with BD.",
+      "Let T be the intersection of DM with BC."
+    ]
+  },
+  {
+    "id": 200,
+    "problem": "In a cube of edge 12, a plane through A cuts BB' and DD' at prescribed ratios. Determine the polygonal section before computing its area.",
+    "aux_constructions": [
+      "Let B'' be the point on CC' such that BB'' is parallel to AN.",
+      "Let P be the point on CC' such that MP is parallel to BB''."
+    ]
+  }
+]

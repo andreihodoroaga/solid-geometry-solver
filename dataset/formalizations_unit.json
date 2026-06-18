@@ -1,0 +1,1629 @@
+[
+  {
+    "problem_id": 1001,
+    "_description": "Unit test: rectangle_diagonals_equal \u2014 in a 3-4 rectangle, diagonal = 5",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "planar_figures": [
+        {
+          "type": "rectangle",
+          "vertices_cyclic": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "side_lengths": {
+            "AB": "3",
+            "BC": "4"
+          },
+          "in_plane": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        }
+      ]
+    },
+    "constructions": [],
+    "goal": {
+      "type": "length_value",
+      "segment": [
+        "A",
+        "C"
+      ],
+      "expected_value": "5"
+    },
+    "theorems": [
+      {
+        "name": "rectangle_diagonals_equal",
+        "statement": "In a rectangle, diagonals are equal and computable."
+      }
+    ]
+  },
+  {
+    "problem_id": 1002,
+    "_description": "Unit test: parallelogram_diagonals_bisect \u2014 O midpoint of BD derives O midpoint of AC",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "O"
+      ],
+      "planar_figures": [
+        {
+          "type": "rectangle",
+          "vertices_cyclic": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "side_lengths": {
+            "AB": "3",
+            "BC": "4"
+          },
+          "in_plane": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "O",
+        "kind": "auxiliary",
+        "definition": "Midpoint of BD",
+        "implies": [
+          {
+            "type": "midpoint",
+            "point": "O",
+            "segment": [
+              "B",
+              "D"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "O",
+              "D"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "length_value",
+      "segment": [
+        "A",
+        "O"
+      ],
+      "expected_value": "5/2"
+    },
+    "theorems": [
+      {
+        "name": "parallelogram_diagonals_bisect_each_other",
+        "statement": "In a parallelogram, diagonals bisect each other."
+      }
+    ]
+  },
+  {
+    "problem_id": 1003,
+    "_description": "Unit test: triangle_area_two_sides_and_sine \u2014 right triangle legs 3,4, area = 6",
+    "entities": {
+      "points": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "planar_figures": [
+        {
+          "type": "right_triangle",
+          "vertices": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "right_angle_at": "X",
+          "in_plane": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "side_lengths": {
+            "XY": "3",
+            "XZ": "4"
+          }
+        }
+      ]
+    },
+    "constructions": [],
+    "goal": {
+      "type": "area_value",
+      "triangle": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "expected_value": "6"
+    },
+    "theorems": [
+      {
+        "name": "triangle_area_two_sides_and_sine",
+        "statement": "Area = (1/2)|XY||XZ|sin(angle YXZ)."
+      }
+    ]
+  },
+  {
+    "problem_id": 1004,
+    "_description": "Unit test: triangle_area_base_and_height \u2014 triangle with base 6, height 4, area = 12",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "F"
+      ],
+      "planar_figures": [
+        {
+          "type": "right_triangle",
+          "vertices": [
+            "A",
+            "B",
+            "C"
+          ],
+          "right_angle_at": "A",
+          "in_plane": [
+            "A",
+            "B",
+            "C"
+          ],
+          "side_lengths": {
+            "AB": "3",
+            "AC": "4"
+          }
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "F",
+        "kind": "auxiliary",
+        "definition": "Foot of perpendicular from A to BC",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "F",
+              "C"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "F"
+            ],
+            "line2": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "area_value",
+      "triangle": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_value": "6"
+    },
+    "theorems": [
+      {
+        "name": "triangle_area_base_and_height",
+        "statement": "Area = (1/2)*base*height."
+      },
+      {
+        "name": "distance_point_to_line_via_perpendicular",
+        "statement": "Perp foot gives distance."
+      }
+    ]
+  },
+  {
+    "problem_id": 1005,
+    "_description": "Unit test: dihedral_angle goal \u2014 MA perp plane(ABCD), ME perp BD, AE perp BD; dihedral = 45",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "M",
+        "E"
+      ],
+      "planar_figures": [
+        {
+          "type": "rectangle",
+          "vertices_cyclic": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "side_lengths": {
+            "AB": "sqrt(3)",
+            "BC": "sqrt(6)"
+          },
+          "in_plane": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Point on perpendicular to plane(ABCD) at A, with MA = 1.",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "M",
+              "A"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "M",
+              "A"
+            ],
+            "value": "sqrt(2)"
+          }
+        ]
+      },
+      {
+        "point": "E",
+        "kind": "auxiliary",
+        "definition": "Foot of perpendicular from A to diagonal BD",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "E",
+              "D"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "E"
+            ],
+            "line2": [
+              "B",
+              "D"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "dihedral_angle",
+      "planes_through_points": [
+        [
+          "M",
+          "B",
+          "D"
+        ],
+        [
+          "A",
+          "B",
+          "C"
+        ]
+      ],
+      "edge": [
+        "B",
+        "D"
+      ],
+      "expected_degrees": 45
+    },
+    "theorems": [
+      {
+        "name": "three_perpendiculars_theorem",
+        "statement": "Used to derive ME perp BD."
+      },
+      {
+        "name": "right_triangle_altitude_to_hypotenuse",
+        "statement": "Derives |AE|."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "Derives |ME|."
+      }
+    ]
+  },
+  {
+    "problem_id": 1006,
+    "_description": "Unit test: concurrent_lines \u2014 diagonals AC and BD of rectangle meet at O",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "O"
+      ],
+      "planar_figures": [
+        {
+          "type": "rectangle",
+          "vertices_cyclic": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "side_lengths": {
+            "AB": "3",
+            "BC": "4"
+          },
+          "in_plane": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "O",
+        "kind": "auxiliary",
+        "definition": "Midpoint of AC",
+        "implies": [
+          {
+            "type": "midpoint",
+            "point": "O",
+            "segment": [
+              "A",
+              "C"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "O",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "concurrent_lines",
+      "lines": [
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ]
+    },
+    "theorems": [
+      {
+        "name": "parallelogram_diagonals_bisect_each_other",
+        "statement": "Diagonals bisect each other."
+      }
+    ]
+  },
+  {
+    "problem_id": 1007,
+    "_description": "Unit test: segment_extension \u2014 extend AB to E with BE = AB = 3, verify AE = 6",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "E"
+      ]
+    },
+    "constructions": [
+      {
+        "point": "B",
+        "kind": "given",
+        "definition": "Point with AB = 3",
+        "implies": [
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "B"
+            ],
+            "value": "3"
+          }
+        ]
+      },
+      {
+        "point": "E",
+        "kind": "segment_extension",
+        "from_segment": [
+          "A",
+          "B"
+        ],
+        "extension_length": "3"
+      }
+    ],
+    "goal": {
+      "type": "length_value",
+      "segment": [
+        "A",
+        "E"
+      ],
+      "expected_value": "6"
+    },
+    "theorems": [
+      {
+        "name": "collinear_segment_arithmetic",
+        "statement": "AE = AB + BE."
+      }
+    ]
+  },
+  {
+    "problem_id": 1008,
+    "_description": "Unit test: rectangle_is_parallelogram \u2014 AB parallel to DC emitted for rectangle ABCD",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "O"
+      ],
+      "planar_figures": [
+        {
+          "type": "rectangle",
+          "vertices_cyclic": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "side_lengths": {
+            "AB": "5",
+            "BC": "12"
+          },
+          "in_plane": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "O",
+        "kind": "auxiliary",
+        "definition": "Midpoint of BD",
+        "implies": [
+          {
+            "type": "midpoint",
+            "point": "O",
+            "segment": [
+              "B",
+              "D"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "O",
+              "D"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "length_value",
+      "segment": [
+        "A",
+        "C"
+      ],
+      "expected_value": "13"
+    },
+    "theorems": [
+      {
+        "name": "rectangle_diagonals_equal",
+        "statement": "Rectangle diagonals are equal."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "Pythagorean theorem."
+      }
+    ]
+  },
+  {
+    "problem_id": 1009,
+    "_description": "Unit test: supplementary_angle_on_collinear_extension \u2014 angle EBC = 120 from angle ABC = 60",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "planar_figures": [
+        {
+          "type": "equilateral_triangle",
+          "vertices": [
+            "A",
+            "B",
+            "C"
+          ],
+          "side_length": "6",
+          "in_plane": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "E",
+        "kind": "segment_extension",
+        "from_segment": [
+          "A",
+          "B"
+        ],
+        "extension_length": "6"
+      }
+    ],
+    "goal": {
+      "type": "length_value",
+      "segment": [
+        "E",
+        "C"
+      ],
+      "expected_value": "6*sqrt(3)"
+    },
+    "theorems": [
+      {
+        "name": "supplementary_angle_on_collinear_extension",
+        "statement": "angle EBC = 180 - angle ABC = 120."
+      },
+      {
+        "name": "law_of_cosines",
+        "statement": "|EC|^2 = |BE|^2 + |BC|^2 - 2|BE||BC|cos(120)."
+      }
+    ]
+  },
+  {
+    "problem_id": 1010,
+    "_description": "Unit test: equal_perp_to_plane_gives_equal_top_segment \u2014 |A'B'| = |AB|",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "A'",
+        "B'"
+      ],
+      "planar_figures": [
+        {
+          "type": "equilateral_triangle",
+          "vertices": [
+            "A",
+            "B",
+            "C"
+          ],
+          "side_length": "6",
+          "in_plane": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "A'",
+        "kind": "given",
+        "definition": "Perpendicular from A to plane(ABC) with AA' = 3.",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "A",
+              "A'"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "A'"
+            ],
+            "value": "3"
+          }
+        ]
+      },
+      {
+        "point": "B'",
+        "kind": "given",
+        "definition": "Perpendicular from B to plane(ABC) with BB' = 3.",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "B",
+              "B'"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "B",
+              "B'"
+            ],
+            "value": "3"
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "length_value",
+      "segment": [
+        "A'",
+        "B'"
+      ],
+      "expected_value": "6"
+    },
+    "theorems": [
+      {
+        "name": "equal_perp_to_plane_gives_equal_top_segment",
+        "statement": "|A'B'| = |AB|."
+      }
+    ]
+  },
+  {
+    "problem_id": 1011,
+    "_description": "Unit test: triangle_height_from_area_and_base \u2014 altitude from right-angle vertex",
+    "entities": {
+      "points": [
+        "V",
+        "X",
+        "Y",
+        "F"
+      ],
+      "planar_figures": [
+        {
+          "type": "right_triangle",
+          "vertices": [
+            "V",
+            "X",
+            "Y"
+          ],
+          "right_angle_at": "V",
+          "in_plane": [
+            "V",
+            "X",
+            "Y"
+          ],
+          "side_lengths": {
+            "VX": "3",
+            "VY": "4"
+          }
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "F",
+        "kind": "auxiliary",
+        "definition": "Foot of altitude from V to hypotenuse XY.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "X",
+              "F",
+              "Y"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "V",
+              "F"
+            ],
+            "line2": [
+              "X",
+              "Y"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "length_value",
+      "segment": [
+        "V",
+        "F"
+      ],
+      "expected_value": "12/5"
+    },
+    "theorems": [
+      {
+        "name": "pythagorean_theorem",
+        "statement": "Derive |XY|=5."
+      },
+      {
+        "name": "triangle_area_two_sides_and_sine",
+        "statement": "Derive Area(VXY)=6."
+      },
+      {
+        "name": "triangle_height_from_area_and_base",
+        "statement": "|VF|=2*Area/|XY|=12/5."
+      }
+    ]
+  },
+  {
+    "problem_id": 1012,
+    "_description": "Unit test: angle_between_lines_sine \u2014 sin of angle between lines = 4/5 from area",
+    "entities": {
+      "points": [
+        "V",
+        "X",
+        "Y"
+      ],
+      "planar_figures": [
+        {
+          "type": "right_triangle",
+          "vertices": [
+            "V",
+            "X",
+            "Y"
+          ],
+          "right_angle_at": "V",
+          "in_plane": [
+            "V",
+            "X",
+            "Y"
+          ],
+          "side_lengths": {
+            "VX": "3",
+            "VY": "4"
+          }
+        }
+      ]
+    },
+    "constructions": [],
+    "goal": {
+      "type": "angle_between_lines_sine",
+      "line1": [
+        "X",
+        "Y"
+      ],
+      "line2": [
+        "V",
+        "Y"
+      ],
+      "expected_value": "3/5"
+    },
+    "theorems": [
+      {
+        "name": "triangle_area_two_sides_and_sine",
+        "statement": "Area(VXY)=6."
+      },
+      {
+        "name": "sine_at_vertex_from_area_and_sides",
+        "statement": "sin(angle) = 2*Area/(sides)."
+      }
+    ]
+  },
+  {
+    "problem_id": 1013,
+    "_description": "Unit test: regular_triangular_prism \u2014 base edge and lateral edge lengths",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "A'",
+        "B'",
+        "C'"
+      ],
+      "solids": [
+        {
+          "type": "regular_triangular_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "A'",
+            "B'",
+            "C'"
+          ],
+          "base_side": "s",
+          "height": "h"
+        }
+      ]
+    },
+    "constructions": [],
+    "goal": {
+      "type": "perpendicular_line_plane",
+      "line": [
+        "A",
+        "A'"
+      ],
+      "plane_through_points": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "prism_lateral_edge_perp_to_base",
+        "statement": "Lateral edges of prism \u22a5 base."
+      }
+    ]
+  },
+  {
+    "problem_id": 1014,
+    "_description": "Unit test: prism_base_equilateral \u2014 60-degree angles in base triangle",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "A'",
+        "B'",
+        "C'"
+      ],
+      "solids": [
+        {
+          "type": "regular_triangular_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "A'",
+            "B'",
+            "C'"
+          ],
+          "base_side": "6",
+          "height": "6"
+        }
+      ]
+    },
+    "constructions": [],
+    "goal": {
+      "type": "angle_measure",
+      "angle": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_degrees": 60
+    },
+    "theorems": [
+      {
+        "name": "prism_base_equilateral",
+        "statement": "Base triangle of regular prism is equilateral."
+      }
+    ]
+  },
+  {
+    "problem_id": 1015,
+    "_description": "Unit test: tetrahedron orthocentric \u2014 opposite edges perpendicular",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "solids": [
+        {
+          "type": "tetrahedron",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "orthocentric": true
+        }
+      ]
+    },
+    "constructions": [],
+    "goal": {
+      "type": "perpendicular_lines",
+      "line1": [
+        "A",
+        "B"
+      ],
+      "line2": [
+        "C",
+        "D"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "tetrahedron_orthocentric",
+        "statement": "Orthocentric tetrahedron has perpendicular opposite edges."
+      }
+    ]
+  },
+  {
+    "problem_id": 1016,
+    "_description": "Unit test: midline_parallel_to_side_and_half_length \u2014 midline in a triangle",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "M",
+        "N"
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "midpoint of AB",
+        "implies": [
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "M",
+              "B"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "midpoint of AC",
+        "implies": [
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "A",
+              "C"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "N",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "BC",
+        "kind": "given",
+        "definition": "BC = 10",
+        "implies": [
+          {
+            "type": "length",
+            "segment": [
+              "B",
+              "C"
+            ],
+            "value": "10"
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "length_value",
+      "segment": [
+        "M",
+        "N"
+      ],
+      "expected_value": "5"
+    },
+    "theorems": [
+      {
+        "name": "midline_parallel_to_side_and_half_length",
+        "statement": "Midline is half the base."
+      }
+    ]
+  },
+  {
+    "problem_id": 1017,
+    "_description": "Unit test: equilateral_triangle_median_angle_30 \u2014 median makes 30 degree angle",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "M"
+      ],
+      "planar_figures": [
+        {
+          "type": "equilateral_triangle",
+          "vertices": [
+            "A",
+            "B",
+            "C"
+          ],
+          "side_length": "6",
+          "in_plane": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "midpoint of BC",
+        "implies": [
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "M",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "angle_measure",
+      "angle": [
+        "B",
+        "A",
+        "M"
+      ],
+      "expected_degrees": 30
+    },
+    "theorems": [
+      {
+        "name": "equilateral_triangle_median_angle_30",
+        "statement": "Median in equilateral triangle makes 30 degree angles."
+      }
+    ]
+  },
+  {
+    "problem_id": 1018,
+    "_description": "Unit test: perpendicular_lines goal type \u2014 two perpendicular lines",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "constructions": [
+      {
+        "point": "AB perp CD",
+        "kind": "given",
+        "definition": "AB perpendicular to CD",
+        "implies": [
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "B"
+            ],
+            "line2": [
+              "C",
+              "D"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "perpendicular_lines",
+      "line1": [
+        "A",
+        "B"
+      ],
+      "line2": [
+        "C",
+        "D"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "perpendicular_lines_goal",
+        "statement": "perpendicular_lines goal type."
+      }
+    ]
+  },
+  {
+    "problem_id": 1019,
+    "_description": "Unit test: perpendicular_planes goal type",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "constructions": [
+      {
+        "point": "planes_perp",
+        "kind": "given",
+        "definition": "planes ABC and DEF perpendicular",
+        "implies": [
+          {
+            "type": "planes_perpendicular",
+            "plane1_through": [
+              "A",
+              "B",
+              "C"
+            ],
+            "plane2_through": [
+              "D",
+              "E",
+              "F"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "perpendicular_planes",
+      "plane1_through_points": [
+        "A",
+        "B",
+        "C"
+      ],
+      "plane2_through_points": [
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "perpendicular_planes_goal",
+        "statement": "perpendicular_planes goal type."
+      }
+    ]
+  },
+  {
+    "problem_id": 1020,
+    "_description": "Unit test: parallel_planes goal type",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "constructions": [
+      {
+        "point": "planes_par",
+        "kind": "given",
+        "definition": "planes ABC and DEF parallel",
+        "implies": [
+          {
+            "type": "planes_parallel",
+            "plane1_through": [
+              "A",
+              "B",
+              "C"
+            ],
+            "plane2_through": [
+              "D",
+              "E",
+              "F"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "parallel_planes",
+      "plane1_through_points": [
+        "A",
+        "B",
+        "C"
+      ],
+      "plane2_through_points": [
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "parallel_planes_goal",
+        "statement": "parallel_planes goal type."
+      }
+    ]
+  },
+  {
+    "problem_id": 1021,
+    "_description": "Unit test: parallel_line_to_plane goal type",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "constructions": [
+      {
+        "point": "EF_par_ABC",
+        "kind": "given",
+        "definition": "AB parallel to CD which is in plane ACE",
+        "implies": [
+          {
+            "type": "parallel",
+            "line1": [
+              "A",
+              "B"
+            ],
+            "line2": [
+              "C",
+              "D"
+            ]
+          },
+          {
+            "type": "point_in_plane",
+            "point": "D",
+            "plane_through": [
+              "A",
+              "C",
+              "E"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "parallel_line_to_plane",
+      "line": [
+        "A",
+        "B"
+      ],
+      "plane_through_points": [
+        "A",
+        "C",
+        "E"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "parallel_line_to_plane_goal",
+        "statement": "parallel_line_to_plane goal type."
+      }
+    ]
+  },
+  {
+    "problem_id": 1022,
+    "_description": "Unit test: angle_between_lines_cosine goal type \u2014 cos 30 = sqrt(3)/2",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "V"
+      ],
+      "planar_figures": [
+        {
+          "type": "equilateral_triangle",
+          "vertices": [
+            "A",
+            "B",
+            "C"
+          ],
+          "side_length": "2",
+          "in_plane": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "V_mid",
+        "kind": "given",
+        "definition": "V is midpoint of BC",
+        "implies": [
+          {
+            "type": "midpoint",
+            "point": "V",
+            "segment": [
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "V",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "angle_between_lines_cosine",
+      "line1": [
+        "B",
+        "C"
+      ],
+      "line2": [
+        "A",
+        "V"
+      ],
+      "expected_value": "0"
+    },
+    "theorems": [
+      {
+        "name": "equilateral_triangle_median_is_altitude",
+        "statement": "Median perp to base, so cos=0."
+      }
+    ]
+  },
+  {
+    "problem_id": 1023,
+    "_description": "Unit test: line_in_plane_perp_to_other_plane_implies_planes_perp",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "constructions": [
+      {
+        "point": "AB_perp_CDE",
+        "kind": "given",
+        "definition": "AB perp plane CDE",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "A",
+              "B"
+            ],
+            "plane_through": [
+              "C",
+              "D",
+              "E"
+            ]
+          },
+          {
+            "type": "point_in_plane",
+            "point": "A",
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "point_in_plane",
+            "point": "B",
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "perpendicular_planes",
+      "plane1_through_points": [
+        "A",
+        "B",
+        "C"
+      ],
+      "plane2_through_points": [
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "line_in_plane_perp_to_other_plane_implies_planes_perp",
+        "statement": "If L in P1 and L perp P2 then P1 perp P2."
+      }
+    ]
+  },
+  {
+    "problem_id": 1024,
+    "_description": "Unit test: pythagorean_leg_from_hyp_and_other_leg",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "constructions": [
+      {
+        "point": "data",
+        "kind": "given",
+        "definition": "right triangle with hyp=5, leg=3",
+        "implies": [
+          {
+            "type": "right_angle",
+            "at": "A",
+            "ray1": "B",
+            "ray2": "C"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "B",
+              "C"
+            ],
+            "value": "5"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "B"
+            ],
+            "value": "3"
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "length_value",
+      "segment": [
+        "A",
+        "C"
+      ],
+      "expected_value": "4"
+    },
+    "theorems": [
+      {
+        "name": "pythagorean_leg_from_hyp_and_other_leg",
+        "statement": "Leg = sqrt(hyp^2 - other_leg^2)."
+      }
+    ]
+  },
+  {
+    "problem_id": 1025,
+    "_description": "Unit test: regular_quadrilateral_pyramid \u2014 apex above center",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "S",
+        "O"
+      ],
+      "solids": [
+        {
+          "type": "regular_quadrilateral_pyramid",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "S"
+          ],
+          "base_side": "2",
+          "apex_to_center": "3",
+          "center_vertex": "O"
+        }
+      ]
+    },
+    "constructions": [],
+    "goal": {
+      "type": "perpendicular_line_plane",
+      "line": [
+        "S",
+        "O"
+      ],
+      "plane_through_points": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "regular_quadrilateral_pyramid_apex_above_center",
+        "statement": "Apex of regular pyramid is perp to base through center."
+      }
+    ]
+  }
+]

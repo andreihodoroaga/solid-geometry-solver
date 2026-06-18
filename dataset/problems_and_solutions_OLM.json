@@ -1,0 +1,621 @@
+[
+  {
+    "id": 1,
+    "source": "OLM Valcea 2016, Grade 8",
+    "problem": "In cube ABCDA'B'C'D', let P be the projection of C' onto diagonal A'C.",
+    "goal": "Prove that AP ⊥ D'P.",
+    "solution_steps": [
+      "Let AB = a. Compute AC = a√2, A'C = a√3, PC = a√3/3, A'P = 2a√3/3.",
+      "Let S = foot of perpendicular from P to AC, T = foot of perpendicular from P to A'D'.",
+      "By similarity of △CPS and △CA'A: PS = a/3 and AS = 2a√2/3.",
+      "In right triangle △PSA: AP = a.",
+      "By similarity of △A'PT and △A'CD': PT = 2a√2/3 and TD' = a/3.",
+      "In right triangle △PTD': D'P = a.",
+      "Since AP² + D'P² = a² + a² = 2a² = (a√2)² = AD'², by the converse of the Pythagorean theorem, angle APD' = 90°, so AP ⊥ D'P."
+    ]
+  },
+  {
+    "id": 2,
+    "source": "OLM Valcea 2016, Grade 8",
+    "problem": "Let ABCD be a right trapezoid with m(∠D) = 90°, AB ∥ CD, AB = 2 cm, DC = 6 cm, AD = 4√3 cm. On the perpendicular in D to plane (ABC) consider point E such that DE = 8 cm. Let M ∈ BC such that BM = 2 cm.",
+    "goal": "Prove that AM ⊥ (EDM).",
+    "solution_steps": [
+      "Compute BC = 8 cm and show △DMC is equilateral (MC = BC - BM = 6 cm, DC = 6 cm, DM = 6 cm).",
+      "Find m(∠ADM) = 30° and m(∠DAM) = 60° by the law of cosines in △ADM (AD = 4√3, DM = 6, AM = 2√3), so ∠AMD = 90°, i.e., AM ⊥ DM.",
+      "DE ⊥ plane(ABC) and AM ⊂ plane(ABC), so AM ⊥ DE.",
+      "AM is perpendicular to both DM and DE, two intersecting lines in plane (EDM), so AM ⊥ (EDM)."
+    ]
+  },
+  {
+    "id": 3,
+    "source": "OLM Valcea 2016, Grade 8",
+    "problem": "Let ABCD be a right trapezoid with m(∠D) = 90°, AB ∥ CD, AB = 2 cm, DC = 6 cm, AD = 4√3 cm. On the perpendicular in D to plane (ABC) consider point E such that DE = 8 cm. Let M ∈ BC such that BM = 2 cm.",
+    "goal": "Calculate the distance from point D to plane (AEM).",
+    "answer": 4.8,
+    "solution_steps": [
+      "From problem 2 (part a), AM ⊥ (EDM), so in particular AM ⊥ DM and AM ⊥ EM.",
+      "Let F be the foot of the perpendicular from D to EM, with F ∈ ME.",
+      "Since EM ⊥ AM and DM ⊥ AM, and both EM and AM lie in plane (AEM), by the three-perpendiculars theorem: DF ⊥ (AEM).",
+      "Compute DF: In right triangle DEM, DE = 8, DM = 6, EM = √(DE² + DM²) = √(64+36) = 10. The altitude from D to hypotenuse EM is DF = (DE · DM)/EM = (8·6)/10 = 4.8 cm.",
+      "The distance from D to plane (AEM) is DF = 4.8 cm."
+    ]
+  },
+  {
+    "id": 4,
+    "source": "OLM Valcea 2015, Grade 8",
+    "problem": "In triangle ABC, m(∠A) = 90°, tan(∠B) = √2/2, BC = 5√6 cm. Let D be the midpoint of AB. Point M satisfies MA ⊥ plane(ABC) and MA = 4√6 cm.",
+    "goal": "Find the distance from M to line CD.",
+    "answer": "13√6/3",
+    "solution_steps": [
+      "From tan(∠B) = √2/2 and BC = 5√6: AC = 5√2 cm, AB = 10 cm.",
+      "D is the midpoint of AB, so AD = 5. In right triangle CAD (right angle at A): CD = √(AC² + AD²) = √(50 + 25) = 5√3 cm.",
+      "Let N be the foot of the perpendicular from A to CD in plane(ABC). Since MA ⊥ plane(ABC) and AN ⊥ CD, by the three-perpendiculars theorem MN ⊥ CD, so d(M, CD) = MN.",
+      "In right triangle AND: AN = (AC · AD)/CD = (5√2 · 5)/(5√3) = 5√6/3 cm.",
+      "MN² = MA² + AN² = 96 + 50/3 = 338/3, so MN = 13√6/3 cm."
+    ]
+  },
+  {
+    "id": 5,
+    "source": "OLM Valcea 2015, Grade 8",
+    "problem": "In cube ABCDA'B'C'D' with edge length a, consider M the midpoint of BC and N the midpoint of DD'. Let {P} = AC ∩ DM and {Q} = NC ∩ DC'.",
+    "goal": "Calculate the length of segment MN.",
+    "answer": "a√6/2",
+    "solution_steps": [
+      "In △CDM with m(∠C) = 90° (BC ⊥ CD in the cube face), CD = a, CM = a/2: by Pythagoras DM = a√5/2.",
+      "In △DMN with m(∠D) = 90° (DM lies in the bottom face, DN = DD'/2 is vertical, so DM ⊥ DN), DM = a√5/2, DN = a/2: by Pythagoras MN = √(5a²/4 + a²/4) = a√6/2."
+    ]
+  },
+  {
+    "id": 6,
+    "source": "OLM Valcea 2015, Grade 8",
+    "problem": "In cube ABCDA'B'C'D' with edge length a, consider M ∈ BC and N ∈ DD'. Let {P} = AC ∩ DM and {Q} = NC ∩ DC'.",
+    "goal": "Prove that PQ ∥ (ABC') if and only if BM = ND'.",
+    "solution_steps": [
+      "Let α = plane(ABC'D'), k1 = MC/a, k2 = ND/a. Let O1, O2 be the centers of faces BCB'C' and ADD'A' respectively; then d(C, α) = CO1 and d(D, α) = DO2.",
+      "Drop perpendiculars PP1 ⊥ α (P1 ∈ AO1, PP1 ∥ CO1) and QQ1 ⊥ α (Q1 ∈ C'O2, QQ1 ∥ DO2).",
+      "△PAD ~ △PCM (AA) ⟹ AP/AC = 1/(1+k1). △APP1 ~ △ACO1 ⟹ AP/AC = PP1/CO1. Combined: PP1/CO1 = 1/(1+k1).",
+      "△QC'C ~ △QDN (AA) ⟹ C'Q/C'D = 1/(1+k2). △C'QQ1 ~ △C'DO2 ⟹ C'Q/C'D = QQ1/DO2. Combined: QQ1/DO2 = 1/(1+k2).",
+      "Since CO1 = DO2 (both equal half the face diagonal a√2/2 projected onto the perpendicular direction — both are equal distances from opposite faces to α), PQ ∥ α ⟺ PP1 = QQ1 ⟺ 1/(1+k1) = 1/(1+k2) ⟺ k1 = k2 ⟺ MC = ND ⟺ BM = ND'."
+    ]
+  },
+  {
+    "id": 7,
+    "source": "OLM Valcea 2014, Grade 8",
+    "problem": "On the plane of equilateral triangle ABC with AB = 6 cm, perpendiculars A'A ⊥ (ABC), B'B ⊥ (ABC), C'C ⊥ (ABC) are raised on the same side of plane (ABC), with AA' = BB' = 6√3 cm.",
+    "goal": "Find the distance from A to plane (A'BC).",
+    "answer": "6√15/5",
+    "solution_steps": [
+      "Let M be the midpoint of BC (foot of altitude from A in equilateral △ABC), so AM = 3√3 cm.",
+      "AA' ⊥ (ABC), AM ⊥ BC, AM ⊂ (ABC), BC ⊂ (ABC) ⟹ by the three-perpendiculars theorem, A'M ⊥ BC. Hence d(A', BC) = A'M.",
+      "A'M = √(AA'² + AM²) = √(108 + 27) = 3√15 cm.",
+      "Let T be the foot of the perpendicular from A to A'M. Since AT ⊥ A'M, AM ⊥ BC, A'M ⊥ BC, with BC ⊂ (A'BC) and A'M ⊂ (A'BC), it follows that AT ⊥ (A'BC).",
+      "AT = (AA' · AM) / A'M = (6√3 · 3√3) / (3√15) = 54 / (3√15) = 6√15/5 cm."
+    ]
+  },
+  {
+    "id": 8,
+    "source": "OLM Valcea 2014, Grade 8",
+    "problem": "On the plane of equilateral triangle ABC with AB = 6 cm, perpendiculars A'A ⊥ (ABC), B'B ⊥ (ABC), C'C ⊥ (ABC) are raised on the same side of plane (ABC), with AA' = BB' = 6√3 cm.",
+    "goal": "Find the sine of the angle between lines A'B and B'C.",
+    "answer": "√39/8",
+    "solution_steps": [
+      "Extend [AB] to E such that BE = AB = 6 (B is the midpoint of AE). Then EBA'B' is a parallelogram, so EB' ∥ A'B, hence ∠(A'B, B'C) = ∠(EB', B'C) = ∠EB'C.",
+      "B'E = √(BE² + BB'²) = √(36 + 108) = 12 cm. B'C = 12 cm (similarly). EC = 6√3 cm.",
+      "Let F be the foot of the perpendicular from B to line EC in the base plane; BF = 3 cm. Since BB' ⊥ (ABC) and BF ⊥ EC with BF ⊂ (ABC), by the three-perpendiculars theorem B'F ⊥ EC. So B'F = √(BB'² + BF²) = √(108 + 9) = 3√13 cm is the height of △B'EC from B' to base EC.",
+      "Area of △B'EC = (1/2)·EC·B'F = (1/2)·6√3·3√13 = 9√39 cm².",
+      "Also area = (1/2)·B'E·B'C·sin∠EB'C = (1/2)·12·12·sin∠EB'C. So sin∠EB'C = 9√39/72 = √39/8."
+    ]
+  },
+  {
+    "id": 9,
+    "source": "OLM Valcea 2013, Grade 8",
+    "problem": "On the plane of rectangle ABCD, perpendicular MA is raised. The distances AM, AB, and AD are directly proportional to √2, √3, and √6 respectively, and the distance from M to line BD is 8 cm.",
+    "goal": "Find the measure of the dihedral angle between planes (MBD) and (ABC).",
+    "answer": 45,
+    "solution_steps": [
+      "Let MA/√2 = AB/√3 = AD/√6 = k, so MA = k√2, AB = k√3, AD = k√6.",
+      "Let E be the foot of the perpendicular from A to BD (E ∈ BD). Since MA ⊥ (ABC) and AE ⊥ BD with AE ⊂ (ABC), by the three-perpendiculars theorem ME ⊥ BD.",
+      "(MBD) ∩ (ABC) = BD; ME ⊥ BD with ME ⊂ (MBD); AE ⊥ BD with AE ⊂ (ABC) ⟹ ∠[(MBD),(ABC)] = ∠MEA.",
+      "In rectangle ABCD: AE = (AB · AD)/BD = (k√3 · k√6)/(k·3) = k√2. Since MA = AE = k√2 and △MAE is right-angled at A, m(∠MEA) = 45°.",
+      "ME = √(MA² + AE²) = 2k = d(M, BD) = 8 cm, giving k = 4."
+    ]
+  },
+  {
+    "id": 10,
+    "source": "OLM Valcea 2013, Grade 8",
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D', let M, N, P be the projections of C onto lines AB', AD', and B'D' respectively.",
+    "goal": "Prove that AC', BD', and A'C are concurrent.",
+    "solution_steps": [
+      "ABC'D' is a parallelogram (opposite sides equal and parallel in the parallelepiped) ⟹ its diagonals bisect each other, so AC' ∩ BD' = {O} where O is the midpoint of BD'.",
+      "BCD'A' is also a parallelogram ⟹ its diagonals A'C and BD' bisect each other, so A'C also passes through O (the midpoint of BD').",
+      "All three lines AC', BD', and A'C pass through O, so they are concurrent."
+    ]
+  },
+  {
+    "id": 11,
+    "source": "OLM Valcea 2013, Grade 8",
+    "problem": "In rectangular parallelepiped ABCDA'B'C'D', let M be the projection of C onto line AB'.",
+    "goal": "Prove that BM ⊥ AB'.",
+    "solution_steps": [
+      "CB ⊥ (ABB') in the parallelepiped (CB ⊥ AB and CB ⊥ BB', two intersecting lines in (ABB')). Since AB' ⊂ (ABB'), it follows that CB ⊥ AB'.",
+      "M is the projection of C onto AB', so CM ⊥ AB' by definition. Combined with CB ⊥ AB', and BC ∩ CM = {C} ⟹ AB' ⊥ (BCM).",
+      "Since AB' ⊥ (BCM) and BM ⊂ (BCM), it follows that AB' ⊥ BM, i.e., BM ⊥ AB'."
+    ]
+  },
+  {
+    "id": 12,
+    "source": "OLM Arges 2015, Grade 8",
+    "problem": "In cube ABCDA'B'C'D' with side 2a, consider point S ∈ [CC']. Let {O} = BD ∩ AC and {M} = SO ∩ A'C'. Given that planes (A'BD) and (MBD) are perpendicular, determine the position of S on CC'.",
+    "goal": "Find the position of S on CC' such that (A'BD) ⊥ (MBD).",
+    "answer": "S is the midpoint of CC'",
+    "solution_steps": [
+      "(A'BD) ∩ (MBD) = BD. △A'BD is isosceles (A'B and A'D are face diagonals, hence equal), and O is the midpoint of BD, so A'O ⊥ BD (1).",
+      "△MBD is isosceles (△MA'B ≡ △MA'D by SSS, since M ∈ A'C' gives MB = MD by symmetry), so MO ⊥ BD (2).",
+      "From (1) and (2): the dihedral angle between (A'BD) and (MBD) equals ∠A'OM. The perpendicularity condition means ∠A'OM = 90°.",
+      "In the diagonal cross-section through A, O, C, A', S: △OCS ~ △A'OA (AA similarity via the right angle at M and shared angle at O), giving OC/AA' = SC/AO, i.e., a√2/(2a) = SC/(a√2), so SC = a.",
+      "SC = a = (1/2)·CC' (since CC' = 2a), so S is the midpoint of edge CC'."
+    ]
+  },
+  {
+    "id": 13,
+    "source": "OLM Arges 2015, Grade 8",
+    "problem": "On the same side of rectangle ABCD, perpendiculars AE and DF are raised. Point M is on side DC such that DM/DC = 1/3. Lines EM and BF are concurrent at point O. AD = 6 cm, AB = 9 cm, AE = 6 cm, DF = x cm.",
+    "goal": "Find x.",
+    "answer": 2,
+    "solution_steps": [
+      "Let α = plane(EBMF). α ∩ (ABE) = EB and α ∩ (FDC) = FM. Since (ABE) ∥ (FDC) (both perpendicular to plane ABCD and sharing direction AD), it follows that EB ∥ FM.",
+      "FD ∥ EA (both perpendicular to ABCD) and AB ∥ DM (opposite sides of rectangle), so △FDM ~ △EAB by AA similarity.",
+      "FD/EA = DM/AB ⟹ x/6 = (DC/3)/AB = 3/9 ⟹ x = 2."
+    ]
+  },
+  {
+    "id": 14,
+    "source": "OLM Dolj 2016, Grade 8",
+    "problem": "Let ABCDA'B'C'D' be a rectangular parallelepiped. Let G be the midpoint of segment AB' and {E} = A'C ∩ (AB'D'). Given that EG ⊥ A'C and EG ⊥ AB', prove that ABCDA'B'C'D' is a cube.",
+    "goal": "Prove that ABCDA'B'C'D' is a cube.",
+    "solution_steps": [
+      "Let F be the intersection of the diagonals of rectangle A'B'C'D'. Since A ∈ (AB'D'), F ∈ (AB'D') and A ∈ (AA'C), F ∈ (AA'C), we get (AB'D') ∩ (AA'C) = AF, and AF ∩ A'C = {E}. Since E ∈ A'C and E ∈ AF ⊂ (AB'D'), it follows that {E} = A'C ∩ (AB'D').",
+      "Since ABB'A' is a rectangle and G is the midpoint of AB', G is also the midpoint of A'B. BC ⊥ (ABB') ⟹ BC ⊥ AB'. Combined with AB' ⊥ EG (given) and AB' ⊥ BC ⟹ AB' ⊥ (A'BC) ⟹ A'B ⊥ AB' ⟹ ABB'A' is a square (1).",
+      "AG ⊥ (A'BC), EG ⊥ A'C, A'C ⊂ (A'BC) ⟹ by the three-perpendiculars theorem, AE ⊥ A'C.",
+      "arc(EA'A) ≡ arc(A'FE) ≡ arc(AA'E) ⟹ △FA'A ~ △A'AC ⟹ A'F/AA' = AA'/AC ⟹ AC/(2AA') = AA'/AC ⟹ AC² = 2AA'² = 2AB² ⟹ AC = AB√2 (2).",
+      "From ABCD rectangle and (2): ABCD is a square (3). From ABCDA'B'C'D' rectangular parallelepiped and (1), (3): ABCDA'B'C'D' is a cube."
+    ]
+  },
+  {
+    "id": 15,
+    "source": "OLM Dolj 2015, Grade 8",
+    "problem": "Let M be a point exterior to the plane of trapezoid ABCD (AD ∥ BC), and E, F the projections of M onto lines AD and BC respectively.",
+    "goal": "Prove that (MEF) ⊥ (ABCD).",
+    "solution_steps": [
+      "Let O be the foot of the perpendicular from M to plane (ABCD). Since ME ⊥ AD (E is the projection of M onto AD), by the three-perpendiculars theorem: OE ⊥ AD (1).",
+      "From MO ⊥ (ABCD) and MF ⊥ BC, by the three-perpendiculars theorem: OF ⊥ BC (2).",
+      "From (1) and (2): OE ⊥ AD and OF ⊥ BC, with AD ∥ BC, so E, O, F are collinear (they all lie on the common perpendicular to the parallel lines). Thus MO ⊂ (MEF).",
+      "MO ⊥ (ABCD) and MO ⊂ (MEF) ⟹ (MEF) ⊥ (ABCD)."
+    ]
+  },
+  {
+    "id": 16,
+    "source": "OLM Constanta 2016, Grade 8",
+    "problem": "Let equilateral triangle ABC and points M, N, D such that M ∈ (AB), N ∈ (AC), D ∉ (ABC), AM = CN = (1/3)BC, and AD ⊥ (ABC). Let {P} = NB ∩ MC.",
+    "goal": "Prove that BN ⊥ PD.",
+    "solution_steps": [
+      "△AMC ≡ △CNB (SAS: AM = CN = BC/3, AC = BC, ∠A = ∠C = 60°).",
+      "m(∠ACM) = m(∠NBC) = x°. In △BPC: ∠PBC = x°, ∠PCB = 60° - x°, so m(∠BPC) = 120°.",
+      "m(∠MPN) = m(∠BPC) = 120° (vertical angles).",
+      "m(∠MAN) + m(∠MPN) = 60° + 120° = 180° ⟹ AMPN is a cyclic quadrilateral.",
+      "AM = AN/2 (AM = a/3, AN = 2a/3) and m(∠A) = 60° ⟹ △AMN is right-angled at M (by the converse Pythagorean theorem).",
+      "arc(AMN) = arc(APN) in the circumscribed circle of AMPN ⟹ ∠APN = 90°, so AP ⊥ PN, i.e., AP ⊥ BN.",
+      "AD ⊥ (ABC) and AP ⊥ BN with AP ⊂ (ABC) ⟹ by the three-perpendiculars theorem, DP ⊥ BN."
+    ]
+  },
+  {
+    "id": 17,
+    "source": "OLM Sibiu 2014, Grade 8",
+    "problem": "In cube ABCDA'B'C'D' with side a, points M, N, P are the midpoints of [AD], [AB], [AA'] respectively.",
+    "goal": "Calculate the distance from point A to plane (MNP).",
+    "answer": "a√3/6",
+    "solution_steps": [
+      "△MNP is equilateral with side a√2/2 (each side is a face diagonal of a half-edge square).",
+      "PA = AN = AM = a/2, so A is equidistant from M, N, P — pyramid AMNP is a regular triangular pyramid with apex A.",
+      "O = centroid of △MNP is the foot of the altitude from A. AO = a√3/6."
+    ]
+  },
+  {
+    "id": 18,
+    "source": "OLM Sibiu 2013, Grade 8",
+    "problem": "Right trapezoid ABCD with m(∠A) = m(∠D) = 90°, m(∠B) = 60°, AB = 2DC, DC = 5. At O (intersection of diagonals), perpendicular OM is raised to the plane of the trapezoid with OM = 5√33/3. Let P be the foot of the perpendicular from O to BC in plane (ABCD).",
+    "goal": "Calculate the distance from point O to plane (MCB).",
+    "answer": "5√11/6",
+    "solution_steps": [
+      "△ABC is equilateral (AB = BC = AC = 10), so △DOC ~ △BOA ⟹ OC = 10/3.",
+      "In △CAT (AT ⊥ BC), OP ∥ AT and OC/AC = 1/3 ⟹ OP/AT = 1/3. AT = 5√3 ⟹ OP = 5√3/3.",
+      "OM ⊥ (ABCD) ⟹ OM ⊥ BC. OP ⊥ BC ⟹ BC ⊥ plane (MOP).",
+      "So the distance from O to plane (MCB) equals the distance from O to line MC within △MOP.",
+      "In right △MOP: MP = √(OM² + OP²) = √(825/9 + 75/9) = 10. OS = (MO · OP)/MP = (5√33/3 · 5√3/3)/10 = 5√11/6."
+    ]
+  },
+  {
+    "id": 19,
+    "source": "OLM Sibiu 2011, Grade 8",
+    "problem": "ABCD is a tetrahedron and G₁, G₂, G₃ are the centroids of triangles DBC, DAC, and DAB respectively.",
+    "goal": "Prove that plane (G₁G₂G₃) ∥ plane (ABC).",
+    "solution_steps": [
+      "Let M, N, P be the midpoints of [BC], [AB], [AC] respectively.",
+      "G₁, G₂, G₃ are centroids ⟹ DG₁/DM = DG₂/DP = DG₃/DN = 2/3.",
+      "DG₁/DM = DG₂/DP = 2/3 ⟹ G₁G₂ ∥ PM. DG₁/DM = DG₃/DN = 2/3 ⟹ G₁G₃ ∥ MN.",
+      "G₁G₂ ∥ PM ⊂ (ABC) and G₁G₃ ∥ MN ⊂ (ABC), with G₁G₂ and G₁G₃ intersecting at G₁ ⟹ (G₁G₂G₃) ∥ (ABC)."
+    ]
+  },
+  {
+    "id": 20,
+    "source": "OLM Sibiu 2011, Grade 8",
+    "problem": "ABCD is a tetrahedron and G₁, G₂, G₃ are the centroids of triangles DBC, DAC, and DAB respectively.",
+    "goal": "Calculate the ratio of the areas of triangles G₁G₂G₃ and ABC.",
+    "answer": "1/9",
+    "solution_steps": [
+      "Let M, N, P be the midpoints of BC, AB, AC. △MNP is the medial triangle of △ABC ⟹ A_MNP/A_ABC = 1/4.",
+      "DG₁/DM = DG₂/DP = DG₃/DN = 2/3 ⟹ △G₁G₂G₃ ~ △MPN with ratio 2/3 ⟹ A_{G₁G₂G₃}/A_MNP = 4/9.",
+      "A_{G₁G₂G₃}/A_ABC = (4/9) · (1/4) = 1/9."
+    ]
+  },
+  {
+    "id": 21,
+    "source": "OLM Sibiu 2011, Grade 8",
+    "problem": "ABCD is a parallelogram with m(∠A) = 60°, AD = 6 cm, DB ⊥ AD. M is the midpoint of [AB]. At point P = DB ∩ CM, perpendicular PQ is raised to the plane of ABCD, with PQ = 2√6 cm.",
+    "goal": "Calculate the distance from Q to point C and from Q to line BC.",
+    "answer": "d(Q,C) = 6√2 cm, d(Q,BC) = 6 cm",
+    "solution_steps": [
+      "PB = DB/3 = 2√3 cm (by similar triangles in the parallelogram, P divides DB with PB = DB/3).",
+      "△CPB is right-angled (PB ⊥ BC since DB ⊥ BC in the base — verify: PB · BC = 0) ⟹ CP = 4√3 cm.",
+      "d(Q, C) = QC = √(PQ² + CP²) = √(24 + 48) = 6√2 cm.",
+      "PQ ⊥ (ABCD) ⟹ PQ ⊥ BC. PB ⊥ BC (shown above). By the three-perpendiculars theorem: QB ⊥ BC.",
+      "d(Q, BC) = QB = √(PQ² + PB²) = √(24 + 12) = 6 cm."
+    ]
+  },
+  {
+    "id": 22,
+    "source": "OLM Neamt 2015, Grade 8",
+    "problem": "In cube ABCDA'B'C'D', Q is the projection of D' onto A'C and S is the projection of D' onto AC'.",
+    "goal": "Prove that A'C ⊥ (D'QB').",
+    "solution_steps": [
+      "D'B' ⊥ (ACC') (in the cube, D'B' is perpendicular to the diagonal plane ACC'A) ⟹ D'B' ⊥ A'C.",
+      "Q is the projection of D' onto A'C ⟹ D'Q ⊥ A'C by definition.",
+      "A'C ⊥ D'Q, A'C ⊥ D'B', and D'Q ∩ D'B' = {D'} ⟹ A'C ⊥ (D'QB')."
+    ]
+  },
+  {
+    "id": 23,
+    "source": "OLM Neamt 2015, Grade 8",
+    "problem": "In cube ABCDA'B'C'D', Q is the projection of D' onto A'C and S is the projection of D' onto AC'.",
+    "goal": "Prove that QS ∥ (ABC).",
+    "solution_steps": [
+      "△D'A'C ≡ △D'C'A (SSS: all sides equal in the cube) ⟹ ∠D'A'C = ∠D'C'A.",
+      "△D'A'Q ≡ △D'C'S (AAS: D'A' = D'C', right angle at Q and S respectively, equal angles from above) ⟹ A'Q = C'S.",
+      "Let {O} = A'C ∩ AC'. A'O = C'O (O is the center of the cube, equidistant from A' and C'). Combined with A'Q = C'S ⟹ QO = OS, so QS has midpoint O ⟹ QS ∥ A'C'.",
+      "A'C' ∥ AC and AC ⊂ (ABC) ⟹ QS ∥ (ABC)."
+    ]
+  },
+  {
+    "id": 24,
+    "source": "OLM Neamt 2014, Grade 8",
+    "problem": "In cube ABCDA'B'C'D', O is the center of face CDD'C' and M is the midpoint of edge B'C'.",
+    "goal": "Find the measure of the angle between lines BO and AD'.",
+    "answer": 30,
+    "solution_steps": [
+      "BC' ∥ AD' (both are face diagonals of parallel faces) ⟹ m∠(BO, AD') = m∠(BO, BC') = m(∠OBC').",
+      "O is the midpoint of diagonal DC' of face CDD'C'. △BDC' is equilateral (BD = BC' = DC' = a√2). BO is a median in △BDC' ⟹ m(∠OBC') = 30°."
+    ]
+  },
+  {
+    "id": 25,
+    "source": "OLM Neamt 2014, Grade 8",
+    "problem": "In cube ABCDA'B'C'D', O is the center of face CDD'C' and M is the midpoint of edge B'C'.",
+    "goal": "Prove that AO is the bisector of angle ∠MAD.",
+    "solution_steps": [
+      "Work in right trapezoid DAMC' (right angle at D: DC' ⊥ DA). Show △MOA is right-angled at O: MO² + OA² = 3a²/4 + 6a²/4 = 9a²/4 = MA² ⟹ ∠MOA = 90°.",
+      "tg(∠MAO) = MO/OA·(projection factor) = √2/2.",
+      "tg(∠DAO) = √2/2.",
+      "∠MAO = ∠DAO ⟹ AO bisects ∠MAD."
+    ]
+  },
+  {
+    "id": 26,
+    "source": "OLM Neamt 2014, Grade 8",
+    "problem": "Let SABCD be a regular quadrilateral pyramid with center O. Points M, N, P, Q are on [SB], [SC], [SD], [SA] respectively with SM=SN=SP=SQ. R is the reflection of N over AC.",
+    "goal": "Prove that Q, O, R are collinear.",
+    "solution_steps": [
+      "Q, N, R ∈ plane (SAC): Q ∈ SA ⊂ (SAC), N ∈ SC ⊂ (SAC), and R is the reflection of N over AC which lies in (SAC).",
+      "R being the reflection of N over AC ⟹ ∠NOC ≡ ∠ROC.",
+      "By symmetry of the regular pyramid: ∠NOC ≡ ∠QOA (N ∈ SC, Q ∈ SA, SN = SQ, O is center) ⟹ ∠QOA ≡ ∠ROC.",
+      "A, O, C are collinear (O is center of square ABCD, AC is a diagonal). Since ∠QOA = ∠ROC and these are on opposite sides of O on line AC, by the converse of the vertical angles theorem Q, O, R are collinear."
+    ]
+  },
+  {
+    "id": 27,
+    "source": "OLM Neamt 2014, Grade 8",
+    "problem": "Let SABCD be a regular quadrilateral pyramid with center O. Points M, N, P, Q are on [SB], [SC], [SD], [SA] respectively with SM=SN=SP=SQ. R is the reflection of N over AC. Q, O, R are collinear (see problem 26).",
+    "goal": "Find the measure of the angle between lines MP and QR.",
+    "answer": 90,
+    "solution_steps": [
+      "MP ∥ BD: M ∈ SB, P ∈ SD, SM = SP ⟹ by the converse of Thales' theorem, MP ∥ BD.",
+      "BD ⊥ (SAC): in a regular pyramid the diagonal BD is perpendicular to the diagonal plane SAC ⟹ BD ⊥ QR (since QR ⊂ (SAC)).",
+      "MP ∥ BD and BD ⊥ QR ⟹ MP ⊥ QR ⟹ the angle between MP and QR is 90°."
+    ]
+  },
+  {
+    "id": 28,
+    "source": "OLM Timis 2014, Grade 8",
+    "problem": "In cube ABCDA'B'C'D' with edge AB = 1 cm, M and N are the centers of faces ABB'A' and BCC'B' respectively.",
+    "goal": "Prove that lines MN and BD are perpendicular.",
+    "solution_steps": [
+      "[MN] is a midline in triangle B'AC (M = midpoint of AB', N = midpoint of B'C) ⟹ MN ∥ AC.",
+      "AC ⊥ BD (diagonals of square ABCD) ⟹ MN ⊥ BD."
+    ]
+  },
+  {
+    "id": 29,
+    "source": "OLM Timis 2014, Grade 8",
+    "problem": "In cube ABCDA'B'C'D' with edge AB = 1 cm, M and N are the centers of faces ABB'A' and BCC'B' respectively.",
+    "goal": "Calculate the area of quadrilateral ANC'D'.",
+    "answer": "3√2/4",
+    "solution_steps": [
+      "ABC'D' is a rectangle ⟹ ANC'D' is a right trapezoid (N lies on C'D'... rather on segment AC' direction — N = center of BCC'B', so NC' = √2/2).",
+      "AD' = √2, NC' = √2/2, C'D' = 1. Area = (AD' + NC') · C'D' / 2 = (√2 + √2/2) · 1 / 2 = 3√2/4 cm²."
+    ]
+  },
+  {
+    "id": 30,
+    "source": "OLM Timis 2014, Grade 8",
+    "problem": "In cube ABCDA'B'C'D' with edge AB = 1 cm, M and N are the centers of faces ABB'A' and BCC'B' respectively. Plane (CMD) intersects line BC' at point P, and Q is the midpoint of [BC].",
+    "goal": "Prove that P, Q, B' are collinear.",
+    "solution_steps": [
+      "Let S be the midpoint of [BB']. MS ∥ CD (midline in triangle ABB'... MS = (1/2,0,0) ∥ CD) ⟹ S ∈ plane (CMD).",
+      "P = intersection of line BC' with plane (CMD) = intersection of lines CS and BN inside triangle BCB' (S = midpoint of BB', N = midpoint of CB').",
+      "CS and BN are medians of triangle BCB' ⟹ P is the centroid of triangle BCB'.",
+      "The centroid lies on median B'Q (Q = midpoint of BC) ⟹ P, Q, B' are collinear."
+    ]
+  },
+  {
+    "id": 31,
+    "source": "OLM Dimbovita 2016, Grade 8",
+    "problem": "In cube ABCDA'B'C'D' with edge 10 cm, M is the midpoint of [B'C'] and N is the midpoint of [C'D'].",
+    "goal": "Find the distance from C' to plane (ABM).",
+    "answer": "2√5",
+    "solution_steps": [
+      "AB ⊥ (BCC') and AB ⊂ (ABM) ⟹ (ABM) ⊥ (BCC'). Thus d(C', (ABM)) = d(C', BM), where BM = (ABM) ∩ (BCC').",
+      "In △C'MB: C'M = 5, BM = 5√5, C'B = 10√2. Area = 25 (by cross product). Altitude C'P = 2·Area/BM = 50/(5√5) = 2√5 cm."
+    ]
+  },
+  {
+    "id": 32,
+    "source": "OLM Dimbovita 2016, Grade 8",
+    "problem": "In cube ABCDA'B'C'D' with edge 10 cm, M is the midpoint of [B'C'] and N is the midpoint of [C'D'].",
+    "goal": "Find the cosine of the angle between lines AM and BN.",
+    "answer": "4/9",
+    "solution_steps": [
+      "Let AQ ∥ BN with Q on line D'C'. Then ∠(AM, BN) = ∠(AM, AQ) = ∠MAQ.",
+      "AM = AQ = 15 cm, MQ = 5√10 cm, so △AMQ is isosceles.",
+      "cos(∠MAQ) = (AM² + AQ² - MQ²)/(2·AM·AQ) = (225 + 225 - 250)/450 = 200/450 = 4/9."
+    ]
+  },
+  {
+    "id": 33,
+    "source": "OLM Dimbovita 2016, Grade 8",
+    "problem": "In regular triangular prism ABCA'B'C' the ratio of the base side to the height is √2. M is the midpoint of [BC].",
+    "goal": "Prove that B'C ⊥ C'A.",
+    "solution_steps": [
+      "Let C'N ∥ B'C with N ∈ BC. Then ∠(B'C, C'A) = ∠(C'N, C'A) = ∠AC'N.",
+      "Let height = a; base side = a√2. Then C'N = B'C = C'A = a√3 and AN = a√6.",
+      "C'N² + C'A² = 3a² + 3a² = 6a² = AN² ⟹ by the converse Pythagorean theorem m(∠AC'N) = 90° ⟹ B'C ⊥ C'A."
+    ]
+  },
+  {
+    "id": 34,
+    "source": "OLM Dimbovita 2016, Grade 8",
+    "problem": "In regular triangular prism ABCA'B'C' the ratio of the base side to the height is √2. M is the midpoint of [BC]. B'C ⊥ C'A (see problem 33).",
+    "goal": "Prove that (B'AC) ⊥ (AMC').",
+    "solution_steps": [
+      "AM ⊥ BC (M is midpoint of BC in equilateral base triangle, so AM is a median/altitude). AM ⊥ CC' (AM is horizontal, CC' is a lateral edge). BC ∩ CC' = {C} ⟹ AM ⊥ (BCC'). B'C ⊂ (BCC') ⟹ B'C ⊥ AM.",
+      "B'C ⊥ C'A and B'C ⊥ AM, with C'A ∩ AM = {A} ⟹ B'C ⊥ (AMC').",
+      "B'C ⊥ (AMC') and B'C ⊂ (B'AC) ⟹ (B'AC) ⊥ (AMC')."
+    ]
+  },
+  {
+    "id": 35,
+    "source": "OLM Dimbovita 2014, Grade 8",
+    "problem": "In cube ABCDA'B'C'D' with edge a, M, N, P are the midpoints of [CC'], [A'D'], [C'D'] respectively.",
+    "goal": "Find a trigonometric value of the angle between lines BM and NP.",
+    "answer": "cos = √10/5",
+    "solution_steps": [
+      "Let Q be the midpoint of AA'. NP ∥ QM (both have direction (1,1,0)) ⟹ ∠(BM, NP) = ∠(BM, QM) = ∠BMQ.",
+      "Projection of MB onto MQ direction = a√2/2. |MB| = a√5/2.",
+      "cos(∠BMQ) = (a√2/2)/(a√5/2) = √2/√5 = √10/5."
+    ]
+  },
+  {
+    "id": 36,
+    "source": "OLM Dimbovita 2014, Grade 8",
+    "problem": "In cube ABCDA'B'C'D' with edge 6 cm, M is the midpoint of [CC'].",
+    "goal": "Find the area of triangle A'BM.",
+    "answer": 27,
+    "solution_steps": [
+      "Let R be the foot of the perpendicular from B' to BM. In △B'BM: BM · B'R = BB' · BB'... using area: Area(△B'BM) = 18, so BM · B'R = 36. BM = 3√5 ⟹ B'R = 12√5/5.",
+      "A'B' ⊥ BM (A'B' direction (1,0,0), BM direction (0,1,1/2): dot product = 0) and B'R ⊥ BM ⟹ BM ⊥ plane(A'B'R) ⟹ A'R ⊥ BM, so A'R is the altitude of △A'BM from A'.",
+      "A'R = √(A'B'² + B'R²) = √(36 + 144·5/25) = 18√5/5.",
+      "Area(A'BM) = BM · A'R / 2 = 3√5 · 18√5/5 / 2 = 27 cm²."
+    ]
+  },
+  {
+    "id": 37,
+    "source": "OLM Dimbovita 2014, Grade 8",
+    "problem": "Regular triangular prism ABCA'B'C' with AB = AA' = 12 cm. Point M is on edge AA'.",
+    "goal": "Determine the position of M on AA', given that the distance from A to plane (MBC) is 3√3 cm.",
+    "answer": "M is the midpoint of AA'",
+    "solution_steps": [
+      "Let D be the midpoint of BC. Since the prism is regular and AM ⊥ base, (AMD) ⊥ (MBC), so d(A, (MBC)) = AE where AE ⊥ MD, E ∈ MD.",
+      "AD = 6√3 (median of equilateral triangle with side 12). In right triangle AMD (right angle at A): AE = AM·AD/MD = 3√3.",
+      "Let AM = x. MD = √(x²+108). Then x·6√3/√(x²+108) = 3√3 ⟹ 4x² - x² = 108 ⟹ x = 6.",
+      "AM = 6 = AA'/2, so M is the midpoint of AA'."
+    ]
+  },
+  {
+    "id": 38,
+    "source": "OLM Dimbovita 2014, Grade 8",
+    "problem": "Regular triangular prism ABCA'B'C' with AB = AA' = 12 cm. N and P are the midpoints of BB' and CC' respectively.",
+    "goal": "Find the sine of the angle between lines AP and A'N.",
+    "answer": "2√6/5",
+    "solution_steps": [
+      "Let M be the midpoint of AA'. MC' ∥ AP (MC' = AP = (6,6√3,6)) and MB ∥ A'N (MB = A'N = (12,0,-6)) ⟹ ∠(AP, A'N) = ∠(MC', MB) = ∠C'MB.",
+      "MC' = MB = √(12²+6²) = 6√5 and C'B = 12√2.",
+      "MC'·MB·sin(∠C'MB) = 2·Area(△MC'B) = C'B · h. Using the formula: 6√5·6√5·sin(∠C'MB) = 12√2·6√3 ⟹ sin(∠C'MB) = 72√6/180 = 2√6/5."
+    ]
+  },
+  {
+    "id": 39,
+    "source": "OLM Brasov 2014, Grade 8",
+    "problem": "Regular triangular prism ABCDEF with DA ⊥ (ABC), DA = AB = 6 cm. G is the centroid of △DEF, O is the center of face BCFE, P is the midpoint of [EF].",
+    "goal": "Prove that AF ∥ (DBP).",
+    "solution_steps": [
+      "Let Q be the midpoint of BD. PQ ∥ AF (PQ = -(1/2)AF by coordinate computation) and PQ ⊂ (DBP) (Q lies in plane DBP).",
+      "AF is not in plane (DBP). AF ∥ PQ, PQ ⊂ (DBP) ⟹ AF ∥ (DBP)."
+    ]
+  },
+  {
+    "id": 40,
+    "source": "OLM Brasov 2014, Grade 8",
+    "problem": "Regular triangular prism ABCDEF with DA ⊥ (ABC), DA = AB = 6 cm. G is the centroid of △DEF, O is the center of face BCFE, P is the midpoint of [EF].",
+    "goal": "Find the measure of the angle between lines OG and FC.",
+    "answer": 30,
+    "solution_steps": [
+      "FC ∥ OP (both vertical, along the lateral direction) ⟹ ∠(OG, FC) = ∠(OG, OP) = ∠GOP.",
+      "In right triangle GOP (right angle at P since GP ⊥ OP): GP = √3, OP = 3. tg(∠GOP) = GP/OP = √3/3 ⟹ m(∠GOP) = 30°."
+    ]
+  },
+  {
+    "id": 41,
+    "source": "OLM Brasov 2014, Grade 8",
+    "problem": "Regular triangular prism ABCDEF with DA ⊥ (ABC), DA = AB = 6 cm. P is the midpoint of [EF].",
+    "goal": "Calculate the distance from line BC to plane (AFE).",
+    "answer": "6√21/7",
+    "solution_steps": [
+      "BC ∥ EF and EF ⊂ (AFE), BC ∉ (AFE) ⟹ BC ∥ (AFE). So d(BC, (AFE)) = d(M, (AFE)) where M = midpoint of BC.",
+      "A, M, P are such that AM ⊥ MP (AM is horizontal, MP is vertical) ⟹ △AMP is right-angled at M. Let H be the foot of MH ⊥ AP; by the three-perpendiculars theorem MH ⊥ (AFE).",
+      "AM = 3√3, MP = 6, AP = 3√7. MH = AM·MP/AP = 3√3·6/(3√7) = 6√21/7 cm."
+    ]
+  },
+  {
+    "id": 42,
+    "source": "OLM Mures 2015, Grade 8",
+    "problem": "Right triangle ABC with right angle at A, point M exterior to plane ABC with MB ⊥ AB and MC ⊥ AC. N, P, E are midpoints of AM, BC, AC respectively.",
+    "goal": "Prove that PN ⊥ (ABC).",
+    "solution_steps": [
+      "In right △MAB (right angle at B), N = midpoint of hypotenuse AM ⟹ BN = AM/2. In right △MAC (right angle at C), N = midpoint of AM ⟹ CN = AM/2. So BN = CN ⟹ △NBC is isosceles at N. NP is the median to BC ⟹ NP ⊥ BC (1).",
+      "In △MCA: NE is a midline (N midpoint of AM, E midpoint of AC) ⟹ NE ∥ MC. MC ⊥ AC ⟹ NE ⊥ AC (2).",
+      "In △ABC: PE is a midline (P midpoint of BC, E midpoint of AC) ⟹ PE ∥ AB. AB ⊥ AC ⟹ PE ⊥ AC (3).",
+      "From (2) and (3): NE ⊥ AC, PE ⊥ AC, NE ∩ PE = {E} ⟹ AC ⊥ (NEP) ⟹ AC ⊥ NP (4).",
+      "From (1) and (4): NP ⊥ BC and NP ⊥ AC, with BC ∩ AC = {C} in plane (ABC) ⟹ NP ⊥ (ABC)."
+    ]
+  },
+  {
+    "id": 43,
+    "source": "OLM Mures 2015, Grade 8",
+    "problem": "Right triangle ABC with right angle at A, point M exterior to plane ABC with MB ⊥ AB and MC ⊥ AC. N, P, E are midpoints of AM, BC, AC respectively. PN ⊥ (ABC) (see problem 42).",
+    "goal": "Prove that 4PN² = BM² - AC².",
+    "solution_steps": [
+      "PN ⊥ (ABC) ⟹ PN ⊥ PB. In right △NPB: NP² = BN² - PB² = AM²/4 - BC²/4.",
+      "4NP² = AM² - BC² = AM² - (AB² + AC²).",
+      "In right △MAB (right angle at B): AM² - AB² = BM².",
+      "Therefore 4NP² = BM² - AC²."
+    ]
+  },
+  {
+    "id": 44,
+    "source": "OLM Hunedoara 2015, Grade 8",
+    "problem": "Tetrahedron ABCD with all pairs of opposite edges perpendicular (AB ⊥ CD, AC ⊥ BD, AD ⊥ BC). AE ⊥ BC (E ∈ BC), AF ⊥ CD (F ∈ CD). Let BF ∩ DE = {R} and CR ∩ BD = {J}.",
+    "goal": "Prove that DE ⊥ BC.",
+    "solution_steps": [
+      "BC ⊥ AE (given) and BC ⊥ AD (opposite edges are perpendicular). AE and AD both pass through A and intersect, so BC ⊥ plane(AED) ⟹ BC ⊥ DE."
+    ]
+  },
+  {
+    "id": 45,
+    "source": "OLM Hunedoara 2015, Grade 8",
+    "problem": "Tetrahedron ABCD with all pairs of opposite edges perpendicular (AB ⊥ CD, AC ⊥ BD, AD ⊥ BC). AE ⊥ BC (E ∈ BC), AF ⊥ CD (F ∈ CD). Let BF ∩ DE = {R} and CR ∩ BD = {J}. DE ⊥ BC (see problem 44).",
+    "goal": "Prove that AJ ⊥ BD.",
+    "solution_steps": [
+      "CD ⊥ AB (opposite edges) and CD ⊥ AF (given), AF and AB both through A ⟹ CD ⊥ plane(ABF) ⟹ CD ⊥ BF.",
+      "In △BCD: BF ⊥ CD (altitude from B) and DE ⊥ BC (altitude from D, proved above). R = BF ∩ DE is the orthocenter of △BCD ⟹ CR ⊥ BD.",
+      "BD ⊥ AC (opposite edges) and BD ⊥ CR, with AC ∩ CR = {C} ⟹ BD ⊥ plane(ACR) ⟹ BD ⊥ AJ (since AJ ⊂ plane(ACR))."
+    ]
+  },
+  {
+    "id": 46,
+    "source": "OLM Galati 2019, Grade 8",
+    "problem": "Four non-coplanar points A, B, C, D with AC + BD = CD. E is the intersection of the bisector of ∠ACD with line AD. P is the projection of B onto the bisector of ∠BDC. CP ∩ BD = {F}.",
+    "goal": "Prove that EF ∥ (ABC).",
+    "solution_steps": [
+      "Let BP ∩ CD = {M}, DP ∩ BC = {N}. In △BCD: DN ∩ CF ∩ BM = {P}; by Ceva's theorem: (NB/NC)·(CM/MD)·(DF/FB) = 1 (1).",
+      "DP ⊥ BM and DN bisects ∠BDC ⟹ △BDM isosceles ⟹ BD = DM.",
+      "AC + BD = CD ⟹ AC = CD - DM = CM.",
+      "In △BDC: DN bisector ⟹ NB/NC = BD/DC. Substituting into (1): (BD/DC)·(AC/BD)·(DF/FB) = 1 ⟹ DF/FB = DC/AC.",
+      "In △ADC: CE bisects ∠ACD ⟹ ED/EA = DC/AC.",
+      "DF/FB = ED/EA ⟹ by the converse of Thales' theorem EF ∥ AB. AB ⊂ (ABC) ⟹ EF ∥ (ABC)."
+    ]
+  },
+  {
+    "id": 47,
+    "source": "OLM Galati 2018, Grade 8",
+    "problem": "Cube ABCDA'B'C'D' with AB = 4 cm. BC' ∩ CB' = {O'}. AO' ∩ D'C' = {P}.",
+    "goal": "Find the distance from point P to line AC.",
+    "answer": "2√6",
+    "solution_steps": [
+      "Lines AO' and D'C' are coplanar, both lying in the plane of rectangle ABC'D'.",
+      "C'O' ∥ AD' and C'O' = (1/2)·AD' ⟹ C'O' is a midline in △PAD' ⟹ C' is the midpoint of D'P ⟹ C'P = D'C' = 4 cm.",
+      "Let PQ ∥ CC' with Q ∈ DC. Then C'PQC is a square and CC' ⊥ (ABCD) ⟹ PQ ⊥ (ABCD). PQ = CC' = 4 cm.",
+      "Let QE ⊥ AC with E ∈ AC, and let AC ∩ BD = {R}. Since ABCD is a square, AC ⊥ BD, so BR ⊥ AC.",
+      "QE ⊥ AC, BR ⊥ AC, and QE, BR ⊂ (ABCD) ⟹ QE ∥ DR.",
+      "△EQC ≡ △RDC (QC = DC, ∠ECQ ≡ ∠DCR vertical angles, ∠QEC ≡ ∠DRC right angles) ⟹ QE = DR = (1/2)·BD = 2√2 cm.",
+      "PQ ⊥ (ABCD), QE ⊥ AC, QE and AC ⊂ (ABCD) ⟹ by the three-perpendiculars theorem PE ⊥ AC ⟹ d(P, AC) = PE.",
+      "In △PQE with ∠PQE = 90°: PE² = PQ² + QE² = 16 + 8 = 24 ⟹ PE = 2√6 cm."
+    ]
+  },
+  {
+    "id": 48,
+    "source": "OLM Galati 2017, Grade 8",
+    "problem": "In cube ABCDA'B'C'D' with edge length a, let M, N, P be the midpoints of edges [AB], [B'C'], and [DD'] respectively.",
+    "goal": "Prove that CMNP is a regular triangular pyramid.",
+    "solution_steps": [
+      "△MBB', △DAM, △CBM, △D'C'N are right triangles with equal legs BB' = DA = CB = D'C' = a and MB = AM = MB = C'N = a/2; by SAS congruence △MBB' ≡ △DAM ≡ △CBM ≡ △D'C'N ⟹ MB' = DM = CM = D'N (3).",
+      "In right △DAM: DM² = DA² + AM² = a² + a²/4 ⟹ DM = a√5/2, so CM = a√5/2.",
+      "Similarly CC' ⊥ (C'B'N) and C'N = a/2 ⟹ CN² = CC'² + C'N² = a² + a²/4 ⟹ CN = a√5/2; and CP = a√5/2 by the same argument. So CM = CN = CP = a√5/2 (2), meaning C is equidistant from M, N, P.",
+      "△PDM, △NB'M, △PD'N are right triangles with PD = NB' = PD' = a/2 (half-edges) and DM = MB' = D'N = a√5/2 (from (3)); by SAS congruence △PDM ≡ △NB'M ≡ △PD'N ⟹ PM = MN = NP (5), so △MNP is equilateral.",
+      "From (2) and (5): the base △MNP is equilateral and the apex C is equidistant from all three base vertices ⟹ CMNP is a regular triangular pyramid."
+    ]
+  },
+  {
+    "id": 49,
+    "source": "OLM Galati 2015, Grade 8",
+    "problem": "Let ABCD be a parallelogram with BD ⊥ AD and the angle between the diagonals equal to 45°. BN ⊥ AC with N ∈ AC, and DM ⊥ (ABC). P is the reflection of C with respect to B. DM = a√2, DA = 2a.",
+    "goal": "Find the distance from point D to plane (AMP).",
+    "answer": "2a√3/3",
+    "solution_steps": [
+      "P is the reflection of C over B ⟹ PB = BC = AD and BC ∥ AD ⟹ APBD is a parallelogram. Since AD ⊥ BD, APBD is a rectangle ⟹ DA ⊥ AP.",
+      "DM ⊥ (ABC) and DA ⊂ (ABC) ⟹ DM ⊥ DA. DM ⊥ (ABC) and AP ⊂ (ABC) ⟹ DM ⊥ AP. So AP ⊥ DM and AP ⊥ DA with DM ∩ DA = {D} ⟹ AP ⊥ plane(DAM).",
+      "Let H be the foot of perpendicular from D to MA. DH ⊥ MA (constructed). AP ⊥ plane(DAM) ⟹ AP ⊥ DH. So DH ⊥ MA and DH ⊥ AP with MA ∩ AP = {A} ⟹ DH ⊥ plane(MAP), so d(D, (MAP)) = DH.",
+      "In right △DAM (right angle at D, since DM ⊥ DA): MA = √(DM² + DA²) = √(2a² + 4a²) = a√6. DH = DM·DA/MA = (a√2·2a)/(a√6) = 2a√3/3."
+    ]
+  },
+  {
+    "id": 50,
+    "source": "OLM Galati 2015, Grade 8",
+    "problem": "Let ABCD be a parallelogram with BD ⊥ AD and the angle between the diagonals equal to 45°. BN ⊥ AC with N ∈ AC, and DM ⊥ (ABC). P is the reflection of C with respect to B. DM = a√2, DA = 2a.",
+    "goal": "Find the distance from point M to line PN.",
+    "answer": "2a√3",
+    "solution_steps": [
+      "From the setup, APBD is a rectangle (see problem 49). Let Q be the midpoint of AB. In right △ANB (right angle at N), Q is the midpoint of hypotenuse AB ⟹ NQ = AB/2. Since AB = DP (rectangle diagonals) ⟹ NQ = DP/2 = DQ = QP, so N lies on the circle with diameter DP ⟹ ∠DNP = 90°, i.e., DN ⊥ PN.",
+      "From △DOA (right angle at D, since AD ⊥ BD, with O = AC ∩ BD): AO = DO = 2a, so DB = 4a and AB = DP = 2a√5. Then DN = NP = a√10.",
+      "DM ⊥ (ABC), DN ⊥ PN and DN, PN ⊂ (ABC) ⟹ by the three-perpendiculars theorem MN ⊥ PN ⟹ d(M, PN) = MN.",
+      "In right △MNP (right angle at N): MN² = MP² - NP². MP = √(DM² + DP²/... ); using Pythagoras in right △DMN (right angle at D): MN² = DM² + DN² = 2a² + 10a² = 12a² ⟹ MN = 2a√3."
+    ]
+  }
+]

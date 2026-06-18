@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Auxiliary-construction model: generated artifacts and weights
+solver/aux_model/adapter/
+solver/aux_model/best_adapter/
+solver/aux_model/downstream/
+solver/aux_model/*.jsonl
+solver/aux_model/*.log
+solver/aux_model/samples_epoch_*.json
+solver/aux_model/results.json
+solver/aux_model/data_stats.json
+solver/aux_model/training_metrics.json

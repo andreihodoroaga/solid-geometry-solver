@@ -1,0 +1,116 @@
+[
+  {
+    "id": 1,
+    "source": "ONM 2026",
+    "problem": "Consider a regular triangular prism ABCA'B'C', P the midpoint of edge CC', and points D on edge BC and F' on edge A'B'.",
+    "goal": "Prove that planes (DPF') and (ABB') are perpendicular if and only if BD = 2·A'F'."
+  },
+  {
+    "id": 2,
+    "source": "ONM 2025",
+    "problem": "From a point O in the interior of square ABCD, a perpendicular OS is erected. Let M, N, P, Q be the projections of O onto planes (SAB), (SBC), (SCD), and (SDA) respectively.",
+    "goal": "Prove that M, N, P, Q are coplanar if and only if O lies on one of the diagonals of the square."
+  },
+  {
+    "id": 3,
+    "source": "ONM 2024",
+    "problem": "Let ABCA'B'C' be a regular triangular prism with lateral edges AA', BB', CC'. Let D be the midpoint of edge BC and construct the parallelogram ADB'E. Let F be the orthogonal projection of A' onto line AE, d the line of intersection of planes (ADE) and (A'CF), and P the intersection of line d with plane (ABC).",
+    "goal": "Prove that P is the centroid of triangle ABC if and only if AB = AA'√2."
+  },
+  {
+    "id": 4,
+    "source": "ONM 2023",
+    "problem": "Let ABCD be a tetrahedron and M, N the midpoints of edges AC and BD respectively.",
+    "goal": "Show that for any point P on segment MN with P ≠ M and P ≠ N, there exist unique points X on segment AB and Y on segment CD such that X, P, Y are collinear."
+  },
+  {
+    "id": 5,
+    "source": "ONM 2022",
+    "problem": "Inside cube ABCDA'B'C'D', consider a regular quadrilateral pyramid SABCD with base ABCD such that ∠((SA'B'), (SC'D')) = 30°. Let M be the point on edge A'D' for which ∠A'B'M = 30°.",
+    "goal": "Find the angle between the apothem of pyramid SABCD and the plane (ABC)."
+  },
+  {
+    "id": 6,
+    "source": "ONM 2022",
+    "problem": "Inside cube ABCDA'B'C'D', consider a regular quadrilateral pyramid SABCD with base ABCD such that ∠((SA'B'), (SC'D')) = 30°. Let M be the point on edge A'D' for which ∠A'B'M = 30°. The apothem of pyramid SABCD makes an angle of 60° with plane (ABC) (see problem 5).",
+    "goal": "Find the tangent of the angle between planes (MAB') and (SAB)."
+  },
+  {
+    "id": 7,
+    "source": "ONM 2021",
+    "problem": "In a rectangular parallelepiped ABCDA'B'C'D' with AB = a, AD = b, AA' = c, where a > b > c > 0, let E and F be the projections of A onto A'D and A'B respectively, and M and N the projections of C onto C'D and C'B respectively. Let DF∩BE = {G} and DN∩BM = {P}.",
+    "goal": "Prove that planes (A'AG) and (C'CP) are parallel and find the distance between them."
+  },
+  {
+    "id": 8,
+    "source": "ONM 2021",
+    "problem": "In a rectangular parallelepiped ABCDA'B'C'D' with AB = a, AD = b, AA' = c, where a > b > c > 0, let E and F be the projections of A onto A'D and A'B respectively, and M and N the projections of C onto C'D and C'B respectively. Let DF∩BE = {G} and DN∩BM = {P}.",
+    "goal": "Prove that line GP is parallel to plane (ABC) and find the distance from line GP to plane (ABC)."
+  },
+  {
+    "id": 9,
+    "source": "ONM 2019",
+    "problem": "In a regular hexagonal prism ABCDEFA₁B₁C₁D₁E₁F₁, let P and Q be the projections of A onto lines A₁B and A₁C respectively, and R and S the projections of D₁ onto lines A₁D and C₁D respectively.",
+    "goal": "Find the measure of the angle between planes (AQP) and (D₁RS)."
+  },
+  {
+    "id": 10,
+    "source": "ONM 2019",
+    "problem": "In a regular hexagonal prism ABCDEFA₁B₁C₁D₁E₁F₁, let P and Q be the projections of A onto lines A₁B and A₁C respectively, and R and S the projections of D₁ onto lines A₁D and C₁D respectively.",
+    "goal": "Show that △AQP ≅ △D₁RS."
+  },
+  {
+    "id": 11,
+    "source": "ONM 2018",
+    "problem": "In a rectangular parallelepiped ABCDA'B'C'D', let M be the center of face ABB'A'. Let M₁ and M₂ be the projections of M onto lines B'C and AD' respectively.",
+    "goal": "Prove that [MM₁] ≅ [MM₂]."
+  },
+  {
+    "id": 12,
+    "source": "ONM 2018",
+    "problem": "In a rectangular parallelepiped ABCDA'B'C'D', let M be the center of face ABB'A'. Let M₁ and M₂ be the projections of M onto lines B'C and AD' respectively. MM₁ ≅ MM₂ (see problem 11).",
+    "goal": "Prove that if (MM₁M₂) ∩ (ABC) = d, then d ∥ AD."
+  },
+  {
+    "id": 13,
+    "source": "ONM 2018",
+    "problem": "In a rectangular parallelepiped ABCDA'B'C'D', let M be the center of face ABB'A'. Let M₁ and M₂ be the projections of M onto lines B'C and AD' respectively. MM₁ ≅ MM₂ (see problem 11) and (MM₁M₂) ∩ (ABC) = d with d ∥ AD (see problem 12).",
+    "goal": "Prove that m(∠((MM₁M₂), (ABC))) = 45° ⟺ BC/AB = BB'/BC + BC/BB'."
+  },
+  {
+    "id": 14,
+    "source": "ONM 2017",
+    "problem": "Let ABCA'B'C' be a right prism and M ∈ (BC), N ∈ (CA), P ∈ (AB) such that A'M, B'N and C'P are pairwise perpendicular and concurrent.",
+    "goal": "Prove that the prism ABCA'B'C' is regular."
+  },
+  {
+    "id": 15,
+    "source": "ONM 2017",
+    "problem": "Let ABCA'B'C' be a regular prism with AA'/AB = √6/4.",
+    "goal": "Prove that there exist M ∈ (BC), N ∈ (CA), P ∈ (AB) such that lines A'M, B'N and C'P are pairwise perpendicular and concurrent."
+  },
+  {
+    "id": 17,
+    "source": "ONM 2016",
+    "problem": "Let ABCDA'B'C'D' be a rectangular parallelepiped with AB = √6, BC = √3, AA' = √2. Let M and N be the feet of the perpendiculars from A' and C' respectively to BD. A'M ⊥ C'N (see problem 16).",
+    "goal": "Find the measure of the angle between planes (A'MC) and (ANC')."
+  },
+  {
+    "id": 18,
+    "source": "ONM 2015",
+    "problem": "Let ABCDA'B'C'D' be a rectangular parallelepiped with AB' ∩ A'B = {O}. On edge [BC] consider a point N such that A'C ∥ (B'AN). D'O ⊥ (B'AN).",
+    "goal": "Prove that ABCDA'B'C'D' is a cube."
+  },
+  {
+    "id": 19,
+    "source": "ONM 2014",
+    "problem": "Let ABCDA'B'C'D' be a cube with edge AB = a. Consider points E ∈ (AB) and F ∈ (BC) such that AE + CF = EF.",
+    "goal": "Find the measure of the angle between planes (D'DE) and (D'DF)."
+  },
+  {
+    "id": 20,
+    "source": "ONM 2014",
+    "problem": "Let ABCDA'B'C'D' be a cube with edge AB = a. Consider points E ∈ (AB) and F ∈ (BC) such that AE + CF = EF.",
+    "goal": "Find the distance from D' to line EF."
+  }
+]

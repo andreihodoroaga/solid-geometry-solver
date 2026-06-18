@@ -1,0 +1,3623 @@
+[
+  {
+    "problem_id": 1,
+    "_description": "OJM 2026. Regular triangular prism with specified midpoints and Q; prove AB perpendicular plane(CMC').",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "A'",
+        "B'",
+        "C'",
+        "M",
+        "N",
+        "P",
+        "Q"
+      ],
+      "solids": [
+        {
+          "type": "regular_triangular_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "A'",
+            "B'",
+            "C'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M is the midpoint of AB.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "M",
+              "B"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "A",
+              "B"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "N is the midpoint of CC'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "C",
+              "N",
+              "C'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "C",
+              "C'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "P is the midpoint of A'C'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A'",
+              "P",
+              "C'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "P",
+            "segment": [
+              "A'",
+              "C'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "Q",
+        "kind": "given",
+        "definition": "Q lies on BC and BQ = 10.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "Q",
+              "C"
+            ]
+          },
+          {
+            "type": "point_on_segment",
+            "point": "Q",
+            "segment": [
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "B",
+              "Q"
+            ],
+            "value": "10"
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "AB = 18 and AA' = 3*sqrt(3).",
+        "implies": [
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "B"
+            ],
+            "value": "18"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "A'"
+            ],
+            "value": "3*sqrt(3)"
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "perpendicular_line_plane",
+      "line": [
+        "A",
+        "B"
+      ],
+      "plane_through_points": [
+        "C",
+        "M",
+        "C'"
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 2,
+    "_description": "OJM 2026. Same prism data; prove MN perpendicular PQ.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "A'",
+        "B'",
+        "C'",
+        "M",
+        "N",
+        "P",
+        "Q"
+      ],
+      "solids": [
+        {
+          "type": "regular_triangular_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "A'",
+            "B'",
+            "C'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M is the midpoint of AB.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "M",
+              "B"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "A",
+              "B"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "N is the midpoint of CC'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "C",
+              "N",
+              "C'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "C",
+              "C'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "P is the midpoint of A'C'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A'",
+              "P",
+              "C'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "P",
+            "segment": [
+              "A'",
+              "C'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "Q",
+        "kind": "given",
+        "definition": "Q lies on BC and BQ = 10.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "Q",
+              "C"
+            ]
+          },
+          {
+            "type": "point_on_segment",
+            "point": "Q",
+            "segment": [
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "B",
+              "Q"
+            ],
+            "value": "10"
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "AB = 18 and AA' = 3*sqrt(3).",
+        "implies": [
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "B"
+            ],
+            "value": "18"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "A'"
+            ],
+            "value": "3*sqrt(3)"
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "Given from the statement: AB is perpendicular to plane(CMC').",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "A",
+              "B"
+            ],
+            "plane_through": [
+              "C",
+              "M",
+              "C'"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "perpendicular_lines",
+      "line1": [
+        "M",
+        "N"
+      ],
+      "line2": [
+        "P",
+        "Q"
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 3,
+    "_description": "OJM 2025. Cube with M on BC and N on DD' satisfying BM = DN; prove A'M perpendicular plane(AB'N).",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "N"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M lies on segment BC.",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "M",
+            "segment": [
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "M",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "N lies on segment DD'.",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "N",
+            "segment": [
+              "D",
+              "D'"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "D",
+              "N",
+              "D'"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "BM = DN.",
+        "implies": [
+          {
+            "type": "equal_lengths",
+            "segments": [
+              [
+                "B",
+                "M"
+              ],
+              [
+                "D",
+                "N"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "perpendicular_line_plane",
+      "line": [
+        "A'",
+        "M"
+      ],
+      "plane_through_points": [
+        "A",
+        "B'",
+        "N"
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 4,
+    "_description": "OJM 2024. Prism, midpoint D, parallelogram ADB'E, projection F, intersection line d, and P; characterize centroid condition.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "A'",
+        "B'",
+        "C'",
+        "D",
+        "E",
+        "F",
+        "P",
+        "d"
+      ],
+      "solids": [
+        {
+          "type": "regular_triangular_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "A'",
+            "B'",
+            "C'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "D",
+        "kind": "given",
+        "definition": "D is the midpoint of BC.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "D",
+              "C"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "D",
+            "segment": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "E",
+        "kind": "given",
+        "definition": "ADB'E is a parallelogram.",
+        "implies": [
+          {
+            "type": "parallelogram",
+            "vertices_cyclic": [
+              "A",
+              "D",
+              "B'",
+              "E"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "F",
+        "kind": "given",
+        "definition": "F is the orthogonal projection of A' onto AE.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "F",
+              "E"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A'",
+              "F"
+            ],
+            "line2": [
+              "A",
+              "E"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "d is the intersection of planes (ADE) and (A'CF).",
+        "implies": [
+          {
+            "type": "intersection_line_of_planes",
+            "line": "d",
+            "plane1_through": [
+              "A",
+              "D",
+              "E"
+            ],
+            "plane2_through": [
+              "A'",
+              "C",
+              "F"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "P is the intersection of d with plane(ABC).",
+        "implies": [
+          {
+            "type": "point_in_plane",
+            "point": "P",
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "point_on_line",
+            "point": "P",
+            "line": "d"
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "iff",
+      "left": {
+        "type": "centroid",
+        "point": "P",
+        "triangle": [
+          "A",
+          "B",
+          "C"
+        ]
+      },
+      "right": {
+        "type": "length_relation",
+        "relation": "AB = AA'*sqrt(2)",
+        "segments": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "A",
+            "A'"
+          ]
+        ]
+      }
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 5,
+    "_description": "OJM 2023. Pyramid over parallelogram ABCD with section MNPQ a parallelogram; base is a rhombus.",
+    "entities": {
+      "points": [
+        "S",
+        "A",
+        "B",
+        "C",
+        "D",
+        "M",
+        "N",
+        "P",
+        "Q"
+      ],
+      "solids": [
+        {
+          "type": "pyramid",
+          "vertices": [
+            "S",
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        }
+      ],
+      "planar_figures": [
+        {
+          "type": "rhombus",
+          "vertices_cyclic": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "M, N, P, Q lie on SA, SB, SC, SD respectively.",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "M",
+            "segment": [
+              "S",
+              "A"
+            ]
+          },
+          {
+            "type": "point_on_segment",
+            "point": "N",
+            "segment": [
+              "S",
+              "B"
+            ]
+          },
+          {
+            "type": "point_on_segment",
+            "point": "P",
+            "segment": [
+              "S",
+              "C"
+            ]
+          },
+          {
+            "type": "point_on_segment",
+            "point": "Q",
+            "segment": [
+              "S",
+              "D"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "MNPQ is a parallelogram.",
+        "implies": [
+          {
+            "type": "parallelogram",
+            "vertices_cyclic": [
+              "M",
+              "N",
+              "P",
+              "Q"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "is_planar_figure",
+      "figure": {
+        "type": "rhombus",
+        "vertices_cyclic": [
+          "M",
+          "N",
+          "P",
+          "Q"
+        ]
+      }
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 6,
+    "_description": "OJM 2023. Same pyramid section; base ABCD is a rectangle.",
+    "entities": {
+      "points": [
+        "S",
+        "A",
+        "B",
+        "C",
+        "D",
+        "M",
+        "N",
+        "P",
+        "Q"
+      ],
+      "solids": [
+        {
+          "type": "pyramid",
+          "vertices": [
+            "S",
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        }
+      ],
+      "planar_figures": [
+        {
+          "type": "rectangle",
+          "vertices_cyclic": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "M, N, P, Q lie on SA, SB, SC, SD respectively.",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "M",
+            "segment": [
+              "S",
+              "A"
+            ]
+          },
+          {
+            "type": "point_on_segment",
+            "point": "N",
+            "segment": [
+              "S",
+              "B"
+            ]
+          },
+          {
+            "type": "point_on_segment",
+            "point": "P",
+            "segment": [
+              "S",
+              "C"
+            ]
+          },
+          {
+            "type": "point_on_segment",
+            "point": "Q",
+            "segment": [
+              "S",
+              "D"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "MNPQ is a parallelogram.",
+        "implies": [
+          {
+            "type": "parallelogram",
+            "vertices_cyclic": [
+              "M",
+              "N",
+              "P",
+              "Q"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "is_planar_figure",
+      "figure": {
+        "type": "rectangle",
+        "vertices_cyclic": [
+          "M",
+          "N",
+          "P",
+          "Q"
+        ]
+      }
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 7,
+    "_description": "OJM 2023. Tetrahedron with angle conditions and D projecting to orthocenter H of ABC.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "H"
+      ],
+      "solids": [
+        {
+          "type": "tetrahedron",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "Angle BAC + CAD + DAB = 180 degrees.",
+        "implies": [
+          {
+            "type": "angle_sum",
+            "angles": [
+              [
+                "B",
+                "A",
+                "C"
+              ],
+              [
+                "C",
+                "A",
+                "D"
+              ],
+              [
+                "D",
+                "A",
+                "B"
+              ]
+            ],
+            "value_degrees": 180
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "Angle ABC is congruent to angle DAB.",
+        "implies": [
+          {
+            "type": "equal_angles",
+            "angles": [
+              [
+                "A",
+                "B",
+                "C"
+              ],
+              [
+                "D",
+                "A",
+                "B"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "point": "H",
+        "kind": "given",
+        "definition": "H is the orthogonal projection of D onto plane(ABC) and the orthocenter of triangle ABC.",
+        "implies": [
+          {
+            "type": "point_in_plane",
+            "point": "H",
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "D",
+              "H"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "orthocenter",
+            "point": "H",
+            "triangle": [
+              "A",
+              "B",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "conjunction",
+      "goals": [
+        {
+          "type": "equal_lengths",
+          "segments": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "A",
+              "C"
+            ]
+          ]
+        },
+        {
+          "type": "equal_lengths",
+          "segments": [
+            [
+              "D",
+              "B"
+            ],
+            [
+              "D",
+              "C"
+            ]
+          ]
+        }
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 8,
+    "_description": "OJM 2022. Rectangular parallelepiped with ratio points M,N and intersections P,Q; prove PQ parallel plane(ABC').",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "N",
+        "P",
+        "Q"
+      ],
+      "solids": [
+        {
+          "type": "rectangular_parallelepiped",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M lies on BC and CM/MB = k.",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "M",
+            "segment": [
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "ratio",
+            "numerator": [
+              "C",
+              "M"
+            ],
+            "denominator": [
+              "M",
+              "B"
+            ],
+            "value": "k"
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "N lies on DD' and DN/ND' = k.",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "N",
+            "segment": [
+              "D",
+              "D'"
+            ]
+          },
+          {
+            "type": "ratio",
+            "numerator": [
+              "D",
+              "N"
+            ],
+            "denominator": [
+              "N",
+              "D'"
+            ],
+            "value": "k"
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "P = DM ∩ AC.",
+        "implies": [
+          {
+            "type": "intersection_point",
+            "point": "P",
+            "lines": [
+              [
+                "D",
+                "M"
+              ],
+              [
+                "A",
+                "C"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "point": "Q",
+        "kind": "given",
+        "definition": "Q = CN ∩ DC'.",
+        "implies": [
+          {
+            "type": "intersection_point",
+            "point": "Q",
+            "lines": [
+              [
+                "C",
+                "N"
+              ],
+              [
+                "D",
+                "C'"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "parallel_line_plane",
+      "line": [
+        "P",
+        "Q"
+      ],
+      "plane_through_points": [
+        "A",
+        "B",
+        "C'"
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 9,
+    "_description": "OJM 2022. Same parallelepiped data, PQ parallel plane(ABC'), and angle(PQ, ABC)=30; find k for cube.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "N",
+        "P",
+        "Q"
+      ],
+      "solids": [
+        {
+          "type": "rectangular_parallelepiped",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M lies on BC and CM/MB = k.",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "M",
+            "segment": [
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "ratio",
+            "numerator": [
+              "C",
+              "M"
+            ],
+            "denominator": [
+              "M",
+              "B"
+            ],
+            "value": "k"
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "N lies on DD' and DN/ND' = k.",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "N",
+            "segment": [
+              "D",
+              "D'"
+            ]
+          },
+          {
+            "type": "ratio",
+            "numerator": [
+              "D",
+              "N"
+            ],
+            "denominator": [
+              "N",
+              "D'"
+            ],
+            "value": "k"
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "P = DM ∩ AC.",
+        "implies": [
+          {
+            "type": "intersection_point",
+            "point": "P",
+            "lines": [
+              [
+                "D",
+                "M"
+              ],
+              [
+                "A",
+                "C"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "point": "Q",
+        "kind": "given",
+        "definition": "Q = CN ∩ DC'.",
+        "implies": [
+          {
+            "type": "intersection_point",
+            "point": "Q",
+            "lines": [
+              [
+                "C",
+                "N"
+              ],
+              [
+                "D",
+                "C'"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "Given from the statement: PQ is parallel to plane(ABC').",
+        "implies": [
+          {
+            "type": "parallel_line_plane",
+            "line": [
+              "P",
+              "Q"
+            ],
+            "plane_through_points": [
+              "A",
+              "B",
+              "C'"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "The angle between PQ and plane(ABC) is 30 degrees.",
+        "implies": [
+          {
+            "type": "angle_line_plane",
+            "line": [
+              "P",
+              "Q"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ],
+            "value_degrees": 30
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "parameter_value_for_condition",
+      "parameter": "k",
+      "condition": {
+        "type": "solid_is",
+        "solid": "ABCDA'B'C'D'",
+        "solid_type": "cube"
+      },
+      "expected_value": "sqrt(2)/2"
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 10,
+    "_description": "OJM 2021. Right triangle ABC with perpendiculars AA' and CC'; find tangent of a dihedral angle.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "A'",
+        "C'"
+      ],
+      "planar_figures": [
+        {
+          "type": "right_triangle",
+          "vertices_cyclic": [
+            "A",
+            "B",
+            "C"
+          ],
+          "right_angle_at": "A"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "Triangle ABC is right with legs AB = 40 and AC = 30.",
+        "implies": [
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "B"
+            ],
+            "line2": [
+              "A",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "B"
+            ],
+            "value": "40"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "C"
+            ],
+            "value": "30"
+          }
+        ]
+      },
+      {
+        "point": "A'",
+        "kind": "given",
+        "definition": "AA' is perpendicular to plane(ABC), on the same side as CC', and AA' = AB.",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "A",
+              "A'"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "equal_lengths",
+            "segments": [
+              [
+                "A",
+                "A'"
+              ],
+              [
+                "A",
+                "B"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "point": "C'",
+        "kind": "given",
+        "definition": "CC' is perpendicular to plane(ABC), on the same side as AA', and CC' = (5/4)BC.",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "C",
+              "C'"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length_relation",
+            "relation": "CC' = (5/4)*BC",
+            "segments": [
+              [
+                "C",
+                "C'"
+              ],
+              [
+                "B",
+                "C"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "dihedral_angle_tangent",
+      "plane1_through_points": [
+        "A",
+        "B",
+        "C"
+      ],
+      "plane2_through_points": [
+        "A'",
+        "B",
+        "C'"
+      ],
+      "expected_value": "5/4"
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 11,
+    "_description": "OJM 2021. Triangle with trisection points, midpoint and intersections; perpendiculars RM and TD; find area ratio.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "M",
+        "P",
+        "Q",
+        "R",
+        "T"
+      ],
+      "planar_figures": [
+        {
+          "type": "triangle",
+          "vertices": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "D and E trisect side BC: BD = DE = EC.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "D",
+              "E",
+              "C"
+            ]
+          },
+          {
+            "type": "equal_lengths",
+            "segments": [
+              [
+                "B",
+                "D"
+              ],
+              [
+                "D",
+                "E"
+              ],
+              [
+                "E",
+                "C"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M is the midpoint of AD.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "M",
+              "D"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "A",
+              "D"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "P = BM ∩ AE.",
+        "implies": [
+          {
+            "type": "intersection_point",
+            "point": "P",
+            "lines": [
+              [
+                "B",
+                "M"
+              ],
+              [
+                "A",
+                "E"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "point": "Q",
+        "kind": "given",
+        "definition": "Q = CM ∩ AE.",
+        "implies": [
+          {
+            "type": "intersection_point",
+            "point": "Q",
+            "lines": [
+              [
+                "C",
+                "M"
+              ],
+              [
+                "A",
+                "E"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "point": "R",
+        "kind": "given",
+        "definition": "RM is perpendicular to plane(ABC).",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "R",
+              "M"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "T",
+        "kind": "given",
+        "definition": "TD is perpendicular to plane(ABC) on the same side and TD = 2*RM.",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "T",
+              "D"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length_relation",
+            "relation": "TD = 2*RM",
+            "segments": [
+              [
+                "T",
+                "D"
+              ],
+              [
+                "R",
+                "M"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "area_ratio",
+      "numerator_triangle": [
+        "P",
+        "R",
+        "Q"
+      ],
+      "denominator_triangle": [
+        "E",
+        "T",
+        "A"
+      ],
+      "expected_value": "1/6"
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 12,
+    "_description": "OJM 2019. Projections of A, C, B' onto diagonal BD'; prove sum of projected lengths equals BD'.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "N",
+        "P"
+      ],
+      "solids": [
+        {
+          "type": "rectangular_parallelepiped",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M is the orthogonal projection of A onto BD'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "M",
+              "D'"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "M"
+            ],
+            "line2": [
+              "B",
+              "D'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "N is the orthogonal projection of C onto BD'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "N",
+              "D'"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "C",
+              "N"
+            ],
+            "line2": [
+              "B",
+              "D'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "P is the orthogonal projection of B' onto BD'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "P",
+              "D'"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "B'",
+              "P"
+            ],
+            "line2": [
+              "B",
+              "D'"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "length_sum",
+      "terms": [
+        [
+          "B",
+          "M"
+        ],
+        [
+          "B",
+          "N"
+        ],
+        [
+          "B",
+          "P"
+        ]
+      ],
+      "equals": [
+        "B",
+        "D'"
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 13,
+    "_description": "OJM 2019. Same projections with edge lengths x,y,z; characterize cube by inequality.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "N",
+        "P"
+      ],
+      "solids": [
+        {
+          "type": "rectangular_parallelepiped",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "AB = x, BC = y, AA' = z.",
+        "implies": [
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "B"
+            ],
+            "value": "x"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "B",
+              "C"
+            ],
+            "value": "y"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "A'"
+            ],
+            "value": "z"
+          }
+        ]
+      },
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M is the orthogonal projection of A onto BD'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "M",
+              "D'"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "M"
+            ],
+            "line2": [
+              "B",
+              "D'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "N is the orthogonal projection of C onto BD'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "N",
+              "D'"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "C",
+              "N"
+            ],
+            "line2": [
+              "B",
+              "D'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "P is the orthogonal projection of B' onto BD'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "P",
+              "D'"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "B'",
+              "P"
+            ],
+            "line2": [
+              "B",
+              "D'"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "iff",
+      "left": {
+        "type": "inequality",
+        "statement": "3*(AM^2 + B'P^2 + CN^2) >= 2*D'B^2"
+      },
+      "right": {
+        "type": "solid_is",
+        "solid": "ABCDA'B'C'D'",
+        "solid_type": "cube"
+      }
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 14,
+    "_description": "OJM 2019. Rectangular parallelepiped with two given dihedral angles; find a third.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'"
+      ],
+      "solids": [
+        {
+          "type": "rectangular_parallelepiped",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "The dihedral angle between planes (A'BD) and (CBD) is 90 degrees.",
+        "implies": [
+          {
+            "type": "dihedral_angle",
+            "plane1_through_points": [
+              "A'",
+              "B",
+              "D"
+            ],
+            "plane2_through_points": [
+              "C",
+              "B",
+              "D"
+            ],
+            "value_degrees": 90
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "The dihedral angle between planes (AB'C) and (D'B'C) is 60 degrees.",
+        "implies": [
+          {
+            "type": "dihedral_angle",
+            "plane1_through_points": [
+              "A",
+              "B'",
+              "C"
+            ],
+            "plane2_through_points": [
+              "D'",
+              "B'",
+              "C"
+            ],
+            "value_degrees": 60
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "dihedral_angle",
+      "plane1_through_points": [
+        "B",
+        "C'",
+        "D"
+      ],
+      "plane2_through_points": [
+        "A'",
+        "C'",
+        "D"
+      ],
+      "expected_degrees": 60
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 15,
+    "_description": "OJM 2018. Midpoints M,N,P in rectangular parallelepiped and O = A'N ∩ C'M; prove D,O,P collinear.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "N",
+        "P",
+        "O"
+      ],
+      "solids": [
+        {
+          "type": "rectangular_parallelepiped",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M is the midpoint of AB.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "M",
+              "B"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "A",
+              "B"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "N is the midpoint of BC.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "N",
+              "C"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "P is the midpoint of BB'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "P",
+              "B'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "P",
+            "segment": [
+              "B",
+              "B'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "O",
+        "kind": "given",
+        "definition": "O = A'N ∩ C'M.",
+        "implies": [
+          {
+            "type": "intersection_point",
+            "point": "O",
+            "lines": [
+              [
+                "A'",
+                "N"
+              ],
+              [
+                "C'",
+                "M"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "collinear",
+      "points": [
+        "D",
+        "O",
+        "P"
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 16,
+    "_description": "OJM 2018. Same midpoint configuration with D,O,P collinear; characterize cube by MC' perpendicular plane(A'PN).",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "N",
+        "P",
+        "O"
+      ],
+      "solids": [
+        {
+          "type": "rectangular_parallelepiped",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M is the midpoint of AB.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "M",
+              "B"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "A",
+              "B"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "N is the midpoint of BC.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "N",
+              "C"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "P is the midpoint of BB'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "P",
+              "B'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "P",
+            "segment": [
+              "B",
+              "B'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "O",
+        "kind": "given",
+        "definition": "O = A'N ∩ C'M.",
+        "implies": [
+          {
+            "type": "intersection_point",
+            "point": "O",
+            "lines": [
+              [
+                "A'",
+                "N"
+              ],
+              [
+                "C'",
+                "M"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "Given from the statement: D, O, P are collinear.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "D",
+              "O",
+              "P"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "iff",
+      "left": {
+        "type": "perpendicular_line_plane",
+        "line": [
+          "M",
+          "C'"
+        ],
+        "plane_through_points": [
+          "A'",
+          "P",
+          "N"
+        ]
+      },
+      "right": {
+        "type": "solid_is",
+        "solid": "ABCDA'B'C'D'",
+        "solid_type": "cube"
+      }
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 17,
+    "_description": "OJM 2017. Cube with M and P midpoints; prove MP perpendicular A'C.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "P"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ],
+          "edge_length": "a"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M is the midpoint of AB.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "M",
+              "B"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "A",
+              "B"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "P is the midpoint of DD'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "D",
+              "P",
+              "D'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "P",
+            "segment": [
+              "D",
+              "D'"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "perpendicular_lines",
+      "line1": [
+        "M",
+        "P"
+      ],
+      "line2": [
+        "A'",
+        "C"
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 18,
+    "_description": "OJM 2017. Same cube midpoint configuration with MP perpendicular A'C; find distance between the lines.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "P"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ],
+          "edge_length": "a"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M is the midpoint of AB.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "M",
+              "B"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "A",
+              "B"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "P is the midpoint of DD'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "D",
+              "P",
+              "D'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "P",
+            "segment": [
+              "D",
+              "D'"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "Given from the statement: MP is perpendicular to A'C.",
+        "implies": [
+          {
+            "type": "perpendicular",
+            "line1": [
+              "M",
+              "P"
+            ],
+            "line2": [
+              "A'",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "distance_between_lines",
+      "line1": [
+        "M",
+        "P"
+      ],
+      "line2": [
+        "A'",
+        "C"
+      ],
+      "expected_value": "a*sqrt(2)/4"
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 19,
+    "_description": "OJM 2016. Rectangular parallelepiped with specified edges and feet M,N on BD; prove A'M perpendicular C'N.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "N"
+      ],
+      "solids": [
+        {
+          "type": "rectangular_parallelepiped",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "AB = sqrt(6), BC = sqrt(3), AA' = sqrt(2).",
+        "implies": [
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "B"
+            ],
+            "value": "sqrt(6)"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "B",
+              "C"
+            ],
+            "value": "sqrt(3)"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "A'"
+            ],
+            "value": "sqrt(2)"
+          }
+        ]
+      },
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M is the foot from A' to BD.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "M",
+              "D"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A'",
+              "M"
+            ],
+            "line2": [
+              "B",
+              "D"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "N is the foot from C' to BD.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "N",
+              "D"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "C'",
+              "N"
+            ],
+            "line2": [
+              "B",
+              "D"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "perpendicular_lines",
+      "line1": [
+        "A'",
+        "M"
+      ],
+      "line2": [
+        "C'",
+        "N"
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 20,
+    "_description": "OJM 2016. Same configuration with A'M perpendicular C'N; calculate dihedral angle.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "N"
+      ],
+      "solids": [
+        {
+          "type": "rectangular_parallelepiped",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "AB = sqrt(6), BC = sqrt(3), AA' = sqrt(2).",
+        "implies": [
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "B"
+            ],
+            "value": "sqrt(6)"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "B",
+              "C"
+            ],
+            "value": "sqrt(3)"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "A'"
+            ],
+            "value": "sqrt(2)"
+          }
+        ]
+      },
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M is the foot from A' to BD.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "M",
+              "D"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A'",
+              "M"
+            ],
+            "line2": [
+              "B",
+              "D"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "N is the foot from C' to BD.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "N",
+              "D"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "C'",
+              "N"
+            ],
+            "line2": [
+              "B",
+              "D"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "Given from the statement: A'M is perpendicular to C'N.",
+        "implies": [
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A'",
+              "M"
+            ],
+            "line2": [
+              "C'",
+              "N"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "dihedral_angle",
+      "plane1_through_points": [
+        "A'",
+        "M",
+        "C"
+      ],
+      "plane2_through_points": [
+        "A",
+        "N",
+        "C'"
+      ],
+      "expected_degrees": 60
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 21,
+    "_description": "OJM 2015. Rectangular parallelepiped with O = AB' ∩ A'B, point N, and plane conditions; prove cube.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "O",
+        "N"
+      ],
+      "solids": [
+        {
+          "type": "rectangular_parallelepiped",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "O",
+        "kind": "given",
+        "definition": "O = AB' ∩ A'B.",
+        "implies": [
+          {
+            "type": "intersection_point",
+            "point": "O",
+            "lines": [
+              [
+                "A",
+                "B'"
+              ],
+              [
+                "A'",
+                "B"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "N lies on BC.",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "N",
+            "segment": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "A'C is parallel to plane(B'AN).",
+        "implies": [
+          {
+            "type": "parallel_line_plane",
+            "line": [
+              "A'",
+              "C"
+            ],
+            "plane_through_points": [
+              "B'",
+              "A",
+              "N"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "D'O is perpendicular to plane(B'AN).",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "D'",
+              "O"
+            ],
+            "plane_through": [
+              "B'",
+              "A",
+              "N"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "solid_is",
+      "solid": "ABCDA'B'C'D'",
+      "solid_type": "cube"
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 22,
+    "_description": "OJM 2014. Regular hexagon with perpendicular AS and projections from A onto SB,SC,SD,SE,SF; prove coplanarity.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "S",
+        "M",
+        "N",
+        "P",
+        "Q",
+        "R"
+      ],
+      "planar_figures": [
+        {
+          "type": "regular_hexagon",
+          "vertices_cyclic": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "side_length": "a",
+          "in_plane": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "S",
+        "kind": "given",
+        "definition": "AS is perpendicular to the hexagon plane and AS = 2*a*sqrt(3).",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "A",
+              "S"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "S"
+            ],
+            "value": "2*a*sqrt(3)"
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "M,N,P,Q,R are projections of A onto SB,SC,SD,SE,SF respectively.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "S",
+              "M",
+              "B"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "M"
+            ],
+            "line2": [
+              "S",
+              "B"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "S",
+              "N",
+              "C"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "N"
+            ],
+            "line2": [
+              "S",
+              "C"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "S",
+              "P",
+              "D"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "P"
+            ],
+            "line2": [
+              "S",
+              "D"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "S",
+              "Q",
+              "E"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "Q"
+            ],
+            "line2": [
+              "S",
+              "E"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "S",
+              "R",
+              "F"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "R"
+            ],
+            "line2": [
+              "S",
+              "F"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "coplanar",
+      "points": [
+        "M",
+        "N",
+        "P",
+        "Q",
+        "R"
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 23,
+    "_description": "OJM 2014. Same hexagon projection configuration with coplanarity; find dihedral angle with base plane.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "S",
+        "M",
+        "N",
+        "P",
+        "Q",
+        "R"
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "ABCDEF is a regular hexagon with side a.",
+        "implies": [
+          {
+            "type": "regular_polygon",
+            "vertices_cyclic": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ],
+            "sides": 6,
+            "side_length": "a"
+          }
+        ]
+      },
+      {
+        "point": "S",
+        "kind": "given",
+        "definition": "AS is perpendicular to the hexagon plane and AS = 2*a*sqrt(3).",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "A",
+              "S"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "S"
+            ],
+            "value": "2*a*sqrt(3)"
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "M,N,P,Q,R are projections of A onto SB,SC,SD,SE,SF respectively.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "S",
+              "M",
+              "B"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "M"
+            ],
+            "line2": [
+              "S",
+              "B"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "S",
+              "N",
+              "C"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "N"
+            ],
+            "line2": [
+              "S",
+              "C"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "S",
+              "P",
+              "D"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "P"
+            ],
+            "line2": [
+              "S",
+              "D"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "S",
+              "Q",
+              "E"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "Q"
+            ],
+            "line2": [
+              "S",
+              "E"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "S",
+              "R",
+              "F"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "R"
+            ],
+            "line2": [
+              "S",
+              "F"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "Given from the statement: M,N,P,Q,R are coplanar.",
+        "implies": [
+          {
+            "type": "coplanar",
+            "points": [
+              "M",
+              "N",
+              "P",
+              "Q",
+              "R"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "dihedral_angle",
+      "plane1_through_points": [
+        "M",
+        "N",
+        "P"
+      ],
+      "plane2_through_points": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_degrees": 30
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 24,
+    "_description": "OJM 2013. Regular hexagonal prism with N midpoint of CC'; prove BF' perpendicular ND.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "E'",
+        "F'",
+        "N",
+        "K",
+        "L"
+      ],
+      "solids": [
+        {
+          "type": "regular_hexagonal_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "A'",
+            "B'",
+            "C'",
+            "D'",
+            "E'",
+            "F'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "Base edge AB = 12 and height AA' = 12*sqrt(3).",
+        "implies": [
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "B"
+            ],
+            "value": "12"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "A'"
+            ],
+            "value": "12*sqrt(3)"
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "N is the midpoint of CC'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "C",
+              "N",
+              "C'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "C",
+              "C'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "K",
+        "kind": "auxiliary",
+        "definition": "K = midpoint of BB' (model proposal exact match).",
+        "implies": [
+          {
+            "type": "midpoint",
+            "point": "K",
+            "segment": [
+              "B",
+              "B'"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "K",
+              "B'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "L",
+        "kind": "auxiliary",
+        "definition": "L = midpoint of BF (additional aux; textbook uses Q).",
+        "implies": [
+          {
+            "type": "midpoint",
+            "point": "L",
+            "segment": [
+              "B",
+              "F"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "L",
+              "F"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "L",
+              "D"
+            ]
+          },
+          {
+            "type": "point_in_plane",
+            "point": "L",
+            "plane_through": [
+              "A",
+              "D",
+              "N"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "auxiliary",
+        "definition": "K is in plane (ADN) (from coordinates K=(6,6√3,6√3) on plane y=z).",
+        "implies": [
+          {
+            "type": "point_in_plane",
+            "point": "K",
+            "plane_through": [
+              "A",
+              "D",
+              "N"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "auxiliary",
+        "definition": "KL ⊥ BF' (in rectangle BFF'B' which is a square, the segment between midpoints of adjacent sides is perpendicular to the diagonal from the shared vertex).",
+        "implies": [
+          {
+            "type": "perpendicular",
+            "line1": [
+              "K",
+              "L"
+            ],
+            "line2": [
+              "B",
+              "F'"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "perpendicular_lines",
+      "line1": [
+        "B",
+        "F'"
+      ],
+      "line2": [
+        "N",
+        "D"
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 25,
+    "_description": "OJM 2013. Same hexagonal prism with BF' perpendicular ND; find distance between the lines.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "E'",
+        "F'",
+        "N"
+      ],
+      "solids": [
+        {
+          "type": "regular_hexagonal_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "A'",
+            "B'",
+            "C'",
+            "D'",
+            "E'",
+            "F'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "Base edge AB = 12 and height AA' = 12*sqrt(3).",
+        "implies": [
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "B"
+            ],
+            "value": "12"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "A'"
+            ],
+            "value": "12*sqrt(3)"
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "N is the midpoint of CC'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "C",
+              "N",
+              "C'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "C",
+              "C'"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "Given from the statement: BF' is perpendicular to ND.",
+        "implies": [
+          {
+            "type": "perpendicular",
+            "line1": [
+              "B",
+              "F'"
+            ],
+            "line2": [
+              "N",
+              "D"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "distance_between_lines",
+      "line1": [
+        "B",
+        "F'"
+      ],
+      "line2": [
+        "N",
+        "D"
+      ],
+      "expected_value": "15*sqrt(42)/7"
+    },
+    "theorems": []
+  }
+]

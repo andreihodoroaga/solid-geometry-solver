@@ -1,0 +1,2814 @@
+[
+  {
+    "problem_id": 1,
+    "_description": "ONM 2026. Regular triangular prism with P midpoint of CC', D on BC and F' on A'B'; characterize perpendicular planes.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "A'",
+        "B'",
+        "C'",
+        "P",
+        "D",
+        "F'"
+      ],
+      "solids": [
+        {
+          "type": "regular_triangular_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "A'",
+            "B'",
+            "C'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "P is the midpoint of CC'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "C",
+              "P",
+              "C'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "P",
+            "segment": [
+              "C",
+              "C'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "D",
+        "kind": "given",
+        "definition": "D lies on BC.",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "D",
+            "segment": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "F'",
+        "kind": "given",
+        "definition": "F' lies on A'B'.",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "F'",
+            "segment": [
+              "A'",
+              "B'"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "iff",
+      "left": {
+        "type": "perpendicular_planes",
+        "plane1_through_points": [
+          "D",
+          "P",
+          "F'"
+        ],
+        "plane2_through_points": [
+          "A",
+          "B",
+          "B'"
+        ]
+      },
+      "right": {
+        "type": "length_relation",
+        "relation": "BD = 2*A'F'",
+        "segments": [
+          [
+            "B",
+            "D"
+          ],
+          [
+            "A'",
+            "F'"
+          ]
+        ]
+      }
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 2,
+    "_description": "ONM 2025. Point O inside square ABCD, perpendicular OS, and projections onto four side planes; characterize coplanarity.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "O",
+        "S",
+        "M",
+        "N",
+        "P",
+        "Q"
+      ],
+      "planar_figures": [
+        {
+          "type": "square",
+          "vertices_cyclic": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "O",
+        "kind": "given",
+        "definition": "O lies in the interior of square ABCD.",
+        "implies": [
+          {
+            "type": "point_in_plane",
+            "point": "O",
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "S",
+        "kind": "given",
+        "definition": "OS is perpendicular to plane(ABCD).",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "O",
+              "S"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "M,N,P,Q are orthogonal projections of O onto planes (SAB), (SBC), (SCD), (SDA).",
+        "implies": [
+          {
+            "type": "orthogonal_projection_to_plane",
+            "point": "M",
+            "source": "O",
+            "plane_through": [
+              "S",
+              "A",
+              "B"
+            ]
+          },
+          {
+            "type": "orthogonal_projection_to_plane",
+            "point": "N",
+            "source": "O",
+            "plane_through": [
+              "S",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "orthogonal_projection_to_plane",
+            "point": "P",
+            "source": "O",
+            "plane_through": [
+              "S",
+              "C",
+              "D"
+            ]
+          },
+          {
+            "type": "orthogonal_projection_to_plane",
+            "point": "Q",
+            "source": "O",
+            "plane_through": [
+              "S",
+              "D",
+              "A"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "iff",
+      "left": {
+        "type": "coplanar",
+        "points": [
+          "M",
+          "N",
+          "P",
+          "Q"
+        ]
+      },
+      "right": {
+        "type": "point_on_one_of_lines",
+        "point": "O",
+        "lines": [
+          [
+            "A",
+            "C"
+          ],
+          [
+            "B",
+            "D"
+          ]
+        ]
+      }
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 3,
+    "_description": "ONM 2024. Same prism-parallelogram-projection setup as 2024; characterize centroid condition.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "A'",
+        "B'",
+        "C'",
+        "D",
+        "E",
+        "F",
+        "P",
+        "d"
+      ],
+      "solids": [
+        {
+          "type": "regular_triangular_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "A'",
+            "B'",
+            "C'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "D",
+        "kind": "given",
+        "definition": "D is the midpoint of BC.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "D",
+              "C"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "D",
+            "segment": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "E",
+        "kind": "given",
+        "definition": "ADB'E is a parallelogram.",
+        "implies": [
+          {
+            "type": "parallelogram",
+            "vertices_cyclic": [
+              "A",
+              "D",
+              "B'",
+              "E"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "F",
+        "kind": "given",
+        "definition": "F is the orthogonal projection of A' onto AE.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "F",
+              "E"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A'",
+              "F"
+            ],
+            "line2": [
+              "A",
+              "E"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "d is the intersection of planes (ADE) and (A'CF).",
+        "implies": [
+          {
+            "type": "intersection_line_of_planes",
+            "line": "d",
+            "plane1_through": [
+              "A",
+              "D",
+              "E"
+            ],
+            "plane2_through": [
+              "A'",
+              "C",
+              "F"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "P is the intersection of d with plane(ABC).",
+        "implies": [
+          {
+            "type": "point_in_plane",
+            "point": "P",
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "point_on_line",
+            "point": "P",
+            "line": "d"
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "iff",
+      "left": {
+        "type": "centroid",
+        "point": "P",
+        "triangle": [
+          "A",
+          "B",
+          "C"
+        ]
+      },
+      "right": {
+        "type": "length_relation",
+        "relation": "AB = AA'*sqrt(2)",
+        "segments": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "A",
+            "A'"
+          ]
+        ]
+      }
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 4,
+    "_description": "ONM 2023. Tetrahedron with midpoints M,N; for each interior P on MN find unique X,Y collinear with P.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "M",
+        "N",
+        "P",
+        "X",
+        "Y"
+      ],
+      "solids": [
+        {
+          "type": "tetrahedron",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M is the midpoint of AC.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "M",
+              "C"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "A",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "N is the midpoint of BD.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "N",
+              "D"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "B",
+              "D"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "P is any point on segment MN, distinct from M and N.",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "P",
+            "segment": [
+              "M",
+              "N"
+            ]
+          },
+          {
+            "type": "point_not_equal",
+            "point": "P",
+            "others": [
+              "M",
+              "N"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "existence_uniqueness",
+      "quantified_point": {
+        "point": "P",
+        "on_segment": [
+          "M",
+          "N"
+        ],
+        "excluded": [
+          "M",
+          "N"
+        ]
+      },
+      "exists_unique": [
+        {
+          "point": "X",
+          "on_segment": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "point": "Y",
+          "on_segment": [
+            "C",
+            "D"
+          ]
+        }
+      ],
+      "such_that": {
+        "type": "collinear",
+        "points": [
+          "X",
+          "P",
+          "Y"
+        ]
+      }
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 5,
+    "_description": "ONM 2022. Regular quadrilateral pyramid inside cube with a given dihedral angle and point M; find angle made by apothem with base plane.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "S",
+        "M",
+        "K"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "SABCD is a regular quadrilateral pyramid with base ABCD inside cube ABCDA'B'C'D'.",
+        "implies": [
+          {
+            "type": "regular_quadrilateral_pyramid",
+            "apex": "S",
+            "base": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "The angle between planes (SA'B') and (SC'D') is 30 degrees.",
+        "implies": [
+          {
+            "type": "dihedral_angle",
+            "plane1_through_points": [
+              "S",
+              "A'",
+              "B'"
+            ],
+            "plane2_through_points": [
+              "S",
+              "C'",
+              "D'"
+            ],
+            "value_degrees": 30
+          }
+        ]
+      },
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M lies on A'D' and angle A'B'M is 30 degrees.",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "M",
+            "segment": [
+              "A'",
+              "D'"
+            ]
+          },
+          {
+            "type": "angle_measure",
+            "angle": [
+              "A'",
+              "B'",
+              "M"
+            ],
+            "value_degrees": 30
+          }
+        ]
+      },
+      {
+        "point": "K",
+        "kind": "auxiliary",
+        "definition": "K is the midpoint of base edge AB (so SK is an apothem of the regular pyramid SABCD).",
+        "implies": [
+          {
+            "type": "midpoint",
+            "point": "K",
+            "segment": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "K",
+              "B"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "angle_line_plane",
+      "line": [
+        "S",
+        "K"
+      ],
+      "plane_through": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_degrees": 60
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 6,
+    "_description": "ONM 2022. Same cube-pyramid setup with apothem angle known; find tangent of angle between planes.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "S",
+        "M",
+        "K"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "SABCD is a regular quadrilateral pyramid with base ABCD inside cube ABCDA'B'C'D'.",
+        "implies": [
+          {
+            "type": "regular_quadrilateral_pyramid",
+            "apex": "S",
+            "base": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "The angle between planes (SA'B') and (SC'D') is 30 degrees.",
+        "implies": [
+          {
+            "type": "dihedral_angle",
+            "plane1_through_points": [
+              "S",
+              "A'",
+              "B'"
+            ],
+            "plane2_through_points": [
+              "S",
+              "C'",
+              "D'"
+            ],
+            "value_degrees": 30
+          }
+        ]
+      },
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M lies on A'D' and angle A'B'M is 30 degrees.",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "M",
+            "segment": [
+              "A'",
+              "D'"
+            ]
+          },
+          {
+            "type": "angle_measure",
+            "angle": [
+              "A'",
+              "B'",
+              "M"
+            ],
+            "value_degrees": 30
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "Given from the statement: the apothem of pyramid SABCD makes a 60 degree angle with plane(ABC).",
+        "implies": [
+          {
+            "type": "angle_line_plane",
+            "line": [
+              "S",
+              "K"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ],
+            "value_degrees": 60
+          }
+        ]
+      },
+      {
+        "point": "K",
+        "kind": "auxiliary",
+        "definition": "K is the midpoint of base edge AB (so SK is an apothem of the regular pyramid SABCD).",
+        "implies": [
+          {
+            "type": "midpoint",
+            "point": "K",
+            "segment": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "K",
+              "B"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "dihedral_angle_tangent",
+      "plane1_through_points": [
+        "M",
+        "A",
+        "B'"
+      ],
+      "plane2_through_points": [
+        "S",
+        "A",
+        "B"
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 7,
+    "_description": "ONM 2021. Rectangular parallelepiped with projections and intersections; prove two planes parallel and find their distance.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "E",
+        "F",
+        "M",
+        "N",
+        "G",
+        "P"
+      ],
+      "solids": [
+        {
+          "type": "rectangular_parallelepiped",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "AB = a, AD = b, AA' = c with a > b > c > 0.",
+        "implies": [
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "B"
+            ],
+            "value": "a"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "D"
+            ],
+            "value": "b"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "A'"
+            ],
+            "value": "c"
+          },
+          {
+            "type": "inequality_chain",
+            "terms": [
+              "a",
+              "b",
+              "c",
+              "0"
+            ],
+            "relations": [
+              ">",
+              ">",
+              ">"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "E and F are projections of A onto A'D and A'B.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A'",
+              "E",
+              "D"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "E"
+            ],
+            "line2": [
+              "A'",
+              "D"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "A'",
+              "F",
+              "B"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "F"
+            ],
+            "line2": [
+              "A'",
+              "B"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "M and N are projections of C onto C'D and C'B.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "C'",
+              "M",
+              "D"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "C",
+              "M"
+            ],
+            "line2": [
+              "C'",
+              "D"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "C'",
+              "N",
+              "B"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "C",
+              "N"
+            ],
+            "line2": [
+              "C'",
+              "B"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "G = DF ∩ BE and P = DN ∩ BM.",
+        "implies": [
+          {
+            "type": "intersection_point",
+            "point": "G",
+            "lines": [
+              [
+                "D",
+                "F"
+              ],
+              [
+                "B",
+                "E"
+              ]
+            ]
+          },
+          {
+            "type": "intersection_point",
+            "point": "P",
+            "lines": [
+              [
+                "D",
+                "N"
+              ],
+              [
+                "B",
+                "M"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "conjunction",
+      "goals": [
+        {
+          "type": "parallel_planes",
+          "plane1_through_points": [
+            "A'",
+            "A",
+            "G"
+          ],
+          "plane2_through_points": [
+            "C'",
+            "C",
+            "P"
+          ]
+        },
+        {
+          "type": "distance_between_planes",
+          "plane1_through_points": [
+            "A'",
+            "A",
+            "G"
+          ],
+          "plane2_through_points": [
+            "C'",
+            "C",
+            "P"
+          ]
+        }
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 8,
+    "_description": "ONM 2021. Same rectangular parallelepiped projection setup; prove GP parallel base plane and find distance from GP to base plane.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "E",
+        "F",
+        "M",
+        "N",
+        "G",
+        "P"
+      ],
+      "solids": [
+        {
+          "type": "rectangular_parallelepiped",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "AB = a, AD = b, AA' = c with a > b > c > 0.",
+        "implies": [
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "B"
+            ],
+            "value": "a"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "D"
+            ],
+            "value": "b"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "A'"
+            ],
+            "value": "c"
+          },
+          {
+            "type": "inequality_chain",
+            "terms": [
+              "a",
+              "b",
+              "c",
+              "0"
+            ],
+            "relations": [
+              ">",
+              ">",
+              ">"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "E and F are projections of A onto A'D and A'B.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A'",
+              "E",
+              "D"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "E"
+            ],
+            "line2": [
+              "A'",
+              "D"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "A'",
+              "F",
+              "B"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "F"
+            ],
+            "line2": [
+              "A'",
+              "B"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "M and N are projections of C onto C'D and C'B.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "C'",
+              "M",
+              "D"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "C",
+              "M"
+            ],
+            "line2": [
+              "C'",
+              "D"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "C'",
+              "N",
+              "B"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "C",
+              "N"
+            ],
+            "line2": [
+              "C'",
+              "B"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "G = DF ∩ BE and P = DN ∩ BM.",
+        "implies": [
+          {
+            "type": "intersection_point",
+            "point": "G",
+            "lines": [
+              [
+                "D",
+                "F"
+              ],
+              [
+                "B",
+                "E"
+              ]
+            ]
+          },
+          {
+            "type": "intersection_point",
+            "point": "P",
+            "lines": [
+              [
+                "D",
+                "N"
+              ],
+              [
+                "B",
+                "M"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "conjunction",
+      "goals": [
+        {
+          "type": "parallel_line_plane",
+          "line": [
+            "G",
+            "P"
+          ],
+          "plane_through_points": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        {
+          "type": "distance_line_to_plane",
+          "line": [
+            "G",
+            "P"
+          ],
+          "plane_through_points": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 9,
+    "_description": "ONM 2019. Regular hexagonal prism with projections P,Q,R,S; find angle between planes.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "solids": [
+        {
+          "type": "regular_hexagonal_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "A1",
+            "B1",
+            "C1",
+            "D1",
+            "E1",
+            "F1"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "P and Q are projections of A onto A1B and A1C respectively.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A1",
+              "P",
+              "B"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "P"
+            ],
+            "line2": [
+              "A1",
+              "B"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "A1",
+              "Q",
+              "C"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "Q"
+            ],
+            "line2": [
+              "A1",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "R and S are projections of D1 onto A1D and C1D respectively.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A1",
+              "R",
+              "D"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "D1",
+              "R"
+            ],
+            "line2": [
+              "A1",
+              "D"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "C1",
+              "S",
+              "D"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "D1",
+              "S"
+            ],
+            "line2": [
+              "C1",
+              "D"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "angle_between_planes",
+      "plane1_through_points": [
+        "A",
+        "Q",
+        "P"
+      ],
+      "plane2_through_points": [
+        "D1",
+        "R",
+        "S"
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 10,
+    "_description": "ONM 2019. Same hexagonal prism projection setup; prove triangles congruent.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "A1",
+        "B1",
+        "C1",
+        "D1",
+        "E1",
+        "F1",
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "solids": [
+        {
+          "type": "regular_hexagonal_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "A1",
+            "B1",
+            "C1",
+            "D1",
+            "E1",
+            "F1"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "P and Q are projections of A onto A1B and A1C respectively.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A1",
+              "P",
+              "B"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "P"
+            ],
+            "line2": [
+              "A1",
+              "B"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "A1",
+              "Q",
+              "C"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "Q"
+            ],
+            "line2": [
+              "A1",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "R and S are projections of D1 onto A1D and C1D respectively.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A1",
+              "R",
+              "D"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "D1",
+              "R"
+            ],
+            "line2": [
+              "A1",
+              "D"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "C1",
+              "S",
+              "D"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "D1",
+              "S"
+            ],
+            "line2": [
+              "C1",
+              "D"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "congruent_triangles",
+      "triangle1": [
+        "A",
+        "Q",
+        "P"
+      ],
+      "triangle2": [
+        "D1",
+        "R",
+        "S"
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 11,
+    "_description": "ONM 2018. Center M of face ABB'A' and projections M1,M2; prove equal projection lengths.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "M1",
+        "M2"
+      ],
+      "solids": [
+        {
+          "type": "rectangular_parallelepiped",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M is the center of face ABB'A'.",
+        "implies": [
+          {
+            "type": "center_of_face",
+            "point": "M",
+            "face": [
+              "A",
+              "B",
+              "B'",
+              "A'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "M1",
+        "kind": "given",
+        "definition": "M1 is the projection of M onto B'C.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B'",
+              "M1",
+              "C"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "M",
+              "M1"
+            ],
+            "line2": [
+              "B'",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "M2",
+        "kind": "given",
+        "definition": "M2 is the projection of M onto AD'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "M2",
+              "D'"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "M",
+              "M2"
+            ],
+            "line2": [
+              "A",
+              "D'"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "equal_lengths",
+      "segments": [
+        [
+          "M",
+          "M1"
+        ],
+        [
+          "M",
+          "M2"
+        ]
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 12,
+    "_description": "ONM 2018. Same M,M1,M2 with equal lengths and intersection line d; prove d parallel AD.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "M1",
+        "M2",
+        "d"
+      ],
+      "solids": [
+        {
+          "type": "rectangular_parallelepiped",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M is the center of face ABB'A'.",
+        "implies": [
+          {
+            "type": "center_of_face",
+            "point": "M",
+            "face": [
+              "A",
+              "B",
+              "B'",
+              "A'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "M1",
+        "kind": "given",
+        "definition": "M1 is the projection of M onto B'C.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B'",
+              "M1",
+              "C"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "M",
+              "M1"
+            ],
+            "line2": [
+              "B'",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "M2",
+        "kind": "given",
+        "definition": "M2 is the projection of M onto AD'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "M2",
+              "D'"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "M",
+              "M2"
+            ],
+            "line2": [
+              "A",
+              "D'"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "Given from the statement: MM1 = MM2.",
+        "implies": [
+          {
+            "type": "equal_lengths",
+            "segments": [
+              [
+                "M",
+                "M1"
+              ],
+              [
+                "M",
+                "M2"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "d is the intersection of planes (MM1M2) and (ABC).",
+        "implies": [
+          {
+            "type": "intersection_line_of_planes",
+            "line": "d",
+            "plane1_through": [
+              "M",
+              "M1",
+              "M2"
+            ],
+            "plane2_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "parallel_line",
+      "line": "d",
+      "line2": [
+        "A",
+        "D"
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 13,
+    "_description": "ONM 2018. Same setup with d parallel AD; characterize a 45 degree dihedral angle.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "M1",
+        "M2",
+        "d"
+      ],
+      "solids": [
+        {
+          "type": "rectangular_parallelepiped",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M is the center of face ABB'A'.",
+        "implies": [
+          {
+            "type": "center_of_face",
+            "point": "M",
+            "face": [
+              "A",
+              "B",
+              "B'",
+              "A'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "M1",
+        "kind": "given",
+        "definition": "M1 is the projection of M onto B'C.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B'",
+              "M1",
+              "C"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "M",
+              "M1"
+            ],
+            "line2": [
+              "B'",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "M2",
+        "kind": "given",
+        "definition": "M2 is the projection of M onto AD'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "M2",
+              "D'"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "M",
+              "M2"
+            ],
+            "line2": [
+              "A",
+              "D'"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "Given from the statement: MM1 = MM2 and d ∥ AD.",
+        "implies": [
+          {
+            "type": "equal_lengths",
+            "segments": [
+              [
+                "M",
+                "M1"
+              ],
+              [
+                "M",
+                "M2"
+              ]
+            ]
+          },
+          {
+            "type": "parallel_line",
+            "line": "d",
+            "line2": [
+              "A",
+              "D"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "d is the intersection of planes (MM1M2) and (ABC).",
+        "implies": [
+          {
+            "type": "intersection_line_of_planes",
+            "line": "d",
+            "plane1_through": [
+              "M",
+              "M1",
+              "M2"
+            ],
+            "plane2_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "iff",
+      "left": {
+        "type": "dihedral_angle",
+        "plane1_through_points": [
+          "M",
+          "M1",
+          "M2"
+        ],
+        "plane2_through_points": [
+          "A",
+          "B",
+          "C"
+        ],
+        "value_degrees": 45
+      },
+      "right": {
+        "type": "length_relation",
+        "relation": "BC/AB = BB'/BC + BC/BB'",
+        "segments": [
+          [
+            "B",
+            "C"
+          ],
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "B'"
+          ]
+        ]
+      }
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 14,
+    "_description": "ONM 2017. Right prism with concurrent pairwise perpendicular cevians A'M, B'N, C'P; prove the prism is regular.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "A'",
+        "B'",
+        "C'",
+        "M",
+        "N",
+        "P"
+      ],
+      "solids": [
+        {
+          "type": "right_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "A'",
+            "B'",
+            "C'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "M lies on BC, N on CA, and P on AB.",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "M",
+            "segment": [
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "point_on_segment",
+            "point": "N",
+            "segment": [
+              "C",
+              "A"
+            ]
+          },
+          {
+            "type": "point_on_segment",
+            "point": "P",
+            "segment": [
+              "A",
+              "B"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "Lines A'M, B'N, and C'P are pairwise perpendicular and concurrent.",
+        "implies": [
+          {
+            "type": "concurrent_lines",
+            "lines": [
+              [
+                "A'",
+                "M"
+              ],
+              [
+                "B'",
+                "N"
+              ],
+              [
+                "C'",
+                "P"
+              ]
+            ]
+          },
+          {
+            "type": "pairwise_perpendicular_lines",
+            "lines": [
+              [
+                "A'",
+                "M"
+              ],
+              [
+                "B'",
+                "N"
+              ],
+              [
+                "C'",
+                "P"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "solid_is",
+      "solid": "ABCA'B'C'",
+      "solid_type": "regular_prism"
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 15,
+    "_description": "ONM 2017. Regular prism with given height/base ratio; prove existence of concurrent pairwise perpendicular cevians.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "A'",
+        "B'",
+        "C'",
+        "M",
+        "N",
+        "P"
+      ],
+      "solids": [
+        {
+          "type": "regular_triangular_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "A'",
+            "B'",
+            "C'"
+          ],
+          "base_side": "a",
+          "height": "sqrt(6)/4*a"
+        }
+      ]
+    },
+    "constructions": [],
+    "goal": {
+      "type": "existence",
+      "points": [
+        {
+          "point": "M",
+          "on_segment": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "point": "N",
+          "on_segment": [
+            "C",
+            "A"
+          ]
+        },
+        {
+          "point": "P",
+          "on_segment": [
+            "A",
+            "B"
+          ]
+        }
+      ],
+      "such_that": {
+        "type": "conjunction",
+        "predicates": [
+          {
+            "type": "concurrent_lines",
+            "lines": [
+              [
+                "A'",
+                "M"
+              ],
+              [
+                "B'",
+                "N"
+              ],
+              [
+                "C'",
+                "P"
+              ]
+            ]
+          },
+          {
+            "type": "pairwise_perpendicular_lines",
+            "lines": [
+              [
+                "A'",
+                "M"
+              ],
+              [
+                "B'",
+                "N"
+              ],
+              [
+                "C'",
+                "P"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 17,
+    "_description": "ONM 2016. Same configuration with A'M perpendicular C'N; find angle between planes.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "N"
+      ],
+      "solids": [
+        {
+          "type": "rectangular_parallelepiped",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "AB = sqrt(6), BC = sqrt(3), AA' = sqrt(2).",
+        "implies": [
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "B"
+            ],
+            "value": "sqrt(6)"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "B",
+              "C"
+            ],
+            "value": "sqrt(3)"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "A'"
+            ],
+            "value": "sqrt(2)"
+          }
+        ]
+      },
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M is the foot from A' to BD.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "M",
+              "D"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A'",
+              "M"
+            ],
+            "line2": [
+              "B",
+              "D"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "N is the foot from C' to BD.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "N",
+              "D"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "C'",
+              "N"
+            ],
+            "line2": [
+              "B",
+              "D"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "Given from the statement: A'M is perpendicular to C'N.",
+        "implies": [
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A'",
+              "M"
+            ],
+            "line2": [
+              "C'",
+              "N"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "dihedral_angle",
+      "plane1_through_points": [
+        "A'",
+        "M",
+        "C"
+      ],
+      "plane2_through_points": [
+        "A",
+        "N",
+        "C'"
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 18,
+    "_description": "ONM 2015. Rectangular parallelepiped with O, N, parallel and perpendicular plane conditions; prove cube.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "O",
+        "N"
+      ],
+      "solids": [
+        {
+          "type": "rectangular_parallelepiped",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "O",
+        "kind": "given",
+        "definition": "O = AB' ∩ A'B.",
+        "implies": [
+          {
+            "type": "intersection_point",
+            "point": "O",
+            "lines": [
+              [
+                "A",
+                "B'"
+              ],
+              [
+                "A'",
+                "B"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "N lies on BC.",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "N",
+            "segment": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "A'C is parallel to plane(B'AN).",
+        "implies": [
+          {
+            "type": "parallel_line_plane",
+            "line": [
+              "A'",
+              "C"
+            ],
+            "plane_through_points": [
+              "B'",
+              "A",
+              "N"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "D'O is perpendicular to plane(B'AN).",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "D'",
+              "O"
+            ],
+            "plane_through": [
+              "B'",
+              "A",
+              "N"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "solid_is",
+      "solid": "ABCDA'B'C'D'",
+      "solid_type": "cube"
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 19,
+    "_description": "ONM 2014. Cube with E on AB and F on BC satisfying AE + CF = EF; find angle between two planes.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "E",
+        "F"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ],
+          "edge_length": "a"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "AB = a.",
+        "implies": [
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "B"
+            ],
+            "value": "a"
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "E lies on AB and F lies on BC.",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "E",
+            "segment": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "type": "point_on_segment",
+            "point": "F",
+            "segment": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "AE + CF = EF.",
+        "implies": [
+          {
+            "type": "length_sum_equals",
+            "terms": [
+              [
+                "A",
+                "E"
+              ],
+              [
+                "C",
+                "F"
+              ]
+            ],
+            "equals": [
+              "E",
+              "F"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "auxiliary",
+        "definition": "From the constraint AE+CF=EF in cube of side a, the planar angle ∠EDF = 45° (standard derivation).",
+        "implies": [
+          {
+            "type": "angle_measure",
+            "angle": [
+              "E",
+              "D",
+              "F"
+            ],
+            "value_degrees": 45
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "dihedral_angle",
+      "plane1_through_points": [
+        "D'",
+        "D",
+        "E"
+      ],
+      "plane2_through_points": [
+        "D'",
+        "D",
+        "F"
+      ],
+      "expected_degrees": 45
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 20,
+    "_description": "ONM 2014. Same cube with E,F condition; find distance from D' to EF.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "E",
+        "F",
+        "Y"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ],
+          "edge_length": "a"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "kind": "given",
+        "definition": "AB = a.",
+        "implies": [
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "B"
+            ],
+            "value": "a"
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "E lies on AB and F lies on BC.",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "E",
+            "segment": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "type": "point_on_segment",
+            "point": "F",
+            "segment": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "given",
+        "definition": "AE + CF = EF.",
+        "implies": [
+          {
+            "type": "length_sum_equals",
+            "terms": [
+              [
+                "A",
+                "E"
+              ],
+              [
+                "C",
+                "F"
+              ]
+            ],
+            "equals": [
+              "E",
+              "F"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "Y",
+        "kind": "auxiliary",
+        "definition": "Y is the foot of the perpendicular from D to line EF (Y lies on EF, DY ⊥ EF).",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "E",
+              "Y",
+              "F"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "D",
+              "Y"
+            ],
+            "line2": [
+              "E",
+              "F"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "auxiliary",
+        "definition": "From the constraint AE+CF=EF in the cube of side a, the planar distance |DY| = a (computed via 2·Area(DEF)/|EF|).",
+        "implies": [
+          {
+            "type": "length",
+            "segment": [
+              "D",
+              "Y"
+            ],
+            "value": "a"
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "distance_point_to_line",
+      "point": "D'",
+      "line": [
+        "E",
+        "F"
+      ],
+      "expected_value": "a*sqrt(2)"
+    },
+    "theorems": []
+  }
+]

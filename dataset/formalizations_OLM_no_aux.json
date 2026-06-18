@@ -1,0 +1,4967 @@
+[
+  {
+    "problem_id": 1,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "P",
+        "S",
+        "T"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ],
+          "edge_length": "a"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "foot of perpendicular from C' to line A'C",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A'",
+              "P",
+              "C"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "C'",
+              "P"
+            ],
+            "line2": [
+              "A'",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "angle_measure",
+      "angle": [
+        "A",
+        "P",
+        "D'"
+      ],
+      "expected_degrees": 90
+    },
+    "theorems": [
+      {
+        "name": "cube_face_diagonal",
+        "statement": "In a cube with edge length a, every face diagonal has length a*sqrt(2)."
+      },
+      {
+        "name": "cube_space_diagonal",
+        "statement": "In a cube with edge length a, every space diagonal has length a*sqrt(3)."
+      },
+      {
+        "name": "right_triangle_leg_projection",
+        "statement": "In a right triangle with right angle at vertex V, if F is the foot of the altitude from V onto the hypotenuse XY, then VX^2 = XF * XY and VY^2 = YF * XY."
+      },
+      {
+        "name": "aa_similarity_right_triangles",
+        "statement": "Two right triangles that share an acute angle are similar."
+      },
+      {
+        "name": "similar_triangles_side_ratio",
+        "statement": "Corresponding sides of similar triangles are proportional."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "In a right triangle with legs of lengths a and b and hypotenuse c, a^2 + b^2 = c^2."
+      },
+      {
+        "name": "converse_pythagorean_theorem",
+        "statement": "If in triangle XYZ the side lengths satisfy XY^2 + XZ^2 = YZ^2, then the angle at vertex X equals 90 degrees."
+      }
+    ]
+  },
+  {
+    "problem_id": 2,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "M"
+      ],
+      "planar_figures": [
+        {
+          "type": "right_trapezoid",
+          "vertices_cyclic": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "right_angle_at": "D",
+          "parallel_sides": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "D",
+              "C"
+            ]
+          ],
+          "side_lengths": {
+            "AB": "2",
+            "DC": "6",
+            "AD": "4*sqrt(3)"
+          },
+          "in_plane": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "E",
+        "kind": "given",
+        "definition": "Point on the perpendicular to plane(ABC) at D, with DE = 8.",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "D",
+              "E"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "D",
+              "E"
+            ],
+            "value": "8"
+          }
+        ]
+      },
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Point on segment BC with BM = 2.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "M",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "B",
+              "M"
+            ],
+            "value": "2"
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "perpendicular_line_plane",
+      "line": [
+        "A",
+        "M"
+      ],
+      "plane_through_points": [
+        "E",
+        "D",
+        "M"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "right_trapezoid_slanted_leg",
+        "statement": "In a right trapezoid ABCD with right angle at D, AB parallel to DC, and AB < DC: BC^2 = AD^2 + (DC - AB)^2."
+      },
+      {
+        "name": "equilateral_from_three_equal_sides",
+        "statement": "A triangle whose three sides are equal is equilateral; all three of its angles equal 60 degrees."
+      },
+      {
+        "name": "angle_subtraction_at_common_vertex",
+        "statement": "If ray DM lies between rays DA and DC (M between the legs of angle ADC), then angle ADM = angle ADC - angle MDC."
+      },
+      {
+        "name": "law_of_cosines",
+        "statement": "In any triangle XYZ with sides x = YZ, y = XZ, z = XY: x^2 = y^2 + z^2 - 2*y*z*cos(angle X)."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "In a right triangle with legs of lengths a and b and hypotenuse c, a^2 + b^2 = c^2."
+      },
+      {
+        "name": "converse_pythagorean_theorem",
+        "statement": "If in triangle XYZ the side lengths satisfy XY^2 + XZ^2 = YZ^2, then the angle at vertex X equals 90 degrees."
+      },
+      {
+        "name": "line_perpendicular_to_plane_implies_perpendicular_to_lines_in_plane",
+        "statement": "If line L is perpendicular to plane P and line M lies in P, then L is perpendicular to M."
+      },
+      {
+        "name": "line_perpendicular_to_two_intersecting_lines_in_plane",
+        "statement": "If a line L is perpendicular to two distinct intersecting lines that both lie in plane P, then L is perpendicular to P."
+      }
+    ]
+  },
+  {
+    "problem_id": 3,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "M",
+        "F"
+      ],
+      "planar_figures": [
+        {
+          "type": "right_trapezoid",
+          "vertices_cyclic": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "right_angle_at": "D",
+          "parallel_sides": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "D",
+              "C"
+            ]
+          ],
+          "side_lengths": {
+            "AB": "2",
+            "DC": "6",
+            "AD": "4*sqrt(3)"
+          },
+          "in_plane": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "E",
+        "kind": "given",
+        "definition": "Point on the perpendicular to plane(ABC) at D, with DE = 8.",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "D",
+              "E"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "D",
+              "E"
+            ],
+            "value": "8"
+          }
+        ]
+      },
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Point on segment BC with BM = 2.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "M",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "B",
+              "M"
+            ],
+            "value": "2"
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "distance_point_to_plane",
+      "point": "D",
+      "plane_through_points": [
+        "A",
+        "E",
+        "M"
+      ],
+      "expected_value": "24/5"
+    },
+    "theorems": [
+      {
+        "name": "right_trapezoid_slanted_leg",
+        "statement": "In a right trapezoid ABCD with right angle at D, AB parallel to DC, and AB < DC: BC^2 = AD^2 + (DC - AB)^2."
+      },
+      {
+        "name": "equilateral_from_three_equal_sides",
+        "statement": "A triangle whose three sides are equal is equilateral; all three of its angles equal 60 degrees."
+      },
+      {
+        "name": "angle_subtraction_at_common_vertex",
+        "statement": "If ray DM lies between rays DA and DC, then angle ADM = angle ADC - angle MDC."
+      },
+      {
+        "name": "law_of_cosines",
+        "statement": "In any triangle XYZ with sides x = YZ, y = XZ, z = XY: x^2 = y^2 + z^2 - 2*y*z*cos(angle X)."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "In a right triangle with legs of lengths a and b and hypotenuse c, a^2 + b^2 = c^2."
+      },
+      {
+        "name": "converse_pythagorean_theorem",
+        "statement": "If in triangle XYZ the side lengths satisfy XY^2 + XZ^2 = YZ^2, then the angle at vertex X equals 90 degrees."
+      },
+      {
+        "name": "line_perpendicular_to_plane_implies_perpendicular_to_lines_in_plane",
+        "statement": "If line L is perpendicular to plane P and line M lies in P, then L is perpendicular to M."
+      },
+      {
+        "name": "line_perpendicular_to_two_intersecting_lines_in_plane",
+        "statement": "If a line L is perpendicular to two distinct intersecting lines that both lie in plane P, then L is perpendicular to P."
+      },
+      {
+        "name": "right_triangle_altitude_to_hypotenuse",
+        "statement": "In a right triangle XYZ with right angle at X, if F is the foot of the altitude from X to the hypotenuse YZ, then |XF| = (|XY| * |XZ|) / |YZ|."
+      },
+      {
+        "name": "distance_point_to_plane_via_perpendicular",
+        "statement": "If XY is perpendicular to plane P and Y lies in P, then the distance from X to P equals |XY|."
+      }
+    ]
+  },
+  {
+    "problem_id": 4,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "M",
+        "N"
+      ],
+      "planar_figures": [
+        {
+          "type": "right_triangle",
+          "vertices": [
+            "A",
+            "B",
+            "C"
+          ],
+          "right_angle_at": "A",
+          "in_plane": [
+            "A",
+            "B",
+            "C"
+          ],
+          "side_lengths": {
+            "BC": "5*sqrt(6)"
+          },
+          "angle_tangents": {
+            "B": "sqrt(2)/2"
+          }
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Point on the perpendicular to plane(ABC) at A, with AM = 4*sqrt(6).",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "A",
+              "M"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "M"
+            ],
+            "value": "4*sqrt(6)"
+          }
+        ]
+      },
+      {
+        "point": "D",
+        "kind": "given",
+        "definition": "Midpoint of segment AB.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "D",
+              "B"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "D",
+            "segment": [
+              "A",
+              "B"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "distance_point_to_line",
+      "point": "M",
+      "line": [
+        "C",
+        "D"
+      ],
+      "expected_value": "13*sqrt(6)/3"
+    },
+    "theorems": [
+      {
+        "name": "right_triangle_legs_from_hypotenuse_and_tangent",
+        "statement": "In a right triangle with right angle at A, hypotenuse BC of known length, and known tan(angle B) = AC/AB: the legs are determined by AC = BC * sin(B), AB = BC * cos(B), where tan(B) determines sin(B) and cos(B)."
+      },
+      {
+        "name": "midpoint_halves_segment",
+        "statement": "If M is the midpoint of segment XY, then |XM| = |MY| = |XY|/2."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "In a right triangle with legs of lengths a and b and hypotenuse c, a^2 + b^2 = c^2."
+      },
+      {
+        "name": "right_triangle_altitude_to_hypotenuse",
+        "statement": "In a right triangle XYZ with right angle at X, if F is the foot of the altitude from X to the hypotenuse YZ, then |XF| = (|XY| * |XZ|) / |YZ|."
+      },
+      {
+        "name": "three_perpendiculars_theorem",
+        "statement": "Let X be a point not in plane P, let X' be the foot of perpendicular from X to P, and let d be a line in P with foot Y on d such that X'Y is perpendicular to d. Then XY is also perpendicular to d. (Equivalently: if XX' is perpendicular to plane P and X'Y lies in P with X'Y perpendicular to a line d in P passing through Y, then XY is perpendicular to d.)"
+      },
+      {
+        "name": "distance_point_to_line_via_perpendicular",
+        "statement": "If XY is perpendicular to line L and Y lies on L, then the distance from X to L equals |XY|."
+      }
+    ]
+  },
+  {
+    "problem_id": 5,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "N"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ],
+          "edge_length": "a"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Midpoint of segment BC.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "M",
+              "C"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "Midpoint of segment DD'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "D",
+              "N",
+              "D'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "D",
+              "D'"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "length_value",
+      "segment": [
+        "M",
+        "N"
+      ],
+      "expected_value": "a*sqrt(6)/2"
+    },
+    "theorems": [
+      {
+        "name": "midpoint_halves_segment",
+        "statement": "If M is the midpoint of segment XY, then |XM| = |MY| = |XY|/2."
+      },
+      {
+        "name": "cube_face_adjacent_edges_perpendicular",
+        "statement": "In a cube, two edges of the same face that meet at a common vertex are perpendicular."
+      },
+      {
+        "name": "cube_vertical_edge_perpendicular_to_base_face",
+        "statement": "In a cube ABCDA'B'C'D', the edge DD' (and analogously AA', BB', CC') is perpendicular to the base face plane(ABC) (and analogously to plane(A'B'C'))."
+      },
+      {
+        "name": "line_perpendicular_to_plane_implies_perpendicular_to_lines_in_plane",
+        "statement": "If line L is perpendicular to plane P and line M lies in P, then L is perpendicular to M."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "In a right triangle with legs of lengths a and b and hypotenuse c, a^2 + b^2 = c^2."
+      }
+    ]
+  },
+  {
+    "problem_id": 7,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "A'",
+        "M",
+        "T"
+      ],
+      "planar_figures": [
+        {
+          "type": "equilateral_triangle",
+          "vertices": [
+            "A",
+            "B",
+            "C"
+          ],
+          "side_length": "6",
+          "in_plane": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "A'",
+        "kind": "given",
+        "definition": "Point on the perpendicular to plane(ABC) at A, on the chosen side, with AA' = 6*sqrt(3).",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "A",
+              "A'"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "A'"
+            ],
+            "value": "6*sqrt(3)"
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "distance_point_to_plane",
+      "point": "A",
+      "plane_through_points": [
+        "A'",
+        "B",
+        "C"
+      ],
+      "expected_value": "6*sqrt(15)/5"
+    },
+    "theorems": [
+      {
+        "name": "equilateral_triangle_median_is_altitude",
+        "statement": "In an equilateral triangle, the median from a vertex to the midpoint of the opposite side is perpendicular to that side."
+      },
+      {
+        "name": "equilateral_triangle_altitude_length",
+        "statement": "In an equilateral triangle with side length s, the altitude from any vertex has length s*sqrt(3)/2."
+      },
+      {
+        "name": "three_perpendiculars_theorem",
+        "statement": "Let X be a point not in plane P, X' its foot of perpendicular on P, and d a line in P. If X'Y is perpendicular to d (Y on d), then XY is also perpendicular to d."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "In a right triangle with legs of lengths a and b and hypotenuse c, a^2 + b^2 = c^2."
+      },
+      {
+        "name": "right_triangle_altitude_to_hypotenuse",
+        "statement": "In a right triangle XYZ with right angle at X, if F is the foot of the altitude from X to the hypotenuse YZ, then |XF| = (|XY| * |XZ|) / |YZ|."
+      },
+      {
+        "name": "line_perpendicular_to_two_intersecting_lines_in_plane",
+        "statement": "If a line L is perpendicular to two distinct intersecting lines that both lie in plane P, then L is perpendicular to P."
+      },
+      {
+        "name": "line_perpendicular_to_plane_implies_perpendicular_to_lines_in_plane",
+        "statement": "If line L is perpendicular to plane P and line M lies in P, then L is perpendicular to M."
+      },
+      {
+        "name": "distance_point_to_plane_via_perpendicular",
+        "statement": "If XY is perpendicular to plane P and Y lies in P, then the distance from X to P equals |XY|."
+      }
+    ]
+  },
+  {
+    "problem_id": 11,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M"
+      ],
+      "solids": [
+        {
+          "type": "rectangular_parallelepiped",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Foot of perpendicular from C to line AB'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "M",
+              "B'"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "C",
+              "M"
+            ],
+            "line2": [
+              "A",
+              "B'"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "angle_measure",
+      "angle": [
+        "B",
+        "M",
+        "A"
+      ],
+      "expected_degrees": 90
+    },
+    "theorems": [
+      {
+        "name": "rectangular_parallelepiped_face_adjacent_edges_perpendicular",
+        "statement": "In a rectangular parallelepiped, two edges of the same face that meet at a common vertex are perpendicular."
+      },
+      {
+        "name": "rectangular_parallelepiped_lateral_edge_perpendicular_to_base",
+        "statement": "In a rectangular parallelepiped ABCDA'B'C'D', each lateral edge (AA', BB', CC', DD') is perpendicular to the base plane(ABC) and to the top plane(A'B'C')."
+      },
+      {
+        "name": "line_perpendicular_to_two_intersecting_lines_in_plane",
+        "statement": "If a line L is perpendicular to two distinct intersecting lines that both lie in plane P, then L is perpendicular to P."
+      },
+      {
+        "name": "line_perpendicular_to_plane_implies_perpendicular_to_lines_in_plane",
+        "statement": "If line L is perpendicular to plane P and line M lies in P, then L is perpendicular to M."
+      }
+    ]
+  },
+  {
+    "problem_id": 9,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "M",
+        "E"
+      ],
+      "planar_figures": [
+        {
+          "type": "rectangle",
+          "vertices_cyclic": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "side_lengths": {
+            "AB": "4*sqrt(3)",
+            "BC": "4*sqrt(6)"
+          },
+          "in_plane": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Point on perpendicular to plane(ABCD) at A, with MA = 4*sqrt(2).",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "M",
+              "A"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "M",
+              "A"
+            ],
+            "value": "4*sqrt(2)"
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "dihedral_angle",
+      "planes_through_points": [
+        [
+          "M",
+          "B",
+          "D"
+        ],
+        [
+          "A",
+          "B",
+          "C"
+        ]
+      ],
+      "edge": [
+        "B",
+        "D"
+      ],
+      "expected_degrees": 45
+    },
+    "theorems": [
+      {
+        "name": "rectangle_diagonals_equal",
+        "statement": "In a rectangle, both diagonals have equal length."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "In a right triangle with legs a,b, hypotenuse c = sqrt(a^2+b^2)."
+      },
+      {
+        "name": "right_triangle_altitude_to_hypotenuse",
+        "statement": "In right triangle with right angle at V, altitude foot F: |VF| = |VA||VB|/|AB|."
+      },
+      {
+        "name": "three_perpendiculars_theorem",
+        "statement": "If XF perp plane P, FY perp d in P, then XY perp d."
+      },
+      {
+        "name": "dihedral_angle_via_perpendicular_feet",
+        "statement": "Dihedral angle = angle between perpendiculars to edge from each plane."
+      }
+    ]
+  },
+  {
+    "problem_id": 10,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "O"
+      ],
+      "solids": [
+        {
+          "type": "rectangular_parallelepiped",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ]
+        }
+      ]
+    },
+    "constructions": [],
+    "goal": {
+      "type": "concurrent_lines",
+      "lines": [
+        [
+          "A",
+          "C'"
+        ],
+        [
+          "B",
+          "D'"
+        ],
+        [
+          "A'",
+          "C"
+        ]
+      ]
+    },
+    "theorems": [
+      {
+        "name": "parallelogram_diagonals_bisect_each_other",
+        "statement": "In a parallelogram, the diagonals bisect each other."
+      },
+      {
+        "name": "rectangle_is_parallelogram",
+        "statement": "A rectangle is a parallelogram."
+      }
+    ]
+  },
+  {
+    "problem_id": 6,
+    "_description": "Parametric iff in original; here the specific BM = ND' case → PQ ∥ plane(ABC').",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "N",
+        "P",
+        "Q"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ],
+          "edge_length": "a"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Point on BC with BM = a/2 (midpoint of BC).",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "M",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "B",
+              "M"
+            ],
+            "value": "a/2"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "M",
+              "C"
+            ],
+            "value": "a/2"
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "Point on DD' with ND = a/2 (so ND' = a/2 = BM).",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "D",
+              "N",
+              "D'"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "D",
+              "N"
+            ],
+            "value": "a/2"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "N",
+              "D'"
+            ],
+            "value": "a/2"
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "Intersection of AC and DM in face ABCD.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "P",
+              "C"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "D",
+              "P",
+              "M"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "Q",
+        "kind": "given",
+        "definition": "Intersection of NC and DC' in face CC'D'D.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "N",
+              "Q",
+              "C"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "D",
+              "Q",
+              "C'"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "parallel_line_to_plane",
+      "line": [
+        "P",
+        "Q"
+      ],
+      "plane_through_points": [
+        "A",
+        "B",
+        "C'"
+      ]
+    },
+    "theorems": []
+  },
+  {
+    "problem_id": 8,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "A'",
+        "B'",
+        "E",
+        "F"
+      ],
+      "planar_figures": [
+        {
+          "type": "equilateral_triangle",
+          "vertices": [
+            "A",
+            "B",
+            "C"
+          ],
+          "side_length": "6",
+          "in_plane": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "A'",
+        "kind": "given",
+        "definition": "Perpendicular from A to plane(ABC), same side, AA' = 6*sqrt(3).",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "A",
+              "A'"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "A'"
+            ],
+            "value": "6*sqrt(3)"
+          }
+        ]
+      },
+      {
+        "point": "B'",
+        "kind": "given",
+        "definition": "Perpendicular from B to plane(ABC), same side, BB' = 6*sqrt(3).",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "B",
+              "B'"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "B",
+              "B'"
+            ],
+            "value": "6*sqrt(3)"
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "angle_between_lines_sine",
+      "line1": [
+        "A'",
+        "B"
+      ],
+      "line2": [
+        "B'",
+        "C"
+      ],
+      "expected_value": "sqrt(39)/8"
+    },
+    "theorems": [
+      {
+        "name": "supplementary_angle_on_collinear_extension",
+        "statement": "Angle EBC = 180 - angle ABC = 120 degrees."
+      },
+      {
+        "name": "law_of_cosines",
+        "statement": "Compute |EC| from angle EBC and sides."
+      },
+      {
+        "name": "triangle_area_two_sides_and_sine",
+        "statement": "Area(BEC) = (1/2)|BE||BC|sin(120)."
+      },
+      {
+        "name": "triangle_height_from_area_and_base",
+        "statement": "|BF| = 2*Area(BEC)/|EC|."
+      },
+      {
+        "name": "three_perpendiculars_theorem",
+        "statement": "BB' perp plane, BF perp EC => B'F perp EC."
+      },
+      {
+        "name": "equal_perp_to_plane_gives_equal_top_segment",
+        "statement": "|A'B'| = |AB| = 6."
+      },
+      {
+        "name": "collinear_same_line_parallel",
+        "statement": "BE || A'B' (since AB || A'B' and A,B,E collinear)."
+      },
+      {
+        "name": "parallelogram_recognition_opposite_sides_parallel_and_equal",
+        "statement": "BA' || EB' (from |BA'|=|EB'|=12)."
+      },
+      {
+        "name": "triangle_area_base_and_height",
+        "statement": "Area(B'EC) = (1/2)|EC|*|B'F|."
+      }
+    ]
+  },
+  {
+    "problem_id": 17,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "N",
+        "P",
+        "Q",
+        "O"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ],
+          "edge_length": "a"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Midpoint of segment AD.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "M",
+              "D"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "A",
+              "D"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "Midpoint of segment AB.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "N",
+              "B"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "A",
+              "B"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "Midpoint of segment AA'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "P",
+              "A'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "P",
+            "segment": [
+              "A",
+              "A'"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "distance_point_to_plane",
+      "point": "A",
+      "plane_through_points": [
+        "M",
+        "N",
+        "P"
+      ],
+      "expected_value": "a*sqrt(3)/6"
+    },
+    "theorems": [
+      {
+        "name": "midpoint_halves_segment",
+        "statement": "If M is the midpoint of XY, then |XM| = |MY| = |XY|/2."
+      },
+      {
+        "name": "cube_right_angle",
+        "statement": "In a cube, two edges or edge/face-diagonal pairs at a vertex meeting at right angle."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "In a right triangle with legs a, b and hypotenuse c: a^2+b^2=c^2."
+      },
+      {
+        "name": "equilateral_from_three_equal_sides",
+        "statement": "A triangle with three equal sides is equilateral; all angles equal 60 degrees."
+      },
+      {
+        "name": "equilateral_triangle_median_is_altitude",
+        "statement": "In an equilateral triangle, the median to any side is also the altitude to that side."
+      },
+      {
+        "name": "centroid_divides_median_in_ratio_2_to_1",
+        "statement": "The centroid divides each median in ratio 2:1 from the vertex."
+      },
+      {
+        "name": "distance_point_to_plane_via_perpendicular",
+        "statement": "If XY is perpendicular to plane P and Y is in P, then d(X,P) = |XY|."
+      }
+    ]
+  },
+  {
+    "problem_id": 22,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "Q",
+        "S"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ],
+          "edge_length": "a"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "Q",
+        "kind": "given",
+        "definition": "Foot of perpendicular from D' to line A'C (Q is on segment A'C).",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A'",
+              "Q",
+              "C"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "D'",
+              "Q"
+            ],
+            "line2": [
+              "A'",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "S",
+        "kind": "given",
+        "definition": "Foot of perpendicular from D' to line AC' (S is on segment AC').",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "S",
+              "C'"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "D'",
+              "S"
+            ],
+            "line2": [
+              "A",
+              "C'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "B'",
+        "kind": "given",
+        "definition": "D'B' is perpendicular to A'C (structural fact from cube: D'B' perp to diagonal plane ACC'A').",
+        "implies": [
+          {
+            "type": "perpendicular",
+            "line1": [
+              "D'",
+              "B'"
+            ],
+            "line2": [
+              "A'",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "perpendicular_line_plane",
+      "line": [
+        "A'",
+        "C"
+      ],
+      "plane_through_points": [
+        "D'",
+        "Q",
+        "B'"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "line_perpendicular_to_two_intersecting_lines_in_plane",
+        "statement": "If line L is perpendicular to two distinct intersecting lines in plane P, then L is perpendicular to P."
+      }
+    ]
+  },
+  {
+    "problem_id": 24,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "O"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ],
+          "edge_length": "a"
+        }
+      ],
+      "planar_figures": [
+        {
+          "type": "equilateral_triangle",
+          "vertices": [
+            "B",
+            "D",
+            "C'"
+          ],
+          "side_length": "a*sqrt(2)",
+          "in_plane": [
+            "B",
+            "D",
+            "C'"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "O",
+        "kind": "given",
+        "definition": "Center of face CDD'C' (midpoint of diagonal CD' and of diagonal DC').",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "C",
+              "O",
+              "D'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "O",
+            "segment": [
+              "C",
+              "D'"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "D",
+              "O",
+              "C'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "O",
+            "segment": [
+              "D",
+              "C'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "A'",
+        "kind": "given",
+        "definition": "BC' is parallel to AD' (parallel face diagonals of parallel faces BCC'B' and ADD'A').",
+        "implies": [
+          {
+            "type": "parallel",
+            "line1": [
+              "B",
+              "C'"
+            ],
+            "line2": [
+              "A",
+              "D'"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "angle_measure",
+      "angle": [
+        "O",
+        "B",
+        "C'"
+      ],
+      "expected_degrees": 30
+    },
+    "theorems": [
+      {
+        "name": "cube_face_diagonal",
+        "statement": "In a cube with edge length a, every face diagonal has length a*sqrt(2)."
+      },
+      {
+        "name": "equilateral_from_three_equal_sides",
+        "statement": "A triangle with three equal sides is equilateral."
+      },
+      {
+        "name": "equilateral_triangle_median_angle_30",
+        "statement": "In an equilateral triangle, the median from a vertex bisects the 60-degree angle, giving 30 degrees on each side."
+      },
+      {
+        "name": "midpoint_halves_segment",
+        "statement": "If O is the midpoint of CD', then |CO| = |OD'| = |CD'|/2."
+      }
+    ]
+  },
+  {
+    "problem_id": 28,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "N"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ],
+          "edge_length": "1"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Center of face ABB'A' = midpoint of diagonal AB'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "M",
+              "B'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "A",
+              "B'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "Center of face BCC'B' = midpoint of diagonal B'C.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B'",
+              "N",
+              "C"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "B'",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "perpendicular_lines",
+      "line1": [
+        "M",
+        "N"
+      ],
+      "line2": [
+        "B",
+        "D"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "midline_parallel_to_side_and_half_length",
+        "statement": "In triangle ABC with M midpoint of AB and N midpoint of AC, MN parallel to BC and |MN|=|BC|/2."
+      },
+      {
+        "name": "cube_right_angle",
+        "statement": "In a cube, perpendicular edges at each vertex."
+      },
+      {
+        "name": "cube_face_diagonal",
+        "statement": "Face diagonal of cube with edge 1 has length sqrt(2)."
+      },
+      {
+        "name": "converse_pythagorean_theorem",
+        "statement": "If |VA|^2 + |VB|^2 = |AB|^2 then angle V = 90 degrees."
+      },
+      {
+        "name": "parallel_line_transfers_perpendicularity",
+        "statement": "If L1 parallel L2 and L2 perp L3 then L1 perp L3."
+      }
+    ]
+  },
+  {
+    "problem_id": 31,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "F"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ],
+          "edge_length": "10"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Midpoint of segment B'C'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B'",
+              "M",
+              "C'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "B'",
+              "C'"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "distance_point_to_plane",
+      "point": "C'",
+      "plane_through_points": [
+        "A",
+        "B",
+        "M"
+      ],
+      "expected_value": "2*sqrt(5)"
+    },
+    "theorems": [
+      {
+        "name": "midpoint_halves_segment",
+        "statement": "If M is the midpoint of B'C', then |B'M|=|MC'|=5."
+      },
+      {
+        "name": "cube_right_angle",
+        "statement": "Cube right angles at every vertex."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "Pythagorean theorem for right triangles."
+      },
+      {
+        "name": "cube_vertical_edge_perpendicular_to_base_face",
+        "statement": "AB is perpendicular to plane BCC'B'."
+      },
+      {
+        "name": "line_perpendicular_to_plane_implies_perpendicular_to_lines_in_plane",
+        "statement": "If AB perp plane P and line in P, then AB perp that line."
+      },
+      {
+        "name": "line_perpendicular_to_two_intersecting_lines_in_plane",
+        "statement": "Line perp to two intersecting lines in plane implies perp to plane."
+      },
+      {
+        "name": "triangle_area_base_and_height",
+        "statement": "Area = (1/2)*base*height."
+      },
+      {
+        "name": "triangle_height_from_area_and_base",
+        "statement": "|CF| = 2*Area(BC'M) / |BM|."
+      },
+      {
+        "name": "distance_point_to_plane_via_perpendicular",
+        "statement": "d(C', plane(ABM)) = |C'F| since C'F perp plane(ABM)."
+      },
+      {
+        "name": "distance_point_to_line_via_perpendicular",
+        "statement": "If XY perp line d and Y on d, d(X, line d) = |XY|."
+      }
+    ]
+  },
+  {
+    "problem_id": 32,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "N",
+        "Q"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ],
+          "edge_length": "10"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Midpoint of segment B'C'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B'",
+              "M",
+              "C'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "B'",
+              "C'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "Midpoint of segment C'D'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "C'",
+              "N",
+              "D'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "C'",
+              "D'"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "angle_between_lines_cosine",
+      "line1": [
+        "B",
+        "N"
+      ],
+      "line2": [
+        "A",
+        "M"
+      ],
+      "expected_value": "4/9"
+    },
+    "theorems": [
+      {
+        "name": "midpoint_halves_segment",
+        "statement": "Midpoint halves segment."
+      },
+      {
+        "name": "cube_right_angle",
+        "statement": "Cube right angles."
+      },
+      {
+        "name": "cube_face_diagonal",
+        "statement": "Face diagonal = edge*sqrt(2)."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "Pythagorean theorem."
+      },
+      {
+        "name": "collinear_segment_arithmetic",
+        "statement": "Segment arithmetic on collinear points."
+      },
+      {
+        "name": "converse_pythagorean_theorem",
+        "statement": "Converse Pythagorean theorem to identify right angles."
+      }
+    ]
+  },
+  {
+    "problem_id": 35,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "N",
+        "P",
+        "Q"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ],
+          "edge_length": "a"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Midpoint of segment CC'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "C",
+              "M",
+              "C'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "C",
+              "C'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "Midpoint of segment A'D'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A'",
+              "N",
+              "D'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "A'",
+              "D'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "Midpoint of segment C'D'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "C'",
+              "P",
+              "D'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "P",
+            "segment": [
+              "C'",
+              "D'"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "angle_between_lines_cosine",
+      "line1": [
+        "N",
+        "P"
+      ],
+      "line2": [
+        "B",
+        "M"
+      ],
+      "expected_value": "sqrt(10)/5"
+    },
+    "theorems": [
+      {
+        "name": "midpoint_halves_segment",
+        "statement": "Midpoint halves segment."
+      },
+      {
+        "name": "cube_right_angle",
+        "statement": "Cube right angles."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "Pythagorean theorem."
+      },
+      {
+        "name": "midline_parallel_to_side_and_half_length",
+        "statement": "Midline theorem: midline parallel to base and half its length."
+      },
+      {
+        "name": "converse_pythagorean_theorem",
+        "statement": "Converse Pythagorean theorem."
+      }
+    ]
+  },
+  {
+    "problem_id": 42,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "M",
+        "N",
+        "P",
+        "E"
+      ],
+      "planar_figures": [
+        {
+          "type": "right_triangle",
+          "vertices": [
+            "A",
+            "B",
+            "C"
+          ],
+          "right_angle_at": "A",
+          "in_plane": [
+            "A",
+            "B",
+            "C"
+          ],
+          "side_lengths": {}
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Point exterior to plane(ABC) with MB perp AB and MC perp AC.",
+        "implies": [
+          {
+            "type": "perpendicular",
+            "line1": [
+              "M",
+              "B"
+            ],
+            "line2": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "M",
+              "C"
+            ],
+            "line2": [
+              "A",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "Midpoint of AM.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "N",
+              "M"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "A",
+              "M"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "Midpoint of BC.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "P",
+              "C"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "P",
+            "segment": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "E",
+        "kind": "given",
+        "definition": "Midpoint of AC.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "E",
+              "C"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "E",
+            "segment": [
+              "A",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "perpendicular_line_plane",
+      "line": [
+        "P",
+        "N"
+      ],
+      "plane_through_points": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "midpoint_halves_segment",
+        "statement": "Midpoint halves segment."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "Pythagorean theorem."
+      },
+      {
+        "name": "converse_pythagorean_theorem",
+        "statement": "Converse Pythagorean theorem."
+      },
+      {
+        "name": "midline_parallel_to_side_and_half_length",
+        "statement": "Midline theorem."
+      },
+      {
+        "name": "parallel_line_transfers_perpendicularity",
+        "statement": "Parallel line transfers perpendicularity."
+      },
+      {
+        "name": "line_perpendicular_to_two_intersecting_lines_in_plane",
+        "statement": "Line perp to two intersecting lines in plane implies perp to plane."
+      }
+    ]
+  },
+  {
+    "problem_id": 47,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "O'",
+        "P",
+        "Q",
+        "R",
+        "E"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ],
+          "edge_length": "4"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "O'",
+        "kind": "given",
+        "definition": "Intersection of BC' and CB' in face BCC'B': midpoint of BC' and of CB'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "O'",
+              "C'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "O'",
+            "segment": [
+              "B",
+              "C'"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "C",
+              "O'",
+              "B'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "O'",
+            "segment": [
+              "C",
+              "B'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "P = intersection of line AO' with line D'C'. C'O' is midline in triangle PAD' => C' is midpoint of D'P => |C'P|=|D'C'|=4.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "D'",
+              "P",
+              "C'"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "O'",
+              "P"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "C'",
+            "segment": [
+              "D'",
+              "P"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "C'",
+              "P"
+            ],
+            "value": "4"
+          },
+          {
+            "type": "length",
+            "segment": [
+              "D'",
+              "P"
+            ],
+            "value": "8"
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "distance_point_to_line",
+      "point": "P",
+      "line": [
+        "A",
+        "C"
+      ],
+      "expected_value": "2*sqrt(6)"
+    },
+    "theorems": [
+      {
+        "name": "midpoint_halves_segment",
+        "statement": "Midpoint halves segment."
+      },
+      {
+        "name": "cube_face_diagonal",
+        "statement": "Face diagonal of cube with edge 4 has length 4*sqrt(2)."
+      },
+      {
+        "name": "midline_parallel_to_side_and_half_length",
+        "statement": "Midline theorem: C'O' is a midline in triangle PAD'."
+      },
+      {
+        "name": "collinear_segment_arithmetic",
+        "statement": "Segment arithmetic on collinear points."
+      },
+      {
+        "name": "cube_right_angle",
+        "statement": "Cube right angles."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "Pythagorean theorem."
+      },
+      {
+        "name": "three_perpendiculars_theorem",
+        "statement": "PQ perp plane(ABCD), QE perp AC => PE perp AC."
+      },
+      {
+        "name": "distance_point_to_line_via_perpendicular",
+        "statement": "d(P, AC) = |PE| when PE perp AC."
+      },
+      {
+        "name": "right_triangle_altitude_to_hypotenuse",
+        "statement": "Altitude from right-angle vertex to hypotenuse."
+      }
+    ]
+  },
+  {
+    "problem_id": 33,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "A'",
+        "B'",
+        "C'",
+        "N"
+      ],
+      "solids": [
+        {
+          "type": "regular_triangular_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "A'",
+            "B'",
+            "C'"
+          ],
+          "base_side": "a*sqrt(2)",
+          "height": "a"
+        }
+      ]
+    },
+    "constructions": [],
+    "goal": {
+      "type": "perpendicular_lines",
+      "line1": [
+        "B'",
+        "C"
+      ],
+      "line2": [
+        "C'",
+        "A"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "prism_lateral_edge_perp_to_base",
+        "statement": "Lateral edges of regular triangular prism are perpendicular to base plane."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "In a right triangle with legs a,b and hypotenuse c: a^2+b^2=c^2."
+      },
+      {
+        "name": "converse_pythagorean_theorem",
+        "statement": "If |VA|^2+|VB|^2=|AB|^2 then angle at V is 90 degrees."
+      },
+      {
+        "name": "parallel_line_transfers_perpendicularity",
+        "statement": "If L1 parallel L2 and L2 perp L3 then L1 perp L3."
+      }
+    ]
+  },
+  {
+    "problem_id": 34,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "A'",
+        "B'",
+        "C'",
+        "M"
+      ],
+      "solids": [
+        {
+          "type": "regular_triangular_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "A'",
+            "B'",
+            "C'"
+          ],
+          "base_side": "a*sqrt(2)",
+          "height": "a"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Midpoint of segment BC.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "M",
+              "C"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "perpendicular_planes",
+      "plane1_through_points": [
+        "B'",
+        "A",
+        "C"
+      ],
+      "plane2_through_points": [
+        "A",
+        "M",
+        "C'"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "equilateral_triangle_median_is_altitude",
+        "statement": "In an equilateral triangle, the median from a vertex to the midpoint of the opposite side is perpendicular to that side."
+      },
+      {
+        "name": "prism_lateral_edge_perp_to_base",
+        "statement": "Lateral edges of regular triangular prism are perpendicular to base plane."
+      },
+      {
+        "name": "line_perpendicular_to_plane_implies_perpendicular_to_lines_in_plane",
+        "statement": "If a line is perpendicular to a plane, it is perpendicular to every line in that plane."
+      },
+      {
+        "name": "line_perpendicular_to_two_intersecting_lines_in_plane",
+        "statement": "If a line is perpendicular to two distinct intersecting lines in a plane, it is perpendicular to the plane."
+      },
+      {
+        "name": "line_in_plane_perp_to_other_plane_implies_planes_perp",
+        "statement": "If a line lies in plane P1 and is perpendicular to plane P2, then P1 is perpendicular to P2."
+      }
+    ]
+  },
+  {
+    "problem_id": 44,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "solids": [
+        {
+          "type": "tetrahedron",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "orthocentric": true
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "E",
+        "kind": "given",
+        "definition": "Foot of perpendicular from A to line BC (E on BC).",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "E",
+              "C"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "E"
+            ],
+            "line2": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "perpendicular_lines",
+      "line1": [
+        "B",
+        "C"
+      ],
+      "line2": [
+        "D",
+        "E"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "line_perpendicular_to_two_intersecting_lines_in_plane",
+        "statement": "If BC perp AE and BC perp AD (two intersecting lines), then BC perp plane(AED)."
+      },
+      {
+        "name": "line_perpendicular_to_plane_implies_perpendicular_to_lines_in_plane",
+        "statement": "If BC perp plane(AED) and DE in plane(AED), then BC perp DE."
+      }
+    ]
+  },
+  {
+    "problem_id": 45,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "R",
+        "J"
+      ],
+      "solids": [
+        {
+          "type": "tetrahedron",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "orthocentric": true
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "E",
+        "kind": "given",
+        "definition": "Foot of perpendicular from A to line BC (E on BC).",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "E",
+              "C"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "E"
+            ],
+            "line2": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "F",
+        "kind": "given",
+        "definition": "Foot of perpendicular from A to line CD (F on CD).",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "C",
+              "F",
+              "D"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "A",
+              "F"
+            ],
+            "line2": [
+              "C",
+              "D"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "R",
+        "kind": "given",
+        "definition": "Intersection of BF and DE (R on both BF and DE).",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "R",
+              "F"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "D",
+              "R",
+              "E"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "J",
+        "kind": "given",
+        "definition": "Intersection of CR and BD (J on both CR and BD).",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "C",
+              "J",
+              "R"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "J",
+              "D"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "perpendicular_lines",
+      "line1": [
+        "A",
+        "J"
+      ],
+      "line2": [
+        "B",
+        "D"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "line_perpendicular_to_two_intersecting_lines_in_plane",
+        "statement": "BD perp AC and BD perp CR with AC and CR meeting at C => BD perp plane(ACR)."
+      },
+      {
+        "name": "line_perpendicular_to_plane_implies_perpendicular_to_lines_in_plane",
+        "statement": "BD perp plane(ACR) => BD perp AJ (AJ in plane ACR)."
+      }
+    ]
+  },
+  {
+    "problem_id": 37,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "M",
+        "D",
+        "E"
+      ],
+      "solids": [
+        {
+          "type": "regular_triangular_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "A'",
+            "B'",
+            "C'"
+          ],
+          "base_side": "12",
+          "height": "12"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Midpoint of segment AA', so |AM|=6.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "M",
+              "A'"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "A",
+              "M"
+            ],
+            "value": "6"
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "distance_point_to_plane",
+      "point": "A",
+      "plane_through_points": [
+        "M",
+        "B",
+        "C"
+      ],
+      "expected_value": "3*sqrt(3)"
+    },
+    "theorems": [
+      {
+        "name": "pythagorean_theorem",
+        "statement": "Pythagorean theorem: right angle at A in AMD with AM=6, AD=6*sqrt(3) => MD=12."
+      },
+      {
+        "name": "right_triangle_altitude_to_hypotenuse",
+        "statement": "In right triangle AMD at A, altitude AE: |AE|=|AM||AD|/|MD|=3*sqrt(3)."
+      },
+      {
+        "name": "distance_point_to_plane_via_perpendicular",
+        "statement": "d(A, plane(MBC)) = |AE| since AE perp plane(MBC)."
+      }
+    ]
+  },
+  {
+    "problem_id": 38,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "A'",
+        "B'",
+        "C'",
+        "N",
+        "P",
+        "M",
+        "F"
+      ],
+      "solids": [
+        {
+          "type": "regular_triangular_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "A'",
+            "B'",
+            "C'"
+          ],
+          "base_side": "12",
+          "height": "12"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "Midpoint of BB'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "N",
+              "B'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "B",
+              "B'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "Midpoint of CC'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "C",
+              "P",
+              "C'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "P",
+            "segment": [
+              "C",
+              "C'"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "angle_between_lines_sine",
+      "line1": [
+        "A'",
+        "N"
+      ],
+      "line2": [
+        "M",
+        "C'"
+      ],
+      "expected_value": "2*sqrt(6)/5"
+    },
+    "theorems": [
+      {
+        "name": "midpoint_halves_segment",
+        "statement": "Midpoint halves segment."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "Pythagorean theorem."
+      },
+      {
+        "name": "triangle_area_base_and_height",
+        "statement": "Area = (1/2)*base*height."
+      },
+      {
+        "name": "sine_at_vertex_from_area_and_sides",
+        "statement": "sin(angle) = 2*Area / (side1 * side2)."
+      }
+    ]
+  },
+  {
+    "problem_id": 40,
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "P",
+        "O",
+        "G"
+      ],
+      "solids": [
+        {
+          "type": "regular_triangular_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "base_side": "6",
+          "height": "6"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "Midpoint of EF (top base edge). FC parallel to OP (both vertical).",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "E",
+              "P",
+              "F"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "P",
+            "segment": [
+              "E",
+              "F"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "O",
+        "kind": "given",
+        "definition": "Center of face BCFE = midpoint of diagonal BF.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "O",
+              "F"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "O",
+            "segment": [
+              "B",
+              "F"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "angle_measure",
+      "angle": [
+        "G",
+        "O",
+        "P"
+      ],
+      "expected_degrees": 30
+    },
+    "theorems": [
+      {
+        "name": "midpoint_halves_segment",
+        "statement": "Midpoint halves segment."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "Pythagorean theorem."
+      },
+      {
+        "name": "centroid_divides_median_in_ratio_2_to_1",
+        "statement": "Centroid divides median in ratio 2:1."
+      }
+    ]
+  },
+  {
+    "problem_id": 48,
+    "_description": "Cube ABCDA'B'C'D' edge a, M=midpoint(AB), N=midpoint(B'C'), P=midpoint(DD'). Prove CMNP is a regular triangular pyramid (goal: |CM|=a*sqrt(5)/2).",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "N",
+        "P"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ],
+          "edge_length": "a"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Midpoint of segment AB.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "M",
+              "B"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "A",
+              "B"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "Midpoint of segment B'C'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B'",
+              "N",
+              "C'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "B'",
+              "C'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "Midpoint of segment DD'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "D",
+              "P",
+              "D'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "P",
+            "segment": [
+              "D",
+              "D'"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "length_value",
+      "segment": [
+        "C",
+        "M"
+      ],
+      "expected_value": "a*sqrt(5)/2"
+    },
+    "theorems": [
+      {
+        "name": "midpoint_halves_segment",
+        "statement": "If M is the midpoint of AB, then |AM|=|MB|=a/2."
+      },
+      {
+        "name": "cube_right_angle",
+        "statement": "In a cube, adjacent edges at any vertex are perpendicular."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "In a right triangle with legs p,q and hypotenuse r: p^2+q^2=r^2."
+      }
+    ]
+  },
+  {
+    "problem_id": 21,
+    "_description": "Parallelogram ABCD angle A=60 degrees, AD=6, DB perp AD. M=midpoint(AB), P=DB intersect CM, PQ perp plane(ABCD), PQ=2*sqrt(6). Find d(Q,C)=6*sqrt(2).",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "P",
+        "Q"
+      ]
+    },
+    "constructions": [
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "P is a point in plane ABCD such that CP=4*sqrt(3) and PB perp BC (derived from construction details).",
+        "implies": [
+          {
+            "type": "perpendicular",
+            "line1": [
+              "P",
+              "B"
+            ],
+            "line2": [
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "C",
+              "P"
+            ],
+            "value": "4*sqrt(3)"
+          }
+        ]
+      },
+      {
+        "point": "Q",
+        "kind": "given",
+        "definition": "Q is the point with PQ perp plane(ABCD) and PQ=2*sqrt(6).",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "P",
+              "Q"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "P",
+              "Q"
+            ],
+            "value": "2*sqrt(6)"
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "length_value",
+      "segment": [
+        "Q",
+        "C"
+      ],
+      "expected_value": "6*sqrt(2)"
+    },
+    "theorems": [
+      {
+        "name": "pythagorean_theorem",
+        "statement": "In a right triangle with legs p,q and hypotenuse r: p^2+q^2=r^2."
+      },
+      {
+        "name": "line_perpendicular_to_plane_implies_perpendicular_to_lines_in_plane",
+        "statement": "If PQ perp plane(ABCD) and PC is in plane(ABCD), then PQ perp PC."
+      }
+    ]
+  },
+  {
+    "problem_id": 39,
+    "_description": "Regular triangular prism ABCDEF (D above A, E above B, F above C), DA=AB=6. G=centroid(DEF), O=center face BCFE, P=midpoint(EF). Prove AF parallel to plane(DBP).",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "P",
+        "Q"
+      ],
+      "solids": [
+        {
+          "type": "regular_triangular_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "base_side": "6",
+          "height": "6"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "Midpoint of EF.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "E",
+              "P",
+              "F"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "P",
+            "segment": [
+              "E",
+              "F"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "parallel_line_to_plane",
+      "line": [
+        "A",
+        "F"
+      ],
+      "plane_through_points": [
+        "D",
+        "B",
+        "P"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "midpoint_halves_segment",
+        "statement": "Midpoint halves segment."
+      },
+      {
+        "name": "line_parallel_to_plane_via_parallel_line_in_plane",
+        "statement": "If AF parallel to PQ and PQ in plane(DBP) and AF not in plane(DBP), then AF parallel to plane(DBP)."
+      }
+    ]
+  },
+  {
+    "problem_id": 15,
+    "_description": "Trapezoid ABCD (AD parallel BC), M exterior, E=foot from M to AD, F=foot from M to BC. O=foot from M to plane(ABCD). Prove plane(MEF) perp plane(ABCD).",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "M",
+        "E",
+        "F",
+        "O"
+      ]
+    },
+    "constructions": [
+      {
+        "point": "O",
+        "kind": "given",
+        "definition": "Foot of perpendicular from M to plane(ABCD): MO perp plane(ABCD), O in plane(ABCD).",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "M",
+              "O"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "point_in_plane",
+            "point": "O",
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "E",
+        "kind": "given",
+        "definition": "Foot of perpendicular from M to line AD: ME perp AD, E on line AD.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "E",
+              "D"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "M",
+              "E"
+            ],
+            "line2": [
+              "A",
+              "D"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "F",
+        "kind": "given",
+        "definition": "Foot of perpendicular from M to line BC: MF perp BC, F on line BC.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "F",
+              "C"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "M",
+              "F"
+            ],
+            "line2": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "perpendicular_planes",
+      "plane1_through_points": [
+        "M",
+        "E",
+        "F"
+      ],
+      "plane2_through_points": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "line_in_plane_perp_to_other_plane_implies_planes_perp",
+        "statement": "If MO in plane(MEF) and MO perp plane(ABCD), then plane(MEF) perp plane(ABCD)."
+      }
+    ]
+  },
+  {
+    "problem_id": 41,
+    "_description": "Regular triangular prism ABCDEF (D above A, E above B, F above C), DA=AB=6. P=midpoint(EF). Find d(BC, plane(AFE)) = d(M, plane(AFE)) = 6*sqrt(21)/7.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "P",
+        "M",
+        "H"
+      ],
+      "solids": [
+        {
+          "type": "regular_triangular_prism",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "base_side": "6",
+          "height": "6"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "Midpoint of EF.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "E",
+              "P",
+              "F"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "P",
+            "segment": [
+              "E",
+              "F"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Midpoint of BC.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "M",
+              "C"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "distance_point_to_plane",
+      "point": "M",
+      "plane_through_points": [
+        "A",
+        "F",
+        "E"
+      ],
+      "expected_value": "6*sqrt(21)/7"
+    },
+    "theorems": [
+      {
+        "name": "equilateral_triangle_altitude_length",
+        "statement": "In equilateral triangle with side 6, altitude = 6*sqrt(3)/2 = 3*sqrt(3)."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "Pythagorean theorem."
+      },
+      {
+        "name": "right_triangle_altitude_to_hypotenuse",
+        "statement": "In right triangle AMP at M: altitude MH = |AM|*|MP|/|AP| = 3*sqrt(3)*6/(3*sqrt(7)) = 6*sqrt(21)/7."
+      },
+      {
+        "name": "distance_point_to_plane_via_perpendicular",
+        "statement": "d(M, plane(AFE)) = |MH| since MH perp plane(AFE)."
+      }
+    ]
+  },
+  {
+    "problem_id": 27,
+    "_description": "Regular quadrilateral pyramid SABCD, center O. M,N,P,Q on SB,SC,SD,SA with SM=SN=SP=SQ. R=reflection of N over AC. Goal: angle(MP, QR)=90 degrees.",
+    "entities": {
+      "points": [
+        "S",
+        "A",
+        "B",
+        "C",
+        "D",
+        "O",
+        "M",
+        "N",
+        "P",
+        "Q",
+        "R"
+      ],
+      "solids": [
+        {
+          "type": "regular_quadrilateral_pyramid",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "S"
+          ],
+          "base_side": "a"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M on SB with SM=t*SB for some t.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "S",
+              "M",
+              "B"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "P on SD with SP=SM=t*SD.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "S",
+              "P",
+              "D"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "Q",
+        "kind": "given",
+        "definition": "Q on SA with SQ=SM.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "S",
+              "Q",
+              "A"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "N on SC with SN=SM.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "S",
+              "N",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "R",
+        "kind": "given",
+        "definition": "R is reflection of N over line AC, lying in plane SAC.",
+        "implies": [
+          {
+            "type": "point_in_plane",
+            "point": "R",
+            "plane_through": [
+              "S",
+              "A",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "perpendicular_lines",
+      "line1": [
+        "M",
+        "P"
+      ],
+      "line2": [
+        "Q",
+        "R"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "parallel_line_transfers_perpendicularity",
+        "statement": "If MP parallel BD and BD perp QR then MP perp QR."
+      },
+      {
+        "name": "line_perpendicular_to_plane_implies_perpendicular_to_lines_in_plane",
+        "statement": "If BD perp plane(SAC) and QR in plane(SAC), then BD perp QR."
+      }
+    ]
+  },
+  {
+    "problem_id": 23,
+    "_description": "Parallelogram ABCD angle A=60 degrees, AD=6, DB perp AD. M=midpoint(AB), P=DB intersect CM, PQ perp plane(ABCD), PQ=2*sqrt(6). Find d(Q, BC) = 6.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "P",
+        "Q"
+      ]
+    },
+    "constructions": [
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "P is a point in plane ABCD with PB=2*sqrt(3) and PB perp BC.",
+        "implies": [
+          {
+            "type": "perpendicular",
+            "line1": [
+              "P",
+              "B"
+            ],
+            "line2": [
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "P",
+              "B"
+            ],
+            "value": "2*sqrt(3)"
+          }
+        ]
+      },
+      {
+        "point": "Q",
+        "kind": "given",
+        "definition": "Q is the point with PQ perp plane(ABCD) and PQ=2*sqrt(6). B in plane ABCD.",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "P",
+              "Q"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "P",
+              "Q"
+            ],
+            "value": "2*sqrt(6)"
+          },
+          {
+            "type": "point_in_plane",
+            "point": "B",
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "length_value",
+      "segment": [
+        "Q",
+        "B"
+      ],
+      "expected_value": "6"
+    },
+    "theorems": [
+      {
+        "name": "pythagorean_theorem",
+        "statement": "In right triangle QPB (right angle at P): |QB|^2 = |QP|^2 + |PB|^2 = 24+12=36, so |QB|=6."
+      }
+    ]
+  },
+  {
+    "problem_id": 50,
+    "_description": "Cube ABCDA'B'C'D' edge a, M=midpoint(AB), N=midpoint(B'C'), P=midpoint(DD'). Prove base triangle MNP of pyramid CMNP is equilateral: |MN|=a*sqrt(6)/2.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "N",
+        "P"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ],
+          "edge_length": "a"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Midpoint of segment AB.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "M",
+              "B"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "A",
+              "B"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "Midpoint of segment B'C'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B'",
+              "N",
+              "C'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "B'",
+              "C'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "Midpoint of segment DD'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "D",
+              "P",
+              "D'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "P",
+            "segment": [
+              "D",
+              "D'"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "length_value",
+      "segment": [
+        "M",
+        "N"
+      ],
+      "expected_value": "a*sqrt(6)/2"
+    },
+    "theorems": [
+      {
+        "name": "midpoint_halves_segment",
+        "statement": "If M is the midpoint of AB, then |AM|=|MB|=a/2."
+      },
+      {
+        "name": "cube_right_angle",
+        "statement": "In a cube, adjacent edges at any vertex are perpendicular."
+      },
+      {
+        "name": "pythagorean_theorem",
+        "statement": "Pythagorean theorem."
+      }
+    ]
+  },
+  {
+    "problem_id": 19,
+    "_description": "Tetrahedron ABCD. G1=centroid(DBC), G2=centroid(DAC), G3=centroid(DAB). Prove plane(G1G2G3) parallel plane(ABC).",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "G1",
+        "G2",
+        "G3",
+        "M",
+        "N",
+        "P"
+      ],
+      "solids": [
+        {
+          "type": "tetrahedron",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "orthocentric": false
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Midpoint of BC.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "M",
+              "C"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "Midpoint of AC.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "N",
+              "C"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "A",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "Midpoint of AB.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "P",
+              "B"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "P",
+            "segment": [
+              "A",
+              "B"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "G1",
+        "kind": "given",
+        "definition": "Centroid of triangle DBC: on median DM at 2/3 from D.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "D",
+              "G1",
+              "M"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "G2",
+        "kind": "given",
+        "definition": "Centroid of triangle DAC: on median DN at 2/3 from D.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "D",
+              "G2",
+              "N"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "G3",
+        "kind": "given",
+        "definition": "Centroid of triangle DAB: on median DP at 2/3 from D.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "D",
+              "G3",
+              "P"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "parallel_planes",
+      "plane1_through_points": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "plane2_through_points": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "theorems": [
+      {
+        "name": "planes_parallel_via_two_intersecting_parallels",
+        "statement": "G1G2 parallel AC and G1G3 parallel AB; G1G2 and G1G3 intersect at G1; AC and AB in plane(ABC) intersect at A. Hence plane(G1G2G3) parallel plane(ABC)."
+      }
+    ]
+  },
+  {
+    "problem_id": 36,
+    "_description": "Cube ABCDA'B'C'D' edge 6, M=midpoint(CC'). Find area(A'BM)=27.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ],
+          "edge_length": "6"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Midpoint of CC'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "C",
+              "M",
+              "C'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "C",
+              "C'"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "area_value",
+      "triangle": [
+        "A'",
+        "B",
+        "M"
+      ],
+      "expected_value": "27"
+    }
+  },
+  {
+    "problem_id": 43,
+    "_description": "Right triangle ABC at A, M ext with MB⊥AB, MC⊥AC. N=mid(AM), P=mid(BC). PN⊥(ABC). Prove 4PN^2 = BM^2 - AC^2.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "M",
+        "N",
+        "P",
+        "E"
+      ],
+      "planar_figures": [
+        {
+          "type": "right_triangle",
+          "vertices": [
+            "A",
+            "B",
+            "C"
+          ],
+          "right_angle_at": "A",
+          "in_plane": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Point exterior to (ABC) with MB⊥AB and MC⊥AC.",
+        "implies": [
+          {
+            "type": "perpendicular",
+            "line1": [
+              "M",
+              "B"
+            ],
+            "line2": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "M",
+              "C"
+            ],
+            "line2": [
+              "A",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "Midpoint of AM.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "N",
+              "M"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "A",
+              "M"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "Midpoint of BC.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "P",
+              "C"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "P",
+            "segment": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "E",
+        "kind": "given",
+        "definition": "Midpoint of AC.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "E",
+              "C"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "E",
+            "segment": [
+              "A",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "PN perpendicular to plane (ABC) (given from problem 42).",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "P",
+              "N"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "length_relation",
+      "segments": [
+        [
+          "P",
+          "N"
+        ],
+        [
+          "B",
+          "M"
+        ],
+        [
+          "A",
+          "C"
+        ]
+      ],
+      "relation": "4*PN*PN = BM*BM - AC*AC"
+    }
+  },
+  {
+    "problem_id": 30,
+    "_description": "Cube edge 1, M=mid(AB'), N=mid(B'C). P=plane(CMD)∩BC', Q=mid(BC). Prove P,Q,B' collinear.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A'",
+        "B'",
+        "C'",
+        "D'",
+        "M",
+        "N",
+        "P",
+        "Q",
+        "S"
+      ],
+      "solids": [
+        {
+          "type": "cube",
+          "vertices": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "A'",
+            "B'",
+            "C'",
+            "D'"
+          ],
+          "edge_length": "1"
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Center of face ABB'A' = midpoint of AB'.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "M",
+              "B'"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "M",
+            "segment": [
+              "A",
+              "B'"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "Center of face BCC'B' = midpoint of B'C.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B'",
+              "N",
+              "C"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "N",
+            "segment": [
+              "B'",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "Q",
+        "kind": "given",
+        "definition": "Midpoint of BC.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "Q",
+              "C"
+            ]
+          },
+          {
+            "type": "midpoint",
+            "point": "Q",
+            "segment": [
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "Intersection of plane (CMD) with line BC' = intersection of CS and BN inside triangle BCB' (P is centroid of BCB').",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "P",
+              "C'"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "C",
+              "P",
+              "S"
+            ]
+          },
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "P",
+              "N"
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "collinear",
+      "points": [
+        "P",
+        "Q",
+        "B'"
+      ]
+    }
+  },
+  {
+    "problem_id": 18,
+    "_description": "Right trapezoid ABCD, A=D=90, B=60, AB=2DC=10. O=diags∩, OM⊥(ABCD) OM=5√11/63/3, P=foot O→BC. Find d(O,(MCB))=5√11/6.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "O",
+        "M",
+        "P"
+      ],
+      "planar_figures": [
+        {
+          "type": "right_trapezoid",
+          "vertices_cyclic": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "right_angle_at": "A",
+          "parallel_sides": [
+            [
+              "A",
+              "B"
+            ],
+            [
+              "D",
+              "C"
+            ]
+          ],
+          "side_lengths": {
+            "AB": "10",
+            "DC": "5",
+            "AD": "5*sqrt(3)"
+          },
+          "in_plane": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "O",
+        "kind": "given",
+        "definition": "Intersection of diagonals AC and BD.",
+        "implies": [
+          {
+            "type": "intersection_point",
+            "point": "O",
+            "lines": [
+              [
+                "A",
+                "C"
+              ],
+              [
+                "B",
+                "D"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Point with OM perpendicular to plane(ABCD), OM = 5√33/3.",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "O",
+              "M"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "O",
+              "M"
+            ],
+            "value": "5*sqrt(33)/3"
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "Foot of perpendicular from O to BC, in plane(ABCD).",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "B",
+              "P",
+              "C"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "O",
+              "P"
+            ],
+            "line2": [
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "O",
+              "P"
+            ],
+            "value": "5*sqrt(3)/3"
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "distance_point_to_plane",
+      "point": "O",
+      "plane_through_points": [
+        "M",
+        "C",
+        "B"
+      ],
+      "expected_value": "5*sqrt(11)/6"
+    }
+  },
+  {
+    "problem_id": 49,
+    "_description": "Parallelogram ABCD, BD⊥AD, angle(diags)=45°. BN⊥AC. DM⊥(ABC), DM=a√2, DA=2a. P=reflection of C over B. Find d(D,(AMP))=2a√3/3.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "M",
+        "N",
+        "P"
+      ],
+      "planar_figures": [
+        {
+          "type": "parallelogram",
+          "vertices_cyclic": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "side_lengths": {
+            "AD": "2*a",
+            "BC": "2*a"
+          },
+          "right_angle_at": "D",
+          "in_plane": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "B",
+        "kind": "given",
+        "definition": "BD perpendicular to AD (right angle at D in triangle ABD).",
+        "implies": [
+          {
+            "type": "perpendicular",
+            "line1": [
+              "B",
+              "D"
+            ],
+            "line2": [
+              "A",
+              "D"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "Foot of perpendicular from B to AC.",
+        "implies": [
+          {
+            "type": "collinear",
+            "points": [
+              "A",
+              "N",
+              "C"
+            ]
+          },
+          {
+            "type": "perpendicular",
+            "line1": [
+              "B",
+              "N"
+            ],
+            "line2": [
+              "A",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "Point with DM perpendicular to plane(ABC), DM = a*sqrt(2).",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "D",
+              "M"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "type": "length",
+            "segment": [
+              "D",
+              "M"
+            ],
+            "value": "a*sqrt(2)"
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "reflection_across_point",
+        "of_point": "C",
+        "over": "B",
+        "definition": "P is the reflection of C over B."
+      }
+    ],
+    "goal": {
+      "type": "distance_point_to_plane",
+      "point": "D",
+      "plane_through_points": [
+        "A",
+        "M",
+        "P"
+      ],
+      "expected_value": "2*a*sqrt(3)/3"
+    }
+  },
+  {
+    "problem_id": 16,
+    "_description": "Equilateral ABC, M∈AB, N∈AC, AM=CN=BC/3. D∉(ABC), AD⊥(ABC). P=NB∩MC. Prove BN⊥PD.",
+    "entities": {
+      "points": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "M",
+        "N",
+        "P"
+      ],
+      "planar_figures": [
+        {
+          "type": "equilateral_triangle",
+          "vertices": [
+            "A",
+            "B",
+            "C"
+          ],
+          "side_length": "3",
+          "in_plane": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    "constructions": [
+      {
+        "point": "M",
+        "kind": "given",
+        "definition": "M on segment AB with AM = 1 (=BC/3).",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "M",
+            "segment": [
+              "A",
+              "B"
+            ],
+            "position": {
+              "from": "A",
+              "fraction": "1/3"
+            }
+          }
+        ]
+      },
+      {
+        "point": "N",
+        "kind": "given",
+        "definition": "N on segment AC with CN = 1 (=BC/3).",
+        "implies": [
+          {
+            "type": "point_on_segment",
+            "point": "N",
+            "segment": [
+              "A",
+              "C"
+            ],
+            "position": {
+              "from": "A",
+              "fraction": "2/3"
+            }
+          }
+        ]
+      },
+      {
+        "point": "D",
+        "kind": "given",
+        "definition": "D not in plane(ABC), AD perpendicular to plane(ABC).",
+        "implies": [
+          {
+            "type": "perpendicular_line_plane",
+            "line": [
+              "A",
+              "D"
+            ],
+            "plane_through": [
+              "A",
+              "B",
+              "C"
+            ]
+          }
+        ]
+      },
+      {
+        "point": "P",
+        "kind": "given",
+        "definition": "Intersection of segments NB and MC.",
+        "implies": [
+          {
+            "type": "intersection_point",
+            "point": "P",
+            "lines": [
+              [
+                "N",
+                "B"
+              ],
+              [
+                "M",
+                "C"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "goal": {
+      "type": "perpendicular_lines",
+      "line1": [
+        "B",
+        "N"
+      ],
+      "line2": [
+        "P",
+        "D"
+      ]
+    }
+  }
+]
